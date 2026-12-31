@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.5.6 — Clean 4K Circuit Edition
+# Afterdark Cloud 4.5.7 — Sharp 4K Circuit Edition
 
-- Cleaner solid silver-gray asphalt, thinner and more clearly defined corners, no grain or decorative glow, smaller circuit details and no tinted footer banner.
-- All 180 routes preserve original geometry, scale, 4K vectors, and credits. All 313 themes and glass modes retained.
-- Installer is smaller thanks to streamlined vector artwork.
+- All 180 circuit artworks have sharper opaque road edges, brighter silver asphalt, crisp typography and no inner lines, glow or grain.
+- Clear and Gaming Hub circuit panel glass tints reduced to 3% and 12%; protected controls and other themes remain unchanged.
+- Full-size original geometry, widths, 4K vectors, 313 themes and automatic updates retained.
 
-Automated host, theme, artwork and updater tests passed. Windows live rendering not independently tested.
+Automated host, theme, geometry and update tests passed. Representative artwork rendered at 4K; live Windows rendering not independently tested.

@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.3.5 — Grand Prix
+# Afterdark Cloud 4.3.6 — Window Restore
 
-- 20 new unofficial F1-inspired themes: 11 teams, plus 9 circuit and classic racing designs.
-- New F1 Teams and F1 Circuits and Classics sections in Themes and My Library.
-- Racing stripes, team-inspired accents and four glass/background modes.
-- 140 total choices; prior saved themes, wallpapers, login and updater remain intact.
-- Automated theme, native routing, server, app and installer checks passed.
+- Opens maximized by default on the first launch of this version.
+- Remembers the last normal or maximized window mode across updates and restarts.
+- Minimizing or hiding to the tray does not overwrite the saved mode.
+- Retains all 140 themes and glass settings, along with the existing update feed.
+- Automated native mode persistence, layout, theme, server and installer validation passed; live Windows GUI testing remains pending.

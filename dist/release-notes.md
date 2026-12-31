@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.3.6 — Window Restore
+# Afterdark Cloud 4.3.7 — F1 Team Badges
 
-- Opens maximized by default on the first launch of this version.
-- Remembers the last normal or maximized window mode across updates and restarts.
-- Minimizing or hiding to the tray does not overwrite the saved mode.
-- Retains all 140 themes and glass settings, along with the existing update feed.
-- Automated native mode persistence, layout, theme, server and installer validation passed; live Windows GUI testing remains pending.
+- Actual white team marks for all 11 F1 team themes, from the [official 2026 team directory](https://www.formula1.com/en/teams).
+- Adds logo icons to the native F1 Teams menu, logo previews in My Library and a badge on the selected team's custom background.
+- All logos embedded locally with no extra network calls at runtime. All four glass modes and 140 choices retained.
+- Automated theme, logo mapping, server and installer tests passed; live Windows rendering not tested.
+- Unofficial fan themes; no affiliation with Formula 1 or its teams.

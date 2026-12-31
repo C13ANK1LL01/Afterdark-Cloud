@@ -1,7 +1,6 @@
-# Afterdark Cloud 4.3.7 — F1 Team Badges
+# Afterdark Cloud 4.3.8 — F1 Centre Emblems
 
-- Actual white team marks for all 11 F1 team themes, from the [official 2026 team directory](https://www.formula1.com/en/teams).
-- Adds logo icons to the native F1 Teams menu, logo previews in My Library and a badge on the selected team's custom background.
-- All logos embedded locally with no extra network calls at runtime. All four glass modes and 140 choices retained.
-- Automated theme, logo mapping, server and installer tests passed; live Windows rendering not tested.
-- Unofficial fan themes; no affiliation with Formula 1 or its teams.
+- All 11 F1 team themes now use large, centred marks tinted in their team-inspired colours, without the separate corner badge.
+- Team-colour logo previews and native menu icons updated to match.
+- All 140 theme choices, glass modes and remembered window mode preserved.
+- Automated theme, native logo mapping, server, and updater tests passed. Windows live rendering still requires on-device verification.

@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.5.1 — Circuit Studio
+# Afterdark Cloud 4.5.2 — Asphalt Circuits
 
-- Restyles all 180 real track layouts (160 F1 and 20 24-hour endurance) in a refined motorsport studio aesthetic: asphalt-style double edge strokes, subtle centreline, soft glow, precision grid, deeper gradients, professional circuit title and stat typography.
-- Endurance layouts are re-fitted to the full widescreen background without changing the course path.
-- Original SVG route path strings are preserved exactly across all 180 designs, including the historic F1DB geometry. No fabricated corner, DRS, or sector labels. Full source and license attribution retained for circuit maps.
-- 313 themes, all glass settings, original team SVG emblems, saved theme IDs and remembered window mode preserved.
-- Validated all 180 exact route paths against the prior release, SVG hashes, layout bounds, native routing, app server and updater; reviewed sample vector renders. Live Windows GUI testing awaits device access.
+- All 180 real F1 and endurance layouts now use continuous subtly textured asphalt, subdued realistic shoulders, no dashed centreline or interior markings, and no decorative background grid.
+- Longer layouts use a narrower proportional stylized pavement width so their close corners remain distinct. Exact original route geometry and transforms are unchanged.
+- Removes the formerly clipped top artwork title strip from all circuit designs; circuit name, era or event, country and length information remain together in the lower information band. Responsive sizing reserves safe space around the SoundCloud navigation and playback area.
+- Keeps 313 themes, full track fits, team SVG marks, glass controls, saved selections, remembered window mode, and private user data.
+- Automated exact-path, artwork, viewport, app, native routing and installer tests passed. Windows GUI testing remains pending.

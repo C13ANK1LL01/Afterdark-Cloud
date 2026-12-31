@@ -1,8 +1,6 @@
-# Afterdark Cloud 4.4.0 — F1 Circuit Atlas
+# Afterdark Cloud 4.4.1 — Full Background Circuits
 
-- 25 real F1 circuit maps, drawn from verified geographic route coordinates: seven redesigned and eighteen new.
-- Includes Monaco, Silverstone, Monza, Spa, Suzuka, Singapore, Las Vegas, Madring, Sepang and the other original 2026 scheduled venues.
-- Large crisp centered SVG track outlines with circuit names, countries and lengths, plus matching menu icons and preview cards. F1 Circuit Maps are alphabetical; the two classic racing designs have a separate category.
-- 158 theme choices, all four glass settings, previous theme IDs, team emblems, and maximized window preference preserved.
-- Circuit geometry: [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits), MIT, Copyright (c) 2019–2025 Tomislav Bacinger. License included in My Library settings and private source archive. Unofficial fan designs.
-- Automated theme, native map routing, server, and updater validation passed. Live Windows GUI rendering remains pending.
+- All 25 real F1 circuit maps now fill the background using responsive landscape vector artwork rather than a small centered tile.
+- Uniform scaling, with 90-degree rotation when useful, preserves real track geometry; layouts fit 4K, ultrawide and windowed displays without clipping.
+- Circuit names, lengths, team themes, all 158 choices, glass settings and window-mode preference preserved.
+- Verified every route point, proportional fit and viewport containment; automated app, theme, native routing, server and installer checks passed. Live Windows rendering awaits on-device verification.

@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.5.5 — 4K Circuit Edition
+# Afterdark Cloud 4.5.6 — Clean 4K Circuit Edition
 
-- All 180 current, historic F1 and endurance circuit backgrounds have native 3840×2160 SVG dimensions with precision vector rendering.
-- Finer asphalt texture with crisp edges and no internal markings. Original routes, centered fit, and high-contrast appearance preserved.
-- Existing glass levels, all 313 themes, login, window mode, and automatic updates remain unchanged.
+- Cleaner solid silver-gray asphalt, thinner and more clearly defined corners, no grain or decorative glow, smaller circuit details and no tinted footer banner.
+- All 180 routes preserve original geometry, scale, 4K vectors, and credits. All 313 themes and glass modes retained.
+- Installer is smaller thanks to streamlined vector artwork.
 
-Automated source, native host, and updater tests passed; representative maps rendered at 3840×2160. Windows live rendering has not been independently tested.
+Automated host, theme, artwork and updater tests passed. Windows live rendering not independently tested.

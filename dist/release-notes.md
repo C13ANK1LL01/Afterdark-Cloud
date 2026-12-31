@@ -1,8 +1,7 @@
-# Afterdark Cloud 4.5.0 — All-Era Motorsport Atlas
+# Afterdark Cloud 4.5.1 — Circuit Studio
 
-- Complete F1 championship circuit archive: 78 venues and 160 actual distinct race layouts, 1950–2026 (F1DB v2026.23.0). Original 25 shapes retained and 135 historic configurations added, including the 1950 Silverstone, Indianapolis oval, original Nürburgring, and Caesars Palace.
-- 20 separately verified 24-hour endurance venue designs from Europe, North America, Asia, the Middle East and Australia: Le Mans, Daytona, 24h Nürburgring combined circuit, Spa, Dubai, Barcelona, Portimão, Fuji, Zolder, Bathurst, Silverstone, COTA, Sebring 24H, Paul Ricard, Brno, Tokachi, Slovakia Ring, Mexico City, Magny-Cours and Hockenheimring.
-- Circuit menus organised by current/recent and first-use historical decade, plus standalone 24-Hour Endurance. Real vector layouts retain full-background proportions, circuit names, countries, and race years; all four glass modes and 313 theme choices.
-- Prior saved theme IDs, maximized window preference and normal automatic update flow preserved.
-- Historic F1 geometry and championship data: [F1DB](https://github.com/f1db/f1db) by Marcel Overdijk/contributors; [Jules Roy](https://github.com/julesr0y/f1-circuits-svg) and [F1DB circuit SVGs](https://github.com/f1db/f1-circuits-svg), CC BY 4.0. Maps uniformly transformed, recoloured and labelled. Endurance sources include Track Atlas, OpenStreetMap contributors, Wikimedia Commons, and other openly licensed datasets; per-map source and licensing credits embedded in My Library. Unofficial fan themes, no affiliation.
-- Complete historical layout coverage, exact SVG path preservation, scaled bounding box, endurance provenance, server, native, theme and installer checks passed; Windows GUI live testing not available.
+- Restyles all 180 real track layouts (160 F1 and 20 24-hour endurance) in a refined motorsport studio aesthetic: asphalt-style double edge strokes, subtle centreline, soft glow, precision grid, deeper gradients, professional circuit title and stat typography.
+- Endurance layouts are re-fitted to the full widescreen background without changing the course path.
+- Original SVG route path strings are preserved exactly across all 180 designs, including the historic F1DB geometry. No fabricated corner, DRS, or sector labels. Full source and license attribution retained for circuit maps.
+- 313 themes, all glass settings, original team SVG emblems, saved theme IDs and remembered window mode preserved.
+- Validated all 180 exact route paths against the prior release, SVG hashes, layout bounds, native routing, app server and updater; reviewed sample vector renders. Live Windows GUI testing awaits device access.

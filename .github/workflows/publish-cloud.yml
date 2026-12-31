@@ -1,0 +1,55 @@
+name: Publish Afterdark Cloud binary
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dist/Afterdark-Cloud-*-Setup.exe'
+      - 'dist/version.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: afterdark-cloud-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify installer and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=$(cat dist/version.txt)
+          [[ "$version" =~ ^(0|[1-9][0-9]{0,3})\.(0|[1-9][0-9]{0,3})\.(0|[1-9][0-9]{0,3})$ ]]
+          file="dist/Afterdark-Cloud-${version}-Setup.exe"
+          tag="cloud-v${version}"
+          test -f "$file"
+          python3 - "$file" "$version" <<'PY'
+          import sys, struct, pathlib
+          data=pathlib.Path(sys.argv[1]).read_bytes()
+          assert 102400 <= len(data) <= 33554432
+          assert data[:2] == b'MZ'
+          pe=struct.unpack_from('<I',data,60)[0]
+          assert data[pe:pe+4] == b'PE\0\0' and struct.unpack_from('<H',data,pe+4)[0] == 0x8664
+          assert struct.unpack_from('<H',data,pe+24)[0] == 0x20b
+          assert (b'AfterdarkCloudUpdatePackage:'+sys.argv[2].encode()+b'\0') in data
+          PY
+          digest=$(sha256sum "$file" | cut -d' ' -f1)
+          size=$(stat -c %s "$file")
+          if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" "$file" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Afterdark Cloud $version" --notes "Windows x64 installer. 60 background themes, transparent glass and automatic update support." --latest
+          fi
+          mkdir -p "$RUNNER_TEMP/cloud-verification"
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$(basename "$file")" --dir "$RUNNER_TEMP/cloud-verification"
+          echo "$digest  $RUNNER_TEMP/cloud-verification/$(basename "$file")" | sha256sum -c -
+          printf 'AFTERDARK-CLOUD-UPDATE-1\nversion=%s\nsize=%s\nsha256=%s\n' "$version" "$size" "$digest" > afterdark-cloud-update.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add afterdark-cloud-update.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish Afterdark Cloud $version update manifest"
+            git push origin HEAD:main
+          fi

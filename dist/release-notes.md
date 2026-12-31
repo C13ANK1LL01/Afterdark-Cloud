@@ -1,7 +1,9 @@
-# Afterdark Cloud 4.5.7 — Sharp 4K Circuit Edition
+# Afterdark Cloud 4.5.8 — Pit Lane & Black Outline Edition
 
-- All 180 circuit artworks have sharper opaque road edges, brighter silver asphalt, crisp typography and no inner lines, glow or grain.
-- Clear and Gaming Hub circuit panel glass tints reduced to 3% and 12%; protected controls and other themes remain unchanged.
-- Full-size original geometry, widths, 4K vectors, 313 themes and automatic updates retained.
+- Pure black outlines on all 180 4K racing circuits.
+- Real pit-lane routes from map data added to 36 F1 and 24-hour race circuit themes, plus measured entry and exit markers at Albert Park. Le Mans shows the mapped section only; no unverified connectors or historical routes are invented.
+- All 313 themes and original course geometry retained. Pit lanes are narrower than the main road to preserve readability.
 
-Automated host, theme, geometry and update tests passed. Representative artwork rendered at 4K; live Windows rendering not independently tested.
+Pit geometry: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)), [OpenTrackData](https://github.com/chendo/opentrackdata/releases/tag/v0.1.0), [Track Atlas](https://github.com/tobi/track-atlas). The pit-only data and license are included with the installed app (see About).
+
+Automated artwork, host, and update tests passed; sample circuit maps rendered at 3840×2160. Live Windows rendering has not been independently tested.

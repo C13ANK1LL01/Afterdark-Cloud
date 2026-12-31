@@ -1,9 +1,9 @@
-# Afterdark Cloud 4.5.8 — Pit Lane & Black Outline Edition
+# Afterdark Cloud 4.5.9 — Clear 4K Pit Lane Edition
 
-- Pure black outlines on all 180 4K racing circuits.
-- Real pit-lane routes from map data added to 36 F1 and 24-hour race circuit themes, plus measured entry and exit markers at Albert Park. Le Mans shows the mapped section only; no unverified connectors or historical routes are invented.
-- All 313 themes and original course geometry retained. Pit lanes are narrower than the main road to preserve readability.
+- All 180 circuits use higher-contrast silver racing surfaces, brighter pit lanes and crisp black outlines, with native 3840×2160 vectors retained.
+- All 45 current/recent F1 and endurance themes have verified pit information: 44 measured pit-lane layouts and Albert Park's mapped entry/exit markers. Three additional historic themes show explicitly labelled modern surveys on documented matching pit complexes (47 lanes + one marker-only theme overall).
+- Other historic pit layouts are not guessed. Clear and Gaming Hub circuit panels have 0% and 8% tints, protected controls remain unchanged.
 
-Pit geometry: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)), [OpenTrackData](https://github.com/chendo/opentrackdata/releases/tag/v0.1.0), [Track Atlas](https://github.com/tobi/track-atlas). The pit-only data and license are included with the installed app (see About).
+Pit geometry: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)), [OpenTrackData](https://github.com/chendo/opentrackdata/releases/tag/v0.1.0), [Track Atlas](https://github.com/tobi/track-atlas). Exact sources, data and licenses are available in the installed app directory (About).
 
-Automated artwork, host, and update tests passed; sample circuit maps rendered at 3840×2160. Live Windows rendering has not been independently tested.
+Automated artwork, host and update tests passed; representative maps rendered at 3840×2160. Live Windows rendering not independently tested.

@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.5.2 — Asphalt Circuits
+# Afterdark Cloud 4.5.3 — Larger, Clearer Tracks
 
-- All 180 real F1 and endurance layouts now use continuous subtly textured asphalt, subdued realistic shoulders, no dashed centreline or interior markings, and no decorative background grid.
-- Longer layouts use a narrower proportional stylized pavement width so their close corners remain distinct. Exact original route geometry and transforms are unchanged.
-- Removes the formerly clipped top artwork title strip from all circuit designs; circuit name, era or event, country and length information remain together in the lower information band. Responsive sizing reserves safe space around the SoundCloud navigation and playback area.
-- Keeps 313 themes, full track fits, team SVG marks, glass controls, saved selections, remembered window mode, and private user data.
-- Automated exact-path, artwork, viewport, app, native routing and installer tests passed. Windows GUI testing remains pending.
+- All 180 F1 and endurance circuit maps now occupy 6–14% more of the artboard, with an improved viewport fit, brighter textured asphalt and 12% wider pavement strokes.
+- Actual course path geometry and orientation are preserved; larger layouts are uniformly scaled, never stretched. No dashed or internal track markings are reintroduced.
+- Compact bottom details and a 96 CSS pixel vertical safe-area allowance keep artwork out of SoundCloud's header and player area.
+- 313 themes, team logos, all glass levels, previous saved selections and window mode retained.
+- Automated tests verify exact original path data, uniform enlargement and viewport fit, native routing, app logic and installer. Live Windows rendering awaits user-device verification.

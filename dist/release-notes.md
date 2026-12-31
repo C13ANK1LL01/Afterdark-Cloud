@@ -1,7 +1,9 @@
-# Dynamic Glass
+# Visible Updates
 
-- All four glass levels now change the actual background as well as the panels.
-- Clear: vivid palette; Gaming Hub: tinted; Frosted: soft palette wash; Solid: nearly flat.
-- Custom wallpapers respond to glass strength while staying entirely local.
-- Existing 60 themes, SoundCloud sign-in, playlists, and settings are preserved.
-- Verified compatibility with the 4.3.1 updater parser and package validation. Live Windows upgrade remains untested.
+- Check for updates is now the first action in the Themes menu, without adding a full-width toolbar.
+- My Library > Settings has an App updates button, and the system tray still provides Check for updates.
+- Installed version is visible in the title, menu and tray tooltip.
+- Update dialogs appear on the visible player; manually checking during startup will report the result.
+- All 60 themes and dynamic glass settings remain intact.
+
+If your current build lacks an updater or uses the old repository, install this release once. The updater feed and package checks passed; native Windows interaction still needs verification.

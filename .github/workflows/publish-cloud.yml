@@ -40,7 +40,7 @@ jobs:
           digest=$(sha256sum "$file" | cut -d' ' -f1)
           size=$(stat -c %s "$file")
           if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create "$tag" "$file" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Afterdark Cloud $version" --notes "Windows x64 installer. 60 background themes, transparent glass and automatic update support." --latest
+            gh release create "$tag" "$file" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Afterdark Cloud $version" --notes-file dist/release-notes.md --latest
           fi
           mkdir -p "$RUNNER_TEMP/cloud-verification"
           gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$(basename "$file")" --dir "$RUNNER_TEMP/cloud-verification"

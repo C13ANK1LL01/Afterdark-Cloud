@@ -1,6 +1,7 @@
-# Afterdark Cloud 4.6.5
+# Afterdark Cloud 4.6.6
 
-- Moved the native Themes button inward from an 8px to a 32px logical right margin, keeping it away from the scrollbar.
-- Retained its top position, size, functionality, and menu anchoring.
-- Preserved all 313 themes, 180 circuit graphics, and existing header changes.
-- Passed 65 static layout checks across window widths and 100–250% DPI. Live Windows verification remains pending.
+- Improved memory management: render only the active library view, lazy-load Settings thumbnails, unbind previous player callbacks and cancel stale retries, and release detached page styling records.
+- All 180 full-size circuit backgrounds now use live, isolated SVG rendering that adapts to the display resolution, with the existing image-backed rendering as a fallback.
+- Rebuilt all 180 native 32×32 circuit menu icons at 16× supersampling for cleaner outlines, and simplified Settings previews to the current vector paths. The menu size is unchanged.
+- All 313 theme records, circuit geometry, pit lanes, estimate labels, transparent header and inset Themes button are preserved.
+- Passed offline script, artwork and binary checks. Live Windows WebView2 appearance, playback, and process-wide RAM measurements remain pending.

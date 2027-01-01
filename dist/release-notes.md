@@ -1,6 +1,8 @@
-# Afterdark Cloud 4.6.2 — Clear Header
+# Afterdark Cloud 4.6.3 — Complete Pit-Coverage Edition
 
-- Removed the opaque theme-coloured backdrop from SoundCloud's top navigation/header and primary header wrappers. The circuit/wallpaper background can show through instead of the dark blue strip.
-- Home, Feed, Library, Search, account controls, Themes, native title bar and playback controls are retained. Playback chrome keeps the existing glass styling; Original theme continues to restore the site's normal appearance.
-- All 313 themes and 4.6.1 circuit/pit artwork retained. Native machine code and existing automatic update workflow unchanged.
-- Tested generated header styling across all eight light/dark glass-mode combinations in an offline fixture, checked restore logic and JS syntax, and verified binary structure and unchanged theme data. Live Windows/WebView2 visual verification remains pending.
+- All 180 circuit layouts now show green pit entry and amber pit exit markers. Retained the 79 previously mapped marker layouts unchanged.
+- Added 101 explicitly estimated pairs with dashed illustrative lanes and IN*/OUT* labels: nine mapped-venue reference estimates, five FIA race-map estimates, nine historical circuit-map estimates and 78 illustrative straight estimates. These are not verified historical pit geometry.
+- Retained all 313 themes, original circuit artwork and 4.6.2 transparent header fix, plus existing updater and app features.
+- Offline validation confirmed 180/180 marker pairs, unchanged original route definitions and native/web theme parity across all 313 themes. JavaScript syntax and PE structure checked. Live Windows/WebView2 verification remains pending.
+
+Source references include [FIA Sakhir 2020 circuit map](https://www.fia.com/sites/default/files/decision-document/2020%20Sakhir%20Grand%20Prix%20-%20Race%20Directors%27%20Event%20Notes%20.pdf), [Korea 2013](https://www.fia.com/sites/default/files/external_archive/node3784/14-korea-circuit-print.pdf), [India 2013](https://www.fia.com/sites/default/files/external_archive/node4134/16-india-circuit-print.pdf), [Sochi 2019](https://www.fia.com/sites/default/files/2019_russian_gp_preview.pdf), [Paul Ricard 2018](https://www.fia.com/sites/default/files/2018_french_gp_preview_1.pdf), and RacingCircuits.info historical maps for [Silverstone](https://www.racingcircuits.info/europe/united-kingdom/silverstone.html), [Spa](https://www.racingcircuits.info/europe/belgium/spa-francorchamps.html) and [Nürburgring](https://www.racingcircuits.info/europe/germany/nurburgring.html). Existing OpenStreetMap, Track Atlas, OpenTrackData and circuit artwork attribution retained. No map images copied into the release.

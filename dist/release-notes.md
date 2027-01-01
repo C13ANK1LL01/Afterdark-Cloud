@@ -1,8 +1,7 @@
-# Afterdark Cloud 4.6.0 — Rounded Circuit Edition
+# Afterdark Cloud 4.6.1 — Circuit Repair
 
-- Reworked actual route rendering across all 180 circuits: 4,944 circular arc fillets and 5,084 smoothed joins, not a colour or resolution-only change.
-- Original measured/archived geometry retained in every SVG; visual smoothing stays within 3.38 artboard pixels of actual route samples. Tight parallel bends use a narrower road profile where needed to avoid merged hairpins.
-- All 48 pit-enabled themes show real pit entry (green) and pit exit (amber) positions: 48 direction-verified lane paths across 47 themes and Albert Park's independently verified markers. No fabricated connectors.
-- Native 4K vectors, pure-black outlines, all original themes and automatic updates retained.
+- Reworked 179 circuit layouts with continuous cubic curve smoothing, retaining the original measured route definitions. Valencia preserves its authored curves where an additional fit would distort the layout.
+- Enlarged the existing green pit entry and amber pit exit markers on 48 layouts. Added sourced map-reference marker pairs to 31 more layouts, including three direction-verified mapped pit lanes. Total: 79 of 180 layouts have markers. Historic locations for new references are not independently verified; 101 layouts are explicitly marked unverified rather than guessed.
+- All 313 themes, existing app identity and automatic update workflow retained. Both native host and web theme data verified identical; every SVG parsed and representative artwork rendered. Inline JavaScript syntax and PE structure, native pointer mappings and release marker checked. Live native Windows/WebView2 and playback testing remain unverified.
 
-Pit data: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)), [OpenTrackData](https://github.com/chendo/opentrackdata/releases/tag/v0.1.0) and [Track Atlas](https://github.com/tobi/track-atlas). Exact data, sources and licenses are included with the app. Automated geometry, host, theme and updater tests passed. Representative artwork rendered at 4K; live Windows rendering not independently tested.
+Pit sources: Track Atlas (MIT), OpenTrackData, and © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)). Original track geometry attribution retained. New marker references are present-day map data aligned to layouts, not historical proof.

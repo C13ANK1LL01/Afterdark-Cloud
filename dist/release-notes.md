@@ -1,9 +1,8 @@
-# Afterdark Cloud 4.5.9 — Clear 4K Pit Lane Edition
+# Afterdark Cloud 4.6.0 — Rounded Circuit Edition
 
-- All 180 circuits use higher-contrast silver racing surfaces, brighter pit lanes and crisp black outlines, with native 3840×2160 vectors retained.
-- All 45 current/recent F1 and endurance themes have verified pit information: 44 measured pit-lane layouts and Albert Park's mapped entry/exit markers. Three additional historic themes show explicitly labelled modern surveys on documented matching pit complexes (47 lanes + one marker-only theme overall).
-- Other historic pit layouts are not guessed. Clear and Gaming Hub circuit panels have 0% and 8% tints, protected controls remain unchanged.
+- Reworked actual route rendering across all 180 circuits: 4,944 circular arc fillets and 5,084 smoothed joins, not a colour or resolution-only change.
+- Original measured/archived geometry retained in every SVG; visual smoothing stays within 3.38 artboard pixels of actual route samples. Tight parallel bends use a narrower road profile where needed to avoid merged hairpins.
+- All 48 pit-enabled themes show real pit entry (green) and pit exit (amber) positions: 48 direction-verified lane paths across 47 themes and Albert Park's independently verified markers. No fabricated connectors.
+- Native 4K vectors, pure-black outlines, all original themes and automatic updates retained.
 
-Pit geometry: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)), [OpenTrackData](https://github.com/chendo/opentrackdata/releases/tag/v0.1.0), [Track Atlas](https://github.com/tobi/track-atlas). Exact sources, data and licenses are available in the installed app directory (About).
-
-Automated artwork, host and update tests passed; representative maps rendered at 3840×2160. Live Windows rendering not independently tested.
+Pit data: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)), [OpenTrackData](https://github.com/chendo/opentrackdata/releases/tag/v0.1.0) and [Track Atlas](https://github.com/tobi/track-atlas). Exact data, sources and licenses are included with the app. Automated geometry, host, theme and updater tests passed. Representative artwork rendered at 4K; live Windows rendering not independently tested.

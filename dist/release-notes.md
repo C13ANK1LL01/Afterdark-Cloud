@@ -1,7 +1,7 @@
-# Afterdark Cloud 4.6.6
+# Afterdark Cloud 4.6.7
 
-- Improved memory management: render only the active library view, lazy-load Settings thumbnails, unbind previous player callbacks and cancel stale retries, and release detached page styling records.
-- All 180 full-size circuit backgrounds now use live, isolated SVG rendering that adapts to the display resolution, with the existing image-backed rendering as a fallback.
-- Rebuilt all 180 native 32×32 circuit menu icons at 16× supersampling for cleaner outlines, and simplified Settings previews to the current vector paths. The menu size is unchanged.
-- All 313 theme records, circuit geometry, pit lanes, estimate labels, transparent header and inset Themes button are preserved.
-- Passed offline script, artwork and binary checks. Live Windows WebView2 appearance, playback, and process-wide RAM measurements remain pending.
+- Adds an unobstructed Circuit preview for the currently selected circuit theme, accessible from the lower-right preview button or Alt+Shift+C.
+- Back to app or Esc closes the preview without reloading the page or changing playback. Selecting a new circuit through Themes can keep the preview open.
+- The preview uses live SVG (with an SVG image fallback) and shows estimated physical render dimensions and rendering mode to help diagnose pixelation.
+- Preserves all 313 themes, 180 circuit layouts and pit lanes, menu icons, memory optimizations, transparent header, and inset Themes button.
+- Offline tests and PE validation passed. Live Windows rendering and playback checks are pending.

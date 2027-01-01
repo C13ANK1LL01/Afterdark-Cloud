@@ -1,4 +1,4 @@
 AFTERDARK-CLOUD-UPDATE-1
-version=4.6.5
+version=4.6.6
 size=12217344
-sha256=01b853beef9e3049b0d5c1dba14e07e40aacfd3839603537e0fcf33d89e8022a
+sha256=38fe4b96911f9a9ed9dc69aeffdfbb63e9271fd24cdbd96bb6d7933cb04db388

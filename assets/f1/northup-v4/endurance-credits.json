@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "endurance-le-mans",
+    "file": "endurance-le-mans.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "© IGN – BD ORTHO (2021–2023); © OpenStreetMap contributors",
+    "license": "Licence ouverte Etalab 2.0; ODbL 1.0 route data",
+    "link": "https://data.geopf.fr/wms-r",
+    "classification": "Actual French orthophoto, landscape composition; main path from Track Atlas measured 13,629 m vs official ACO 13,626 m. Pit lanes OSM-traced, measured surface partly inferred; decorative road edge enhancements are illustrative.",
+    "route_source": "https://github.com/tobi/track-atlas/blob/main/tracks/circuit-de-la-sarthe/raw/layers/24h.surface.geojson",
+    "render_registration": {
+      "source": "le-mans-portrait",
+      "source_meta": {
+        "bbox": [
+          22587.224049420798,
+          6091982.546999694,
+          27657.885655285765,
+          6100997.056521232
+        ],
+        "crs": "EPSG:3857",
+        "rotate": 90,
+        "layer": "ORTHOIMAGERY.ORTHOPHOTOS2021-2023",
+        "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2021-2023&STYLES=&CRS=EPSG%3A3857&BBOX=22587.224049420798%2C6091982.546999694%2C27657.885655285765%2C6100997.056521232&WIDTH=2160&HEIGHT=3840&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+        "dimensions": [
+          2160,
+          3840
+        ]
+      },
+      "route_length_m": 13629.04,
+      "bounds": [
+        [
+          205.7142857144131,
+          216.0313580272762
+        ],
+        [
+          3634.285714285587,
+          1943.9686419727236
+        ]
+      ],
+      "pixels_per_m": 0.6358281455449918,
+      "orientation": 90
+    },
+    "pit_paths": 7,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3255568,
+    "sha256": "f4f361133f624772da455307459edefe5febbd255ac50d68fb0d39a8a9ee8337"
+  },
+  {
+    "id": "endurance-daytona",
+    "file": "endurance-daytona.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "USDA, USGS The National Map Orthoimagery; © OpenStreetMap contributors",
+    "license": "Public domain imagery; ODbL 1.0 route data",
+    "link": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+    "classification": "Actual government aerial photo with geographically registered 24-hour road course and Le Mans Chicane, measured Track Atlas surface; pit layout based on OSM; rotated to fit.",
+    "route_source": "https://github.com/tobi/track-atlas/blob/main/tracks/daytona/raw/layers/gp.surface.geojson",
+    "render_registration": {
+      "source": "daytona-rotated",
+      "source_meta": {
+        "bbox": [
+          -9025526.97453173,
+          3398064.322124894,
+          -9023625.177396446,
+          3400424.168980481
+        ],
+        "crs": "EPSG:3857",
+        "camera_angle": 66,
+        "rotated_bounds": [
+          -566294.5434484773,
+          9626376.665675433,
+          -564228.7333063304,
+          9627538.68388039
+        ],
+        "output_resolution": [
+          3840,
+          2160
+        ],
+        "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-9025526.97453173%2C3398064.322124894%2C-9023625.177396446%2C3400424.168980481&bboxSR=3857&imageSR=3857&size=3301%2C4096&format=jpg&f=image&dpi=96",
+        "dimensions": [
+          3301,
+          4096
+        ]
+      },
+      "route_length_m": 5747.19,
+      "bounds": [
+        [
+          220.88495575226983,
+          126.41760859770191
+        ],
+        [
+          3619.1150442479466,
+          2033.5823914022983
+        ]
+      ],
+      "pixels_per_m": 2.1291159792184313,
+      "orientation": 66
+    },
+    "pit_paths": 3,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 892168,
+    "sha256": "082e5b473d8db94d3e00f07dc137653d3405a75b5b195085db04f2ea7b0ac577"
+  },
+  {
+    "id": "endurance-nurburgring",
+    "file": "endurance-nurburgring.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "© GeoBasis-DE / LVermGeoRP; © OpenStreetMap contributors",
+    "license": "Datenlizenz Deutschland – Namensnennung – Version 2.0; ODbL 1.0 route data",
+    "link": "https://geo4.service24.rlp.de/wms/rp_dop20.fcgi",
+    "classification": "Actual German orthophoto. Mapped combined Nordschleife and GP circuit with 24h variant bypass (Yokohama-S), tight motorcycle chicane and GP pit lane. Mapped route 25,331 m vs official event 25,378 m. OSM tags note one connector estimate; width and edge contrast enhanced for visibility.",
+    "route_source": "https://github.com/chendo/opentrackdata/releases/tag/v0.1.0; https://api.openstreetmap.org/api/0.6/map",
+    "render_registration": {
+      "source": "nurburgring-rotated",
+      "source_meta": {
+        "bbox": [
+          766467.0592813357,
+          6501534.765270035,
+          781457.8493451526,
+          6516235.239629614
+        ],
+        "crs": "EPSG:3857",
+        "camera_angle": 43,
+        "rotated_bounds": [
+          4998366.742027547,
+          4228674.630851487,
+          5011811.664737295,
+          4236237.399875721
+        ],
+        "output_resolution": [
+          3840,
+          2160
+        ],
+        "url": "https://geo4.service24.rlp.de/wms/rp_dop20.fcgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=rp_dop20&STYLES=&SRS=EPSG%3A3857&BBOX=766467.0592813357%2C6501534.765270035%2C781457.8493451526%2C6516235.239629614&WIDTH=4096&HEIGHT=4017&FORMAT=image%2Fjpeg",
+        "dimensions": [
+          4096,
+          4017
+        ]
+      },
+      "route_length_m": 25330.58,
+      "bounds": [
+        [
+          266.6127855603288,
+          124.2477876106995
+        ],
+        [
+          3573.387214439937,
+          2035.7522123893007
+        ]
+      ],
+      "pixels_per_m": 0.44766269827047334,
+      "orientation": 43
+    },
+    "pit_paths": 3,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3963890,
+    "sha256": "666793ddaae629ebf43e9183b9b075db8f01bda75b6199ad992d5e24d195eaeb"
+  },
+  {
+    "id": "endurance-spa",
+    "file": "endurance-spa.webp",
+    "source": "national orthophoto",
+    "credit": "© National Geographic Institute Belgium (NGI/IGN), regional orthophotos; modified",
+    "license": "CC BY 4.0",
+    "link": "https://publish.geo.be/geonetwork/srv/api/records/e59181f0-8469-44c6-8f6c-a5e1a4af15d5",
+    "source_date": "2023 mosaic (regional capture date may vary)",
+    "classification": "Actual aerial photo with mapped modern route",
+    "layout_verification": "Existing endurance curve matches GP route; exact sharper licensed 2023 aerial reused from earlier 4.6.9 refinement.",
+    "source_credit_entry": {
+      "id": "f1-spa-forest",
+      "theme_name": "Spa-Francorchamps",
+      "source": "national orthophoto",
+      "credit": "© National Geographic Institute Belgium (NGI/IGN), regional orthophotos; modified",
+      "license": "CC BY 4.0",
+      "source_date": "2023 mosaic (regional capture date may vary)",
+      "link": "https://publish.geo.be/geonetwork/srv/api/records/e59181f0-8469-44c6-8f6c-a5e1a4af15d5",
+      "actual_scenery": true,
+      "classification": "Actual aerial photo with mapped modern route",
+      "alignment": {
+        "id": "f1-spa-forest",
+        "venue": "spa-francorchamps",
+        "country": "belgium",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/belgium/spa/circuit-de-spa-francorchamps/1983-.geo.json",
+        "ref_layout": "1983-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          5.968581,
+          50.4369475
+        ],
+        "meters_per_degree": [
+          70902.71225165953,
+          111132.0
+        ],
+        "params": [
+          0.0006285589808515732,
+          43.835508365224975,
+          -157.76386108821447,
+          0.9996933494390302
+        ],
+        "local_center": [
+          44.339717924336384,
+          -160.42326701083067
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 1.0843611380452491,
+        "p90_error_m": 2.1281207154448256,
+        "reverse_median_error_m": 1.0837397583124153,
+        "bbox_lonlat": [
+          5.936241190823003,
+          50.42536319032482,
+          6.0009142874648544,
+          50.448572910328174
+        ],
+        "bbox_m": [
+          -2292.980184350232,
+          -1287.3875028216992,
+          2292.5177772707484,
+          1291.9551005901023
+        ],
+        "extent_m": [
+          4585.49796162098,
+          2579.3426034118015
+        ]
+      },
+      "kerb_colours": "Existing real painted kerbs preserved; no invented paint",
+      "kerb_groups": 0,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Track Atlas / OSM exact venue outline",
+      "realism_treatment": "Replaced low-resolution source with genuinely more detailed licensed aerial imagery. Where source coverage ends, prior real satellite context is retained and identified. Existing route geometry unchanged.",
+      "source_image_dimensions": [
+        5000,
+        2817
+      ],
+      "source_request": [
+        "https://wms.ngi.be/inspire/ortho/service?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=orthoimage_coverage&STYLES=&CRS=EPSG%3A3857&BBOX=660747.3528266106%2C6520229.1965064565%2C664419.03468157%2C6524366.828237939&WIDTH=2500&HEIGHT=2817&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+        "https://wms.ngi.be/inspire/ortho/service?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=orthoimage_coverage&STYLES=&CRS=EPSG%3A3857&BBOX=664419.03468157%2C6520229.1965064565%2C668090.7165365296%2C6524366.828237939&WIDTH=2500&HEIGHT=2817&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE"
+      ],
+      "file": "f1-spa-forest.webp",
+      "bytes": 3083736,
+      "sha256": "b89946437073d20ce62b21985aa1047424972fd11fb8f29b474efd9ee720c7c6",
+      "asset_revision": 5
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3083736,
+    "sha256": "b89946437073d20ce62b21985aa1047424972fd11fb8f29b474efd9ee720c7c6"
+  },
+  {
+    "id": "endurance-dubai",
+    "file": "endurance-dubai.webp",
+    "source": "AI-assisted satellite-based reconstruction",
+    "credit": "Contains modified Copernicus Sentinel data 2026; ESA / European Union; © OpenStreetMap contributors",
+    "license": "Copernicus Sentinel free and open data; ODbL 1.0 route data",
+    "link": "https://earth-search.aws.element84.com/v1/",
+    "classification": "AI-assisted photographic-style reconstruction from actual measured 10 m Sentinel-2 RGB reflectance and mapped Dubai Autodrome Grand Prix course (5,409 m vs official 5,390 m). Fine buildings, ground texture, shadows and markings illustrative; not new high-resolution photography. Pit route OSM-traced.",
+    "route_source": "https://api.openstreetmap.org/api/0.6/map",
+    "render_registration": {
+      "source": "dubai",
+      "source_meta": {
+        "bbox": [
+          6148302.723818675,
+          2881420.4086417235,
+          6150006.717535647,
+          2882378.905107521
+        ],
+        "crs": "EPSG:3857",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CN/2026/10/S2B_40RCN_20261019_0_L2A/TCI.tif",
+        "bands": {
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CN/2026/10/S2B_40RCN_20261019_0_L2A/B04.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CN/2026/10/S2B_40RCN_20261019_0_L2A/B03.tif",
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CN/2026/10/S2B_40RCN_20261019_0_L2A/B02.tif"
+        },
+        "source_date": "2026-10-19T07:02:40.599000Z",
+        "dimensions": [
+          450,
+          253
+        ],
+        "source_resolution_m": 10
+      },
+      "route_length_m": 5409.45,
+      "bounds": [
+        [
+          235.78947368340044,
+          302.2891076027033
+        ],
+        [
+          3604.210526316599,
+          1857.7108923972967
+        ]
+      ],
+      "pixels_per_m": 2.4875172186981183,
+      "orientation": 0
+    },
+    "generated_reconstruction": {
+      "method": "Photo-style image generated using exact geographically registered Sentinel + OSM scene reference, then local landmark and track-centre registration",
+      "generated_dimensions": [
+        1672,
+        941
+      ],
+      "output_dimensions": [
+        3840,
+        2160
+      ],
+      "landmark_matches": 279,
+      "route_samples": 561,
+      "valid_fraction": 1.0,
+      "route_centre_offset_px_at_1920x1080": {
+        "median": 1.5,
+        "p90": 3.0,
+        "p95": 3.5,
+        "max": 5.5
+      },
+      "note": "Illustrative inferred fine details; not real high-resolution surveyed photography. Original underlying mapped route geometry unchanged. Pit markings visually estimated, not measured."
+    },
+    "pit_paths": 1,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1820218,
+    "sha256": "e849d4e861761120bb3a570884eb70e0c018b72659f77f8a8ebe3069c16a720f"
+  },
+  {
+    "id": "endurance-barcelona",
+    "file": "endurance-barcelona.webp",
+    "reuse_photo": "f1-history-catalunya-5",
+    "source": "national orthophoto",
+    "credit": "© Instituto Geográfico Nacional / PNOA",
+    "license": "CC BY 4.0",
+    "link": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&SRS=EPSG%3A3857&BBOX=249402.46410165713%2C5095109.922353268%2C253294.42638108003%2C5098299.642053532&WIDTH=4096&HEIGHT=3351&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+    "source_date": "current orthophoto",
+    "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused. Existing 2021–22 chicane geometry matched, rather than substituting no-chicane layout.",
+    "source_credit_entry": {
+      "id": "f1-history-catalunya-5",
+      "theme_name": "Circuit de Barcelona-Catalunya (2021–2022)",
+      "source": "national orthophoto",
+      "credit": "© Instituto Geográfico Nacional / PNOA",
+      "license": "CC BY 4.0",
+      "source_date": "current orthophoto",
+      "link": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&SRS=EPSG%3A3857&BBOX=249402.46410165713%2C5095109.922353268%2C253294.42638108003%2C5098299.642053532&WIDTH=4096&HEIGHT=3351&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+      "actual_scenery": true,
+      "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+      "alignment": {
+        "id": "f1-history-catalunya-5",
+        "venue": "catalunya",
+        "country": "spain",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/spain/montmel%C3%B3/circuit-de-barcelona-catalunya/2021-.geo.json",
+        "ref_layout": "2021-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          2.2579015,
+          41.5694695
+        ],
+        "meters_per_degree": [
+          83284.25420638827,
+          111132.0
+        ],
+        "params": [
+          -0.0008243264552458909,
+          -4.971304604476722,
+          -39.59834139815486,
+          1.001758417589603
+        ],
+        "local_center": [
+          -5.0262674744034515,
+          -34.51982415213488
+        ],
+        "overlap_25m": 0.9768637532133676,
+        "median_error_m": 2.645771775597518,
+        "p90_error_m": 5.164570838997394,
+        "reverse_median_error_m": 2.645771775597518,
+        "bbox_lonlat": [
+          2.2423585807291664,
+          41.562868091027866,
+          2.2734447724764513,
+          41.57597239079195
+        ],
+        "bbox_m": [
+          -1294.4804396614707,
+          -733.6277818906098,
+          1294.5098561279117,
+          722.6792594909178
+        ],
+        "extent_m": [
+          2588.9902957893823,
+          1456.3070413815276
+        ]
+      },
+      "kerb_colours": "Illustrative red-and-white on reconstructed/macro routes; colour not claimed historically surveyed",
+      "kerb_groups": 17,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Original dated F1DB/Jules Roy credited source shape",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-history-catalunya-5.webp",
+      "bytes": 2864704,
+      "sha256": "1b1375520479e72cbce74df0dad254e24e8fa3122033ca551337fb51921e608a"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 2864704,
+    "sha256": "1b1375520479e72cbce74df0dad254e24e8fa3122033ca551337fb51921e608a"
+  },
+  {
+    "id": "endurance-portimao",
+    "file": "endurance-portimao.webp",
+    "reuse_photo": "f1-history-portimao-1",
+    "source": "national orthophoto",
+    "credit": "Fonte: Direção-Geral do Território (DGT), CC BY 4.0, dados tratados",
+    "license": "CC BY 4.0",
+    "link": "https://snig.dgterritorio.gov.pt/rndg/srv/api/records/96d83932-f957-40d6-a2ea-3a25751c4b2d",
+    "source_date": "2025",
+    "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-history-portimao-1",
+      "theme_name": "Algarve International Circuit (2020–2021)",
+      "source": "national orthophoto",
+      "credit": "Fonte: Direção-Geral do Território (DGT), CC BY 4.0, dados tratados",
+      "license": "CC BY 4.0",
+      "source_date": "2025",
+      "link": "https://snig.dgterritorio.gov.pt/rndg/srv/api/records/96d83932-f957-40d6-a2ea-3a25751c4b2d",
+      "actual_scenery": true,
+      "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+      "alignment": {
+        "id": "f1-history-portimao-1",
+        "venue": "portimao",
+        "country": "portugal",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/portugal/portim%C3%A3o/autodromo-internacional-do-algarve/2020-.geo.json",
+        "ref_layout": "2020-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          -8.628213,
+          37.231278
+        ],
+        "meters_per_degree": [
+          88632.95575004531,
+          111132.0
+        ],
+        "params": [
+          4.707944760908282,
+          -1.2716396908578922,
+          15.957264689501532,
+          0.9983963091585251
+        ],
+        "local_center": [
+          -14.52832131612722,
+          -1.5326518788896908
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 3.6504856730301913,
+        "p90_error_m": 5.506546956220454,
+        "reverse_median_error_m": 3.6504856730301913,
+        "bbox_lonlat": [
+          -8.642583511770098,
+          37.224841617398205,
+          -8.613819827495677,
+          37.23774558137771
+        ],
+        "bbox_m": [
+          -1273.70093382462,
+          -715.2880713031736,
+          1275.7094216784274,
+          718.7552536672906
+        ],
+        "extent_m": [
+          2549.4103555030474,
+          1434.0433249704643
+        ]
+      },
+      "kerb_colours": "Illustrative red-and-white on reconstructed/macro routes; colour not claimed historically surveyed",
+      "kerb_groups": 14,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Original dated F1DB/Jules Roy credited source shape",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-history-portimao-1.webp",
+      "bytes": 1490828,
+      "sha256": "512a28ced87c42ccb2548954345be35de654f0b87c13773870f135291aa57d3d"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1490828,
+    "sha256": "512a28ced87c42ccb2548954345be35de654f0b87c13773870f135291aa57d3d"
+  },
+  {
+    "id": "endurance-fuji",
+    "file": "endurance-fuji.webp",
+    "reuse_photo": "f1-history-fuji-2",
+    "source": "national orthophoto",
+    "credit": "Geospatial Information Authority of Japan (国土地理院); GSI Tiles (derivative artistic background)",
+    "license": "GSI Content Terms of Use; attribution, free published aerial imagery (non-survey artistic use)",
+    "link": "https://maps.gsi.go.jp/development/ichiran.html#ort",
+    "source_date": "GSI ortho imagery mosaic (2007 onward; flight date not verified)",
+    "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-history-fuji-2",
+      "theme_name": "Fuji Speedway (2007–2008)",
+      "source": "national orthophoto",
+      "credit": "Geospatial Information Authority of Japan (国土地理院); GSI Tiles (derivative artistic background)",
+      "license": "GSI Content Terms of Use; attribution, free published aerial imagery (non-survey artistic use)",
+      "source_date": "GSI ortho imagery mosaic (2007 onward; flight date not verified)",
+      "link": "https://maps.gsi.go.jp/development/ichiran.html#ort",
+      "actual_scenery": true,
+      "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+      "alignment": {
+        "id": "f1-history-fuji-2",
+        "venue": "fuji",
+        "country": "japan",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/japan/oyama/fuji-speedway/2007-2008.geo.json",
+        "ref_layout": "2007-2008",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          138.926896,
+          35.3705505
+        ],
+        "meters_per_degree": [
+          90773.15922381238,
+          111132.0
+        ],
+        "params": [
+          0.08510584730689974,
+          24.24436166583598,
+          -55.35619967130546,
+          0.9708606399991033
+        ],
+        "local_center": [
+          5.3098229117052504,
+          -35.6018504698082
+        ],
+        "overlap_25m": 0.9315789473684211,
+        "median_error_m": 8.698710915125236,
+        "p90_error_m": 22.630250587481086,
+        "reverse_median_error_m": 8.846013066252725,
+        "bbox_lonlat": [
+          138.91144899429233,
+          35.3633498859419,
+          138.9424300492656,
+          35.377584216582555
+        ],
+        "bbox_m": [
+          -1402.1735086348237,
+          -800.2186415048245,
+          1410.074727377708,
+          781.6709912522247
+        ],
+        "extent_m": [
+          2812.248236012532,
+          1581.8896327570492
+        ]
+      },
+      "kerb_colours": "Illustrative red-and-white on reconstructed/macro routes; colour not claimed historically surveyed",
+      "kerb_groups": 11,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Original dated F1DB/Jules Roy credited source shape",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-history-fuji-2.webp",
+      "bytes": 1215114,
+      "sha256": "4fde16d47391a75554c7b67fabcae7441f80759b1e7c84315c635da6d99e7cc1"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1215114,
+    "sha256": "4fde16d47391a75554c7b67fabcae7441f80759b1e7c84315c635da6d99e7cc1"
+  },
+  {
+    "id": "endurance-zolder",
+    "file": "endurance-zolder.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "© National Geographic Institute Belgium (NGI/IGN); © OpenStreetMap contributors",
+    "license": "CC BY 4.0 imagery; ODbL 1.0 route data",
+    "link": "https://publish.geo.be/geonetwork/srv/api/records/e59181f0-8469-44c6-8f6c-a5e1a4af15d5",
+    "classification": "Actual Belgian national orthophoto, modern raceway and mapped pit lane; verified 4,003 m closed loop near official 4,011 m.",
+    "route_source": "https://api.openstreetmap.org/api/0.6/map",
+    "render_registration": {
+      "source": "zolder",
+      "source_meta": {
+        "bbox": [
+          583142.2398879039,
+          6618399.5183204785,
+          587396.2877189531,
+          6620792.420225443
+        ],
+        "crs": "EPSG:3857",
+        "layer": "orthoimage_coverage",
+        "url": "https://wms.ngi.be/inspire/ortho/service?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=orthoimage_coverage&STYLES=&CRS=EPSG%3A3857&BBOX=583142.2398879039%2C6618399.5183204785%2C587396.2877189531%2C6620792.420225443&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+        "dimensions": [
+          3840,
+          2160
+        ]
+      },
+      "route_length_m": 4002.53,
+      "bounds": [
+        [
+          1106.6313830813006,
+          132.63157894723568
+        ],
+        [
+          2733.3686169185944,
+          2027.3684210527642
+        ]
+      ],
+      "pixels_per_m": 1.434061878328975,
+      "orientation": 0
+    },
+    "pit_paths": 1,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3631996,
+    "sha256": "2a3fb9061fc3fc2305ce78805e881059c9799c7ed41c906ef798a17183058907"
+  },
+  {
+    "id": "endurance-mount-panorama",
+    "file": "endurance-mount-panorama.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "© NSW DCS Spatial Services (extracted 2027-01-02); © OpenStreetMap contributors",
+    "license": "Creative Commons Attribution 3.0 Australia (NSW Imagery dataset); ODbL 1.0 route data",
+    "link": "https://data.nsw.gov.au/data/en/dataset/nsw-imagery",
+    "classification": "Actual NSW government imagery basemap, circuit roads 6,197 m mapped; OSM pit lane paths. Landscape rotation; actual physical Mount Panorama sign remains as photographed, not an added label. Source capture date not independently verified.",
+    "route_source": "https://github.com/chendo/opentrackdata/releases/tag/v0.1.0",
+    "render_registration": {
+      "source": "mount-panorama-rotated",
+      "source_meta": {
+        "bbox": [
+          16647177.682913153,
+          -3956521.1559452224,
+          16649740.9950369,
+          -3953303.903961619
+        ],
+        "crs": "EPSG:3857",
+        "camera_angle": 67,
+        "rotated_bounds": [
+          2863144.4111358305,
+          -16871088.587230254,
+          2865965.841511182,
+          -16869501.53264412
+        ],
+        "output_resolution": [
+          3840,
+          2160
+        ],
+        "url": "https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Imagery/MapServer/export?bbox=16647177.682913153%2C-3956521.1559452224%2C16649740.9950369%2C-3953303.903961619&bboxSR=3857&imageSR=3857&size=3263%2C4096&format=jpg&f=image&dpi=96",
+        "dimensions": [
+          3263,
+          4096
+        ]
+      },
+      "route_length_m": 6196.85,
+      "bounds": [
+        [
+          222.80900510027774,
+          124.24778761026052
+        ],
+        [
+          3617.190994900356,
+          2035.7522123897395
+        ]
+      ],
+      "pixels_per_m": 1.631197082057384,
+      "orientation": 67
+    },
+    "pit_paths": 2,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3362122,
+    "sha256": "c77b06a2452499c20b9312715bbe909aa93519a523c58b87b4ac01f65624b544"
+  },
+  {
+    "id": "endurance-silverstone",
+    "file": "endurance-silverstone.webp",
+    "reuse_photo": "f1-silverstone-rain",
+    "source": "Sentinel-2 satellite imagery; native 10 m macro scenery",
+    "credit": "Contains modified Copernicus Sentinel data 2026; ESA / European Union, Earth Search; Planet Labs, Inc. CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0 (SkySat derivative) + Copernicus Sentinel free and open data",
+    "link": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/U/XC/2026/5/S2C_30UXC_20260525_0_L2A/TCI.tif",
+    "source_date": "2026-05-25T11:16:46.224000Z",
+    "classification": "Actual aerial photo with mapped modern route",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-silverstone-rain",
+      "theme_name": "Silverstone Circuit",
+      "source": "Sentinel-2 satellite imagery; native 10 m macro scenery",
+      "credit": "Contains modified Copernicus Sentinel data 2026; ESA / European Union, Earth Search; Planet Labs, Inc. CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0 (SkySat derivative) + Copernicus Sentinel free and open data",
+      "source_date": "2026-05-25T11:16:46.224000Z",
+      "link": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/U/XC/2026/5/S2C_30UXC_20260525_0_L2A/TCI.tif",
+      "actual_scenery": true,
+      "classification": "Actual aerial photo with mapped modern route",
+      "alignment": {
+        "id": "f1-silverstone-rain",
+        "venue": "silverstone",
+        "country": "uk",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/uk/silverstone/silverstone-circuit/1950-.geo.json",
+        "ref_layout": "1950-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          -1.016775,
+          52.0712245
+        ],
+        "meters_per_degree": [
+          68426.33591000304,
+          111132.0
+        ],
+        "params": [
+          6.278851397935451,
+          57.57522881651366,
+          89.90800330016968,
+          1.0001655018213622
+        ],
+        "local_center": [
+          58.319503258195965,
+          91.43678278573165
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 2.2775248708056965,
+        "p90_error_m": 4.815145957782377,
+        "reverse_median_error_m": 2.2775248708056965,
+        "bbox_lonlat": [
+          -1.0446098651476685,
+          52.0615782702023,
+          -0.9889997400829542,
+          52.08083845959367
+        ],
+        "bbox_m": [
+          -1904.6378326040083,
+          -1072.0048098781651,
+          1900.5592650714132,
+          1068.4185575642593
+        ],
+        "extent_m": [
+          3805.1970976754214,
+          2140.4233674424245
+        ]
+      },
+      "kerb_colours": "Existing real painted kerbs preserved; no invented paint",
+      "kerb_groups": 0,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": {
+        "venue": "silverstone",
+        "path": "sky-photos/silverstone.jpg",
+        "source": "Planet Labs SkySat",
+        "license": "CC BY-SA 4.0",
+        "credit": "Planet Labs, Inc.",
+        "url": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit%2C_July_2%2C_2018_SkySat.jpg",
+        "date": "Silverstone Circuit, July 2, 2018 SkySat.jpg",
+        "size": [
+          4000,
+          2249
+        ],
+        "photo_to_venue_px": [
+          [
+            0.16469460890080298,
+            -0.0043997445529046705,
+            33.70640083389482
+          ],
+          [
+            0.0043997445529046705,
+            0.16469460890080298,
+            90.89071817761376
+          ]
+        ],
+        "georef_venue": "venue-imagery/silverstone.jpg",
+        "matches": 86,
+        "median_residual_px": 1.2534012154927257,
+        "matched_area_fraction": 0.5396472811698914,
+        "coverage": 0.9970662133487654
+      },
+      "route_data": "Track Atlas / OSM exact venue outline",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-silverstone-rain.webp",
+      "bytes": 1591008,
+      "sha256": "59315d82088ad3be22c1c246866107ce7c2955be8afef11ef770b8720cfe6ced"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1591008,
+    "sha256": "59315d82088ad3be22c1c246866107ce7c2955be8afef11ef770b8720cfe6ced"
+  },
+  {
+    "id": "endurance-cota",
+    "file": "endurance-cota.webp",
+    "reuse_photo": "f1-cota",
+    "source": "national orthophoto",
+    "credit": "USDA, USGS The National Map: Orthoimagery",
+    "license": "Public domain",
+    "link": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-10870255.268528607%2C3519494.41503256%2C-10866870.265452564%2C3522268.648225596&bboxSR=3857&imageSR=3857&size=4096%2C3351&format=jpg&f=image&dpi=96",
+    "source_date": "current NAIP orthophoto",
+    "classification": "Actual aerial photo with mapped modern route",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-cota",
+      "theme_name": "Circuit of the Americas",
+      "source": "national orthophoto",
+      "credit": "USDA, USGS The National Map: Orthoimagery",
+      "license": "Public domain",
+      "source_date": "current NAIP orthophoto",
+      "link": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-10870255.268528607%2C3519494.41503256%2C-10866870.265452564%2C3522268.648225596&bboxSR=3857&imageSR=3857&size=4096%2C3351&format=jpg&f=image&dpi=96",
+      "actual_scenery": true,
+      "classification": "Actual aerial photo with mapped modern route",
+      "alignment": {
+        "id": "f1-cota",
+        "venue": "austin",
+        "country": "united-states",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/united-states/austin/circuit-of-the-americas/2012-.geo.json",
+        "ref_layout": "2012-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          -97.6339605,
+          30.134742
+        ],
+        "meters_per_degree": [
+          96274.78633461455,
+          111132.0
+        ],
+        "params": [
+          0.0016697047139685125,
+          -56.39233244850052,
+          77.2396598704885,
+          1.0045681899006706
+        ],
+        "local_center": [
+          -60.052957107814265,
+          76.78332446682323
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 3.3519274435992217,
+        "p90_error_m": 4.756474602557258,
+        "reverse_median_error_m": 3.366139097114688,
+        "bbox_lonlat": [
+          -97.64602150066584,
+          30.128852595516246,
+          -97.62182270139404,
+          30.140644658145046
+        ],
+        "bbox_m": [
+          -1161.170262085032,
+          -654.5012990885193,
+          1168.563967361802,
+          655.9742049753247
+        ],
+        "extent_m": [
+          2329.734229446834,
+          1310.475504063844
+        ]
+      },
+      "kerb_colours": "Existing real painted kerbs preserved; no invented paint",
+      "kerb_groups": 0,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Track Atlas / OSM exact venue outline",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-cota.webp",
+      "bytes": 739010,
+      "sha256": "704b501be6c4c00f9fdd9419b42548a7841c21627447a302b188ada9bc1ee1e9"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 739010,
+    "sha256": "704b501be6c4c00f9fdd9419b42548a7841c21627447a302b188ada9bc1ee1e9"
+  },
+  {
+    "id": "endurance-sebring",
+    "file": "endurance-sebring.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "USDA, USGS The National Map Orthoimagery; © OpenStreetMap contributors",
+    "license": "Public domain imagery; ODbL 1.0 route data",
+    "link": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+    "classification": "Actual government aerial photo; current IMSA course (Sebring hosted a 24-hour event in 2021), measured Track Atlas track geometry and OSM pit section. Concrete apron remains real colour; route contrast enhanced.",
+    "route_source": "https://github.com/tobi/track-atlas/blob/main/tracks/sebring/raw/layers/imsa.surface.geojson",
+    "render_registration": {
+      "source": "sebring-nationalmap",
+      "source_meta": {
+        "bbox": [
+          -9057225.310173726,
+          3179513.1988292574,
+          -9054948.263659405,
+          3180794.037493563
+        ],
+        "crs": "EPSG:3857",
+        "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/export?bbox=-9057225.310173726%2C3179513.1988292574%2C-9054948.263659405%2C3180794.037493563&bboxSR=3857&imageSR=3857&size=3840%2C2160&format=jpg&f=image&dpi=96",
+        "dimensions": [
+          3840,
+          2160
+        ]
+      },
+      "route_length_m": 5844.71,
+      "bounds": [
+        [
+          782.9370158236817,
+          132.63157894754752
+        ],
+        [
+          3057.062984173177,
+          2027.3684210532376
+        ]
+      ],
+      "pixels_per_m": 1.9003899466571597,
+      "orientation": 0
+    },
+    "pit_paths": 1,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 837890,
+    "sha256": "9cc6679450bb713ea3790ce37355c35a661d15c08c73eec1bd63dbba226cbd95"
+  },
+  {
+    "id": "endurance-paul-ricard",
+    "file": "endurance-paul-ricard.webp",
+    "reuse_photo": "f1-history-paul-ricard-3",
+    "source": "archival orthophoto",
+    "credit": "© IGN – BD ORTHO, 2016-2020",
+    "license": "Licence ouverte Etalab 2.0",
+    "link": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=EPSG%3A3857&BBOX=642368.5427612329%2C5348670.54986147%2C646921.7771014558%2C5352402.225638023&WIDTH=4096&HEIGHT=3357&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+    "source_date": "2016-2020 mosaic; exact flight date not confirmed",
+    "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-history-paul-ricard-3",
+      "theme_name": "Circuit Paul Ricard (2018–2022)",
+      "source": "archival orthophoto",
+      "credit": "© IGN – BD ORTHO, 2016-2020",
+      "license": "Licence ouverte Etalab 2.0",
+      "source_date": "2016-2020 mosaic; exact flight date not confirmed",
+      "link": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=EPSG%3A3857&BBOX=642368.5427612329%2C5348670.54986147%2C646921.7771014558%2C5352402.225638023&WIDTH=4096&HEIGHT=3357&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+      "actual_scenery": true,
+      "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+      "alignment": {
+        "id": "f1-history-paul-ricard-3",
+        "venue": "paul-ricard",
+        "country": "france",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/france/le-castellet/circuit-paul-ricard/2018-.geo.json",
+        "ref_layout": "2018-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          5.790946,
+          43.25284
+        ],
+        "meters_per_degree": [
+          81078.475539315,
+          111132.0
+        ],
+        "params": [
+          0.0069994073130585305,
+          103.88647162264374,
+          9.89466176093398,
+          0.994962575651835
+        ],
+        "local_center": [
+          101.17762573044149,
+          11.28501458005485
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 3.0162969531971484,
+        "p90_error_m": 5.25298581571638,
+        "reverse_median_error_m": 3.0186717089760586,
+        "bbox_lonlat": [
+          5.773317919158566,
+          43.24557003123448,
+          5.808654317043624,
+          43.26007147515035
+        ],
+        "bbox_m": [
+          -1429.2579213072713,
+          -807.9261688501588,
+          1435.7633502639346,
+          803.6482964086447
+        ],
+        "extent_m": [
+          2865.021271571206,
+          1611.5744652588035
+        ]
+      },
+      "kerb_colours": "Illustrative red-and-white on reconstructed/macro routes; colour not claimed historically surveyed",
+      "kerb_groups": 16,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Original dated F1DB/Jules Roy credited source shape",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-history-paul-ricard-3.webp",
+      "bytes": 2056198,
+      "sha256": "2573172682e43f9611ec1a5b1de524a84b0643a69143497ff25d8c06677ffc2f"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 2056198,
+    "sha256": "2573172682e43f9611ec1a5b1de524a84b0643a69143497ff25d8c06677ffc2f"
+  },
+  {
+    "id": "endurance-brno",
+    "file": "endurance-brno.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "© Czech Office for Surveying, Mapping and Cadastre (ČÚZK); © OpenStreetMap contributors",
+    "license": "CC BY 4.0 imagery; ODbL 1.0 route data",
+    "link": "https://geoportal.cuzk.gov.cz/",
+    "classification": "Actual Czech current ortho (2024–2025 series); geographically correct modern Grand Prix course, 5,404 m mapped vs 5,403 m official. Pit lane mapped adjacent paved ways; fallback orientation corrected from prior reflected route.",
+    "route_source": "https://api.openstreetmap.org/api/0.6/map",
+    "render_registration": {
+      "source": "brno",
+      "source_meta": {
+        "bbox": [
+          1829805.3715195376,
+          6308894.787053067,
+          1833028.1549355378,
+          6310707.602724567
+        ],
+        "crs": "EPSG:3857",
+        "url": "https://ags.cuzk.gov.cz/arcgis1/rest/services/ORTOFOTO_WM/MapServer/export?bbox=1829805.3715195376%2C6308894.787053067%2C1833028.1549355378%2C6310707.602724567&bboxSR=3857&imageSR=3857&size=3840%2C2160&format=jpg&f=image&dpi=96",
+        "dimensions": [
+          3840,
+          2160
+        ]
+      },
+      "route_length_m": 5404.33,
+      "bounds": [
+        [
+          235.78947368401097,
+          309.2763562248466
+        ],
+        [
+          3604.2105263157114,
+          1850.7236437740437
+        ]
+      ],
+      "pixels_per_m": 1.8237014741695095,
+      "orientation": 0
+    },
+    "pit_paths": 3,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3538332,
+    "sha256": "2f46bd88d9cad52a38c34f3097d8fa96926c1093754a54172eea6b1a67bfed9d"
+  },
+  {
+    "id": "endurance-slovakia",
+    "file": "endurance-slovakia.webp",
+    "source": "AI-assisted satellite-based reconstruction",
+    "credit": "Contains modified Copernicus Sentinel data 2026; ESA / European Union; © OpenStreetMap contributors",
+    "license": "Copernicus Sentinel free and open data; ODbL 1.0 route data",
+    "link": "https://earth-search.aws.element84.com/v1/",
+    "classification": "AI-assisted photographic-style reconstruction from actual measured 10 m Sentinel-2 RGB reflectance and mapped full raceway (5,922 m). Fine buildings, fields, texture, shadows, kerbs and markings illustrative; not new high-resolution photography. Pit-position approximated from actual adjacent mapped service ways, not independently surveyed.",
+    "route_source": "https://api.openstreetmap.org/api/0.6/map",
+    "render_registration": {
+      "source": "slovakia",
+      "source_meta": {
+        "bbox": [
+          1953904.696911258,
+          6115017.846450132,
+          1957191.1868058227,
+          6116866.4970158255
+        ],
+        "crs": "EPSG:3857",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/XP/2026/5/S2B_33UXP_20260526_0_L2A/TCI.tif",
+        "bands": {
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/XP/2026/5/S2B_33UXP_20260526_0_L2A/B04.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/XP/2026/5/S2B_33UXP_20260526_0_L2A/B03.tif",
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/XP/2026/5/S2B_33UXP_20260526_0_L2A/B02.tif"
+        },
+        "source_date": "2026-05-26T09:57:13.942000Z",
+        "dimensions": [
+          450,
+          253
+        ],
+        "source_resolution_m": 10
+      },
+      "route_length_m": 5921.85,
+      "bounds": [
+        [
+          1092.3324175199127,
+          132.63157894813205
+        ],
+        [
+          2747.6675824798153,
+          2027.368421052956
+        ]
+      ],
+      "pixels_per_m": 1.7480322582910062,
+      "orientation": 0
+    },
+    "generated_reconstruction": {
+      "method": "Photo-style image generated using exact geographically registered Sentinel + OSM scene reference, then local landmark and track-centre registration",
+      "generated_dimensions": [
+        1672,
+        941
+      ],
+      "output_dimensions": [
+        3840,
+        2160
+      ],
+      "landmark_matches": 165,
+      "route_samples": 432,
+      "valid_fraction": 0.9907407407407407,
+      "route_centre_offset_px_at_1920x1080": {
+        "median": 1.5,
+        "p90": 3.5,
+        "p95": 4.0,
+        "max": 5.0
+      },
+      "note": "Illustrative inferred fine details; not real high-resolution surveyed photography. Original underlying mapped route geometry unchanged. Pit markings visually estimated, not measured."
+    },
+    "pit_paths": 2,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1741798,
+    "sha256": "32e017eca4483ce58da526defdf028bc5f00e115a171a3c60186d0159eda6bfb"
+  },
+  {
+    "id": "endurance-mexico",
+    "file": "endurance-mexico.webp",
+    "reuse_photo": "f1-mexico-city",
+    "source": "Sentinel-2 satellite imagery; native 10 m macro scenery",
+    "credit": "Contains modified Copernicus Sentinel data 2026; ESA / European Union, Earth Search; Planet Labs, Inc. CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0 (SkySat derivative) + Copernicus Sentinel free and open data",
+    "link": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/Q/MG/2026/4/S2C_14QMG_20260430_0_L2A/TCI.tif",
+    "source_date": "2026-04-30T17:18:30.133000Z",
+    "classification": "Actual aerial photo with mapped modern route",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-mexico-city",
+      "theme_name": "Autodromo Hermanos Rodriguez",
+      "source": "Sentinel-2 satellite imagery; native 10 m macro scenery",
+      "credit": "Contains modified Copernicus Sentinel data 2026; ESA / European Union, Earth Search; Planet Labs, Inc. CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0 (SkySat derivative) + Copernicus Sentinel free and open data",
+      "source_date": "2026-04-30T17:18:30.133000Z",
+      "link": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/Q/MG/2026/4/S2C_14QMG_20260430_0_L2A/TCI.tif",
+      "actual_scenery": true,
+      "classification": "Actual aerial photo with mapped modern route",
+      "alignment": {
+        "id": "f1-mexico-city",
+        "venue": "mexico-city",
+        "country": "mexico",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/mexico/mexico-city/aut%C3%B3dromo-hermanos-rodr%C3%ADguez/2015-.geo.json",
+        "ref_layout": "2015-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          -99.0899725,
+          19.401727
+        ],
+        "meters_per_degree": [
+          104998.43170515363,
+          111132.0
+        ],
+        "params": [
+          -0.0019111493182719665,
+          83.91184695098099,
+          141.7878592030646,
+          0.9996078761152772
+        ],
+        "local_center": [
+          83.5445958661202,
+          142.54871309028047
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 1.275038074723651,
+        "p90_error_m": 2.5006446906924835,
+        "reverse_median_error_m": 1.275038074723651,
+        "bbox_lonlat": [
+          -99.10097443610923,
+          19.39587621667322,
+          -99.07895502494033,
+          19.40757853506388
+        ],
+        "bbox_m": [
+          -1155.1860371889716,
+          -650.209252671874,
+          1156.817602617165,
+          650.292794719078
+        ],
+        "extent_m": [
+          2312.0036398061366,
+          1300.502047390952
+        ]
+      },
+      "kerb_colours": "Existing real painted kerbs preserved; no invented paint",
+      "kerb_groups": 0,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": {
+        "venue": "mexico-city",
+        "path": "sky-photos/mexico-city.jpg",
+        "source": "Planet Labs SkySat",
+        "license": "CC BY-SA 4.0",
+        "credit": "Planet Labs, Inc.",
+        "url": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez%2C_June_4%2C_2018_SkySat.jpg",
+        "date": "Autódromo Hermanos Rodríguez, June 4, 2018 SkySat.jpg",
+        "size": [
+          2279,
+          1709
+        ],
+        "photo_to_venue_px": [
+          [
+            0.13375869906715812,
+            0.0004294172321284658,
+            169.98267203438616
+          ],
+          [
+            -0.0004294172321284658,
+            0.13375869906715812,
+            189.69052034105474
+          ]
+        ],
+        "georef_venue": "venue-imagery/mexico-city.jpg",
+        "matches": 18,
+        "median_residual_px": 1.0488042466800325,
+        "matched_area_fraction": 0.1392294317483902,
+        "coverage": 0.790705536265432
+      },
+      "route_data": "Track Atlas / OSM exact venue outline",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-mexico-city.webp",
+      "bytes": 1371892,
+      "sha256": "7f01e1336259faae776edbe5ff2481a77609c45df13e20effe9d7ba851f02d43"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1371892,
+    "sha256": "7f01e1336259faae776edbe5ff2481a77609c45df13e20effe9d7ba851f02d43"
+  },
+  {
+    "id": "endurance-magny-cours",
+    "file": "endurance-magny-cours.webp",
+    "reuse_photo": "f1-history-magny-cours-3",
+    "source": "archival orthophoto",
+    "credit": "© IGN – BD ORTHO, 2000-2005",
+    "license": "Licence ouverte Etalab 2.0",
+    "link": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2000-2005&STYLES=&CRS=EPSG%3A3857&BBOX=350421.301754825%2C5918334.11576405%2C354154.70979591255%2C5921393.889810943&WIDTH=4096&HEIGHT=3357&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+    "source_date": "2000-2005 mosaic; exact flight date not confirmed",
+    "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-history-magny-cours-3",
+      "theme_name": "Circuit de Nevers Magny-Cours (2003–2008)",
+      "source": "archival orthophoto",
+      "credit": "© IGN – BD ORTHO, 2000-2005",
+      "license": "Licence ouverte Etalab 2.0",
+      "source_date": "2000-2005 mosaic; exact flight date not confirmed",
+      "link": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2000-2005&STYLES=&CRS=EPSG%3A3857&BBOX=350421.301754825%2C5918334.11576405%2C354154.70979591255%2C5921393.889810943&WIDTH=4096&HEIGHT=3357&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE",
+      "actual_scenery": true,
+      "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+      "alignment": {
+        "id": "f1-history-magny-cours-3",
+        "venue": "magny-cours",
+        "country": "france",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/france/magny-cours/circuit-de-nevers-magny-cours/1991-2008.geo.json",
+        "ref_layout": "1991-2008",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          3.164657,
+          46.863755999999995
+        ],
+        "meters_per_degree": [
+          76113.43818692844,
+          111132.0
+        ],
+        "params": [
+          0.004451364833103604,
+          126.73578955749635,
+          -14.362576585264717,
+          1.0086690866183665
+        ],
+        "local_center": [
+          126.57096565480923,
+          -14.820509424099658
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 3.133257869171325,
+        "p90_error_m": 5.128275099927641,
+        "reverse_median_error_m": 3.1622602024118134,
+        "bbox_lonlat": [
+          3.1497390883874026,
+          46.85801686449024,
+          3.1795673900059604,
+          46.869508272974734
+        ],
+        "bbox_m": [
+          -1135.4535434034858,
+          -637.8016074702235,
+          1134.8810480616596,
+          639.2616002289209
+        ],
+        "extent_m": [
+          2270.3345914651454,
+          1277.0632076991444
+        ]
+      },
+      "kerb_colours": "Illustrative red-and-white on reconstructed/macro routes; colour not claimed historically surveyed",
+      "kerb_groups": 14,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Original dated F1DB/Jules Roy credited source shape",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-history-magny-cours-3.webp",
+      "bytes": 1287666,
+      "sha256": "c79a120260a8a8ae13e99d740289d3e7a01d3bc1523ebcc196ba950a65537561"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1287666,
+    "sha256": "c79a120260a8a8ae13e99d740289d3e7a01d3bc1523ebcc196ba950a65537561"
+  },
+  {
+    "id": "endurance-hockenheim",
+    "file": "endurance-hockenheim.webp",
+    "reuse_photo": "f1-history-hockenheimring-4",
+    "source": "archival orthophoto",
+    "credit": "Datenquelle: LGL, www.lgl-bw.de, dl-de/by-2-0",
+    "license": "Datenlizenz Deutschland – Namensnennung – Version 2.0",
+    "link": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2010-2019?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2015&STYLES=&CRS=EPSG%3A3857&BBOX=951781.6462824891%2C6328138.792804505%2C960130.6080919844%2C6334971.755929065&WIDTH=4096&HEIGHT=3352&FORMAT=image%2Fpng&TRANSPARENT=TRUE",
+    "source_date": "2015",
+    "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+    "layout_verification": "Existing endurance route matched to current F1 artwork route by normalized curve similarity and venue layout review; exact image bytes reused.",
+    "source_credit_entry": {
+      "id": "f1-history-hockenheimring-4",
+      "theme_name": "Hockenheimring (2002–2019)",
+      "source": "archival orthophoto",
+      "credit": "Datenquelle: LGL, www.lgl-bw.de, dl-de/by-2-0",
+      "license": "Datenlizenz Deutschland – Namensnennung – Version 2.0",
+      "source_date": "2015",
+      "link": "https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_HIST_DOP_2010-2019?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=2015&STYLES=&CRS=EPSG%3A3857&BBOX=951781.6462824891%2C6328138.792804505%2C960130.6080919844%2C6334971.755929065&WIDTH=4096&HEIGHT=3352&FORMAT=image%2Fpng&TRANSPARENT=TRUE",
+      "actual_scenery": true,
+      "classification": "Georeferenced historical route reconstruction on real aerial scenery",
+      "alignment": {
+        "id": "f1-history-hockenheimring-4",
+        "venue": "hockenheimring",
+        "country": "germany",
+        "status": "aligned",
+        "ref": "https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/germany/hockenheim/hockenheimring/1970-.geo.json",
+        "ref_layout": "1970-",
+        "year_overlap": 1.0,
+        "origin_lonlat": [
+          8.574261499999999,
+          49.329716000000005
+        ],
+        "meters_per_degree": [
+          72547.81349142069,
+          111132.0
+        ],
+        "params": [
+          -0.012518823407663063,
+          -121.1919604043114,
+          23.120962281654826,
+          0.9976918838025588
+        ],
+        "local_center": [
+          -114.28308594074899,
+          25.46059574787102
+        ],
+        "overlap_25m": 1.0,
+        "median_error_m": 5.611621800725286,
+        "p90_error_m": 11.091876252866898,
+        "reverse_median_error_m": 5.602321914639724,
+        "bbox_lonlat": [
+          8.55973663994695,
+          49.32442106070823,
+          8.588631398183304,
+          49.33503133935361
+        ],
+        "bbox_m": [
+          -1053.7468381175431,
+          -588.4371933733759,
+          1042.5046932931104,
+          590.7042930451167
+        ],
+        "extent_m": [
+          2096.2515314106536,
+          1179.1414864184926
+        ]
+      },
+      "kerb_colours": "Illustrative red-and-white on reconstructed/macro routes; colour not claimed historically surveyed",
+      "kerb_groups": 14,
+      "pit_boxes": "Illustrative white pit stalls; historical pit lane geometry estimated",
+      "image_resolution": [
+        3840,
+        2160
+      ],
+      "sky_photo": null,
+      "route_data": "Original dated F1DB/Jules Roy credited source shape",
+      "realism_treatment": "Mild photo contrast and actual high-resolution detail enhancement; illustrative textured asphalt and edge paint on reconstruction only; actual track geometry unchanged.",
+      "file": "f1-history-hockenheimring-4.webp",
+      "bytes": 1858368,
+      "sha256": "6789d9b74b5a40af62574fe715dcab29d76dc07f18514868bf9c80b55ae1cb50"
+    },
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 1858368,
+    "sha256": "6789d9b74b5a40af62574fe715dcab29d76dc07f18514868bf9c80b55ae1cb50"
+  },
+  {
+    "id": "endurance-tokachi",
+    "file": "endurance-tokachi.webp",
+    "source": "Actual aerial orthophoto",
+    "credit": "Geospatial Information Authority of Japan (国土地理院); © OpenStreetMap contributors",
+    "license": "GSI Content Terms of Use (attribution); ODbL 1.0 route data",
+    "link": "https://maps.gsi.go.jp/development/ichiran.html#ort",
+    "classification": "Actual GSI aerial mosaic; 5,091 m Grand Prix loop verified from OSM, main-straight pits; prior mirrored offline SVG corrected. Source flight date not independently verified.",
+    "route_source": "https://api.openstreetmap.org/api/0.6/map",
+    "render_registration": {
+      "source": "tokachi",
+      "source_meta": {
+        "bbox": [
+          15949681.590515686,
+          5255034.9388419185,
+          15952042.922708848,
+          5256363.1882005725
+        ],
+        "crs": "EPSG:3857",
+        "url": "https://maps.gsi.go.jp/development/ichiran.html#ort",
+        "tile_template": "https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg",
+        "z": 18,
+        "dimensions": [
+          3840,
+          2160
+        ]
+      },
+      "route_length_m": 5090.73,
+      "bounds": [
+        [
+          235.78947368293515,
+          475.1732677435848
+        ],
+        [
+          3604.2105263140356,
+          1684.8267322549007
+        ]
+      ],
+      "pixels_per_m": 2.2102539923959474,
+      "orientation": 0
+    },
+    "pit_paths": 1,
+    "kerbs": "Existing real visible kerbs retained in source photography; illustrative road edge treatment. Reconstructed colours/paint extent inferred where present.",
+    "image_resolution": [
+      3840,
+      2160
+    ],
+    "bytes": 3423694,
+    "sha256": "81e53c33a000add9b775da0a3d3c7ab5dca9e9ce2445c0b92c8ac21dce9bccfb"
+  }
+]

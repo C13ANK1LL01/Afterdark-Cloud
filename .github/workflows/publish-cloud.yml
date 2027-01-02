@@ -1,7 +1,7 @@
 name: Publish Afterdark Cloud binary
 on:
   push:
-    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2]
+    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3]
     paths:
       - 'dist/Afterdark-Cloud-*-Setup.exe'
       - 'dist/Afterdark-Cloud-*-Setup.exe.gz'

@@ -1,0 +1,3 @@
+PASS base+0x0: real WM_SETICON and tray paths; exact own .lnk pins (incl renamed, Unicode/uppercase; no reparse/alias) only; same selection; reset; startup restore; no-pin and failed API/COM/folder
+PASS base+0x50000000: real WM_SETICON and tray paths; exact own .lnk pins (incl renamed, Unicode/uppercase; no reparse/alias) only; same selection; reset; startup restore; no-pin and failed API/COM/folder
+All native emulation fixtures passed. Windows Explorer UI not emulated.

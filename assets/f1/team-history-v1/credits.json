@@ -1,0 +1,5265 @@
+[
+  {
+    "id": "afm",
+    "displayName": "AFM",
+    "country": "Germany",
+    "first": 1952,
+    "last": 1953,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:AFM badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:AFM_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "AFM badge, Hamburg Prototyp Museum, 2015",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-afm.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-afm.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "alfa-romeo",
+    "displayName": "Alfa Romeo",
+    "country": "Italy",
+    "first": 1950,
+    "last": 2023,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Alfa Romeo 177 in Museo Storico Alfa Romeo (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_177_in_Museo_Storico_Alfa_Romeo_(2).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "traumautoarchiv.de",
+      "description": "Alfa Romeo 177 Formula One car",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Alfa Romeo F1 Team Stake Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_F1_Team_Stake_Logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Alfa Romeo - Sauber Group",
+      "description": "The official logo of Alfa Romeo F1 Team Stake.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-alfa-romeo.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-alfa-romeo.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-alfa-romeo-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "alta",
+    "displayName": "Alta",
+    "country": "United Kingdom",
+    "first": 1950,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Alta F2 Doningon 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alta_F2_Doningon_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "An Alta F2 racing car with its bonnet removed, photographed in the paddock at the VSCC SeeRed race meeting, Donington Park, September 2007.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Alta badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alta_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Alta badge, Goodwood Festival of Speed, 2013",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-alta.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-alta.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-alta-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "arzani-volpini",
+    "displayName": "Arzani-Volpini",
+    "country": "Italy",
+    "first": 1955,
+    "last": 1955,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-arzani-volpini.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-arzani-volpini.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "aston-butterworth",
+    "displayName": "Aston Butterworth",
+    "country": "United Kingdom",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Aston Butterworth NB42 at Crystal Palace 2015.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aston_Butterworth_NB42_at_Crystal_Palace_2015.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Eagleash",
+      "description": "Aston Butterworth NB42",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-aston-butterworth.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-aston-butterworth.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "aston-martin",
+    "displayName": "Aston Martin",
+    "country": "United Kingdom",
+    "first": 1959,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2025 Japan GP - Aston Martin - Fernando Alonso - FP1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Fernando_Alonso_-_FP1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Liauzh",
+      "description": "2025 Japan GP - Aston Martin - Fernando Alonso - FP1",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-aston-martin.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-aston-martin.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "balsa",
+    "displayName": "Balsa",
+    "country": "Germany",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-balsa.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-balsa.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "behra-porsche",
+    "displayName": "Behra-Porsche",
+    "country": "Germany",
+    "first": 1959,
+    "last": 1960,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-behra-porsche.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-behra-porsche.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "brm",
+    "displayName": "BRM",
+    "country": "United Kingdom",
+    "first": 1951,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:BRM P153.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BRM_P153.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "A Yardley-sponsored BRM P153. In the Donington Collection museum, Leicestershire, UK.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-brm.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-brm.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "bugatti",
+    "displayName": "Bugatti",
+    "country": "France",
+    "first": 1956,
+    "last": 1956,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Bugatti logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Bugatti",
+      "description": "Official logo of  Bugatti",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-bugatti.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-bugatti.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "cisitalia",
+    "displayName": "Cisitalia",
+    "country": "Italy",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Emblem Cisitalia.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Emblem_Cisitalia.JPG",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Buch-t",
+      "description": "Emblem Cisitalia",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-cisitalia.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-cisitalia.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "connaught",
+    "displayName": "Connaught",
+    "country": "United Kingdom",
+    "first": 1952,
+    "last": 1959,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Connaught Type B Donington 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Connaught_Type_B_Donington_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "An ex-Rob Walker Racing Connaught Type B returnes to the pit lane after practice during the VSCC SeeRed race meeting, Donington Park, September 2007. File naming error was my origina misidentification... sorry.  Pyrope  (  talk  ) 17:10, 7 March 2009 (UTC)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Connaught badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Connaught_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Connaught Engineering badge, Goodwood Revival Meeting 2021",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-connaught.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-connaught.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-connaught-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "cooper",
+    "displayName": "Cooper",
+    "country": "United Kingdom",
+    "first": 1950,
+    "last": 1969,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Cooper T51 rear Donington.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cooper_T51_rear_Donington.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "A works Cooper T51 Formula One car of 1959, the first mid-engined F1 car to win the World Championship. In the Donington Grand Prix Collection museum, Leics., UK.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-cooper.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-cooper.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "emeryson",
+    "displayName": "Emeryson",
+    "country": "United Kingdom",
+    "first": 1956,
+    "last": 1962,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1961 Emeryson-Climax at the 2018 Historic Grand Prix of Monaco.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1961_Emeryson-Climax_at_the_2018_Historic_Grand_Prix_of_Monaco.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "1961 Emeryson-Climax at the Monaco Historique 2018, driven by Michael Kerry",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Emeryson car badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Emeryson_car_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "The Emeryson badge, from the Formula Junior car of 1960.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-emeryson.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-emeryson.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-emeryson-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "emw",
+    "displayName": "EMW",
+    "country": "Germany",
+    "first": 1953,
+    "last": 1953,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-emw.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-emw.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "era",
+    "displayName": "ERA",
+    "country": "United Kingdom",
+    "first": 1950,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:ERA R6B Donington 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ERA_R6B_Donington_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "ERA R6B in the paddock of the VSCC SeeRed race meeting, Donington Park, September 2007. ERA R6B was originally purchased by Bentley Boy, Le Mans-winner and founder of the BRDC, Dr. Dudley Benjafield.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-era.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-era.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "ferrari",
+    "displayName": "Ferrari",
+    "country": "Italy",
+    "first": 1950,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Ferrari 500 F2 front-left Donington Grand Prix Collection.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ferrari_500_F2_front-left_Donington_Grand_Prix_Collection.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Morio",
+      "description": "1952 Ferrari 500 F2",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Ferrari logo on the side of the 1952 Ferrari 500 at the Donington Grand Prix collection (14478670940).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ferrari_logo_on_the_side_of_the_1952_Ferrari_500_at_the_Donington_Grand_Prix_collection_(14478670940).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Ben Sutherland  from Crystal Palace, London, UK",
+      "description": "Ferrari logo on the side of the 1952 Ferrari 500 at the Donington Grand Prix collection",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ferrari.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ferrari.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-ferrari-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "frazer-nash",
+    "displayName": "Frazer-Nash",
+    "country": "United Kingdom",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:FrazerNash badge.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:FrazerNash_badge.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Motacilla",
+      "description": "Badge of Frazer-Nash Semmence Special sports car, photographed in Oxford in 2008",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-frazer-nash.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-frazer-nash.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "fry",
+    "displayName": "Fry",
+    "country": "United Kingdom",
+    "first": 1959,
+    "last": 1959,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-fry.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-fry.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "gordini",
+    "displayName": "Gordini",
+    "country": "France",
+    "first": 1952,
+    "last": 1956,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Gordini Type 32 1955 (M.N.A. 1101).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gordini_Type_32_1955_(M.N.A._1101).jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "MPW57",
+      "description": "Gordini Monoplace GP Type 32 (forward) and Type 16 in the Musée National de l'Automobile (Mulhouse)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-gordini.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-gordini.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "greifzu",
+    "displayName": "Greifzu",
+    "country": "Germany",
+    "first": 1953,
+    "last": 1953,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:BMW Greifzu.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BMW_Greifzu.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Palauenc05",
+      "description": "\"Greifzu-BMW\"  Formula Two  car (1951) in  Fahrzeugmuseum Suhl",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-greifzu.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-greifzu.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "heck",
+    "displayName": "Heck",
+    "country": "Germany",
+    "first": 1952,
+    "last": 1953,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-heck.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-heck.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "hwm",
+    "displayName": "HWM",
+    "country": "United Kingdom",
+    "first": 1951,
+    "last": 1955,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:HWM 1952 car Donington 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HWM_1952_car_Donington_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "A 1952  HWM  Formula Two car, waiting in the paddock of the VSCC SeeRed race meeting, Donington Park, September 2007.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:HWM badge, Shelsey Walsh 2025.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HWM_badge,_Shelsey_Walsh_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "HWM badge, Stovebolt Special, Shelsey Walsh 2025",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-hwm.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-hwm.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-hwm-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "jbw",
+    "displayName": "JBW",
+    "country": "United Kingdom",
+    "first": 1959,
+    "last": 1961,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-jbw.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-jbw.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "klenk",
+    "displayName": "Klenk",
+    "country": "Germany",
+    "first": 1954,
+    "last": 1954,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-klenk.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-klenk.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "krakau",
+    "displayName": "Krakau",
+    "country": "Germany",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-krakau.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-krakau.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "kurtis-kraft",
+    "displayName": "Kurtis Kraft",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1960,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Kurtis500B Jimmy Davies.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kurtis500B_Jimmy_Davies.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Carey Akin",
+      "description": "The Kurtis 500B Bardahl Special driven by  w:Jimmy Davies  to in the  w:1955 Indianapolis 500  to a 3rd place finish.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Kurtis Kraft car badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kurtis_Kraft_car_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Kurtis Kraft car badge, Goodwood Members' Meeting 2014",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-kurtis-kraft.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-kurtis-kraft.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-kurtis-kraft-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lancia",
+    "displayName": "Lancia",
+    "country": "Italy",
+    "first": 1954,
+    "last": 1955,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1955 Lancia D50 Scuderia Ferrari Museo Nazionale dell'Automobile di Torino 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1955_Lancia_D50_Scuderia_Ferrari_Museo_Nazionale_dell%27Automobile_di_Torino_02.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Rahil Rupawala",
+      "description": "1955 Lancia D50 Scuderia Ferrari Museo Nazionale dell'Automobile di Torino",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lancia.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lancia.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "maserati",
+    "displayName": "Maserati",
+    "country": "Italy",
+    "first": 1950,
+    "last": 1960,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Fangio & Maserati 250F.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fangio_%26_Maserati_250F.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "玛莎拉蒂",
+      "description": "方吉奥驾驶250F为玛莎拉蒂赢回的第一个世界冠军",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Maserati logo 2.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maserati_logo_2.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Maserati",
+      "description": "Logo of  w:Maserati , an Italian luxury vehicle manufacturer.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-maserati.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-maserati.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-maserati-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "mercedes",
+    "displayName": "Mercedes",
+    "country": "Germany",
+    "first": 1954,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Großer Preis von Europa -1954 Nürburgring, Juan Manuel Fangio, Mercedes (3)x.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Preis_von_Europa_-1954_N%C3%BCrburgring,_Juan_Manuel_Fangio,_Mercedes_(3)x.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Agridecumantes",
+      "description": "Grosser Preis von Europa, Nuerburgring Germany, August 1st, 1954, racing driver: Juan Manuel Fangio, Mercedes-Benz W196 Monoposto",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Mercedes-AMG Petronas F1 Team logo (2026).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_Petronas_F1_Team_logo_(2026).svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Mercedes-AMG Petronas F1 Team",
+      "description": "Mercedes-AMG Petronas F1 Team logo (2026).",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-mercedes.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-mercedes.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-mercedes-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "nacke",
+    "displayName": "Nacke",
+    "country": "Germany",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-nacke.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-nacke.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "osca",
+    "displayName": "O.S.C.A.",
+    "country": "Italy",
+    "first": 1951,
+    "last": 1958,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:OSCA badge - Flickr - exfordy.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:OSCA_badge_-_Flickr_-_exfordy.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Brian Snelson  from Hockley, Essex, England",
+      "description": "Officine Specializate Costruzione Automobili",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-osca.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-osca.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "porsche",
+    "displayName": "Porsche",
+    "country": "Germany",
+    "first": 1957,
+    "last": 1964,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Porsche 718 2-02 F1 (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Porsche_718_2-02_F1_(1).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "OlliFoolish",
+      "description": "1961 Porsche 718/2-02 F1 Monoposto im Museum Prototyp in Hamburg",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-porsche.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-porsche.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "reif",
+    "displayName": "Reif",
+    "country": "Germany",
+    "first": 1952,
+    "last": 1952,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-reif.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-reif.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "simca-gordini",
+    "displayName": "Simca-Gordini",
+    "country": "France",
+    "first": 1950,
+    "last": 1953,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-simca-gordini.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-simca-gordini.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "talbot-lago",
+    "displayName": "Talbot-Lago",
+    "country": "France",
+    "first": 1950,
+    "last": 1951,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Talbot Lago Type 26C of Ron Townley.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Talbot_Lago_Type_26C_of_Ron_Townley.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "GTHO",
+      "description": "The 1948 Talbot Lago Type 26C, chassis number 110002, of Ron Townley at Mallala Motor Sport Park on 3 April 2010",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-talbot-lago.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-talbot-lago.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lotus",
+    "displayName": "Team Lotus",
+    "country": "United Kingdom",
+    "first": 1958,
+    "last": 1994,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Lotus 77 Sears Point.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lotus_77_Sears_Point.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "artist": "Luca Varani",
+      "description": "Lotus 77  Formula One  car. Photo taken by Luca Varani, August 2005 at Sears Point Circuit, California.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:TeamLotus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:TeamLotus.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "IKnowLotus",
+      "description": "This is the Team Lotus logo as used in the '60s",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lotus.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lotus.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-lotus-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "tec-mec",
+    "displayName": "Tec-Mec",
+    "country": "United States of America",
+    "first": 1959,
+    "last": 1959,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Maserati TecMec.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maserati_TecMec.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "artist": "Kogo",
+      "description": "Maserati TecMec",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Tec-Mec badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tec-Mec_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Badge of the Tec-Mec Formula 1 car, Goodwood Festival of Speed 2014",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-tec-mec.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-tec-mec.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-tec-mec-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "vanwall",
+    "displayName": "Vanwall",
+    "country": "United Kingdom",
+    "first": 1954,
+    "last": 1960,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Tony Brooks, Vanwall VW11, 2017 Goodwood Revival Meeting.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tony_Brooks,_Vanwall_VW11,_2017_Goodwood_Revival_Meeting.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Tony Brooks, Vanwall VW11, 2017 Goodwood Revival Meeting",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-vanwall.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-vanwall.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "veritas",
+    "displayName": "Veritas",
+    "country": "Germany",
+    "first": 1951,
+    "last": 1953,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Veritas logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Veritas_logo.png",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "PerOX",
+      "description": "Logo de la marque automobile Véritas",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-veritas.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-veritas.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "alfa-special",
+    "displayName": "Alfa Special",
+    "country": "South Africa",
+    "first": 1963,
+    "last": 1965,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-alfa-special.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-alfa-special.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "ats",
+    "displayName": "ATS (Italy)",
+    "country": "Italy",
+    "first": 1963,
+    "last": 1963,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ats.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ats.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "bmw",
+    "displayName": "BMW (1969)",
+    "country": "Germany",
+    "first": 1969,
+    "last": 1969,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:MitterG-BMW-F2-1969-08-01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MitterG-BMW-F2-1969-08-01.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "artist": "Lothar Spurzem",
+      "description": "Bildbeschreibung: Gerhard Mitter im BMW Formel 2 (BMW 269) \n Fotograf: Lothar Spurzem \n Datum: 01.08.1969 auf dem Nürburgring",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:BMW.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:BMW.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "BMW",
+      "description": "BMW -Logo (1997–2020)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-bmw.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-bmw.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-bmw-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "brabham",
+    "displayName": "Brabham",
+    "country": "United Kingdom",
+    "first": 1962,
+    "last": 1992,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1970 Brands Hatch Race of Champions Jack Brabham BT33.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1970_Brands_Hatch_Race_of_Champions_Jack_Brabham_BT33.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Gerald Swan",
+      "description": "",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-brabham.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-brabham.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "brp",
+    "displayName": "BRP",
+    "country": "United Kingdom",
+    "first": 1963,
+    "last": 1964,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:BRP–BRM chassis no. 2-64.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BRP%E2%80%93BRM_chassis_no._2-64.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "BRP–BRM chassis no. 2-64, BRM Celebration Day, Bourne, Lincolnshire, 2012",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-brp.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-brp.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "de-tomaso",
+    "displayName": "De Tomaso",
+    "country": "Italy",
+    "first": 1961,
+    "last": 1970,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Detomaso company logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Detomaso_company_logo.png",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Unknown author Unknown author",
+      "description": "Former logo of De Tomaso.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-de-tomaso.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-de-tomaso.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "derrington-francis",
+    "displayName": "Derrington-Francis",
+    "country": "United Kingdom",
+    "first": 1964,
+    "last": 1964,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Derrington Francis-ATS, BRM Celebration Day, Bourne, Lincolnshire, 2012.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Derrington_Francis-ATS,_BRM_Celebration_Day,_Bourne,_Lincolnshire,_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Derrington Francis-ATS, BRM Celebration Day, Bourne, Lincolnshire, 2012",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-derrington-francis.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-derrington-francis.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "eagle",
+    "displayName": "Eagle",
+    "country": "United States of America",
+    "first": 1966,
+    "last": 1969,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Eagle T1F.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Eagle_T1F.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "AAR Eagle Mk1 Formula One racing car (T1F chassis 101) as used by Dan Gurney in 1966 and early 1967 with an old (1950s 2,5 litre rules) 4-cylinder Coventry-Climax engine because of delays to the Weslake V12. It is not an Eagle T2G USAC Car. Exhibited in the Donington Grand Prix Collection museum, Leics., UK.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-eagle.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-eagle.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "enb",
+    "displayName": "ENB",
+    "country": "Belgium",
+    "first": 1962,
+    "last": 1962,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-enb.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-enb.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "ferguson",
+    "displayName": "Ferguson",
+    "country": "United Kingdom",
+    "first": 1961,
+    "last": 1961,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Ferguson and Coventry Climax badges on the former's P99 Grand Prix car.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ferguson_and_Coventry_Climax_badges_on_the_former%27s_P99_Grand_Prix_car.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Ferguson and Coventry Climax badges on the former's P99 Grand Prix car, Goodwood Members' Meeting 2014",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ferguson.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ferguson.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "gilby",
+    "displayName": "Gilby",
+    "country": "United Kingdom",
+    "first": 1961,
+    "last": 1963,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Gilby-Climax from 1961 at the Goodwood Revival, 2014.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gilby-Climax_from_1961_at_the_Goodwood_Revival,_2014.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Gilby-Climax from 1961 at the Goodwood Revival, 2014",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-gilby.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-gilby.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "honda",
+    "displayName": "Honda",
+    "country": "Japan",
+    "first": 1964,
+    "last": 2008,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2006 SAG - F1 Honda RA272 1965 -01.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:2006_SAG_-_F1_Honda_RA272_1965_-01.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Semnoz",
+      "description": "F1 Honda RA272 1965 at 76th international Motorshow Geneva 2006",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Logo Honda F1 Racing.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Honda_F1_Racing.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Unknown author Unknown author",
+      "description": "Logo  Honda Racing F1",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-honda.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-honda.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-honda-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lds",
+    "displayName": "LDS",
+    "country": "South Africa",
+    "first": 1962,
+    "last": 1968,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:LDS-Climax Mark 3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:LDS-Climax_Mark_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "LDS-Climax Mark 3, Goodwood Revival Meeting, 2016",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lds.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lds.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lola",
+    "displayName": "Lola",
+    "country": "United Kingdom",
+    "first": 1962,
+    "last": 1997,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lola.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lola.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "matra",
+    "displayName": "Matra",
+    "country": "France",
+    "first": 1966,
+    "last": 1972,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Matra MS80.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Matra_MS80.JPG",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "artist": "Deep silence  (Mikaël Restoux)",
+      "description": "Matra MS80  (French F1 car)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Matra sports logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Matra_sports_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Matra Sports",
+      "description": "Logo von  Matra Sports",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-matra.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-matra.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-matra-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "mclaren",
+    "displayName": "McLaren",
+    "country": "United Kingdom",
+    "first": 1966,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1988 McLaren MP4-4 1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1988_McLaren_MP4-4_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Calreyn88",
+      "description": "McLaren MP4-4",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:McLaren Speedmark.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:McLaren_Speedmark.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Ved havet",
+      "description": "The McLaren Speedmark",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-mclaren.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-mclaren.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-mclaren-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "protos",
+    "displayName": "Protos",
+    "country": "United Kingdom",
+    "first": 1967,
+    "last": 1967,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-protos.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-protos.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "scarab",
+    "displayName": "Scarab",
+    "country": "United States of America",
+    "first": 1960,
+    "last": 1960,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Chuck Daigh Scarab F1 2018 Silverstone Classic (40064501923).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chuck_Daigh_Scarab_F1_2018_Silverstone_Classic_(40064501923).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "https://www.flickr.com/photos/davehamster/",
+      "description": "Chuck Daigh Scarab F1 2018 Silverstone Classic.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Scarab badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Scarab_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "The badge of the racing car constructor Scarab, owned by Lance Reventlow.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-scarab.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-scarab.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-scarab-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "scirocco",
+    "displayName": "Scirocco",
+    "country": "United Kingdom",
+    "first": 1963,
+    "last": 1964,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1962 Scirocco BRM SP-1 at Goodwood Revival 2012.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1962_Scirocco_BRM_SP-1_at_Goodwood_Revival_2012.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "David Merrett  from Daventry, England",
+      "description": "Goodwood Revival 2012",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Scirocco logo, Goodwood Revival 2014.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Scirocco_logo,_Goodwood_Revival_2014.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Logo of the Scirocco-Powell Grand Prix car, Goodwood Revival 2014",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-scirocco.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-scirocco.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-scirocco-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "shannon",
+    "displayName": "Shannon",
+    "country": "United Kingdom",
+    "first": 1966,
+    "last": 1966,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-shannon.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-shannon.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "stebro",
+    "displayName": "Stebro",
+    "country": "Canada",
+    "first": 1963,
+    "last": 1963,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-stebro.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-stebro.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "tecno",
+    "displayName": "Tecno",
+    "country": "Italy",
+    "first": 1969,
+    "last": 1973,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Tecno badge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tecno_badge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Badge of the Tecno car manufacturing company, Goodwood Members' Meeting 2021",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-tecno.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-tecno.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "amon",
+    "displayName": "Amon",
+    "country": "New Zealand",
+    "first": 1974,
+    "last": 1974,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-amon.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-amon.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "apollon",
+    "displayName": "Apollon",
+    "country": "Switzerland",
+    "first": 1977,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-apollon.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-apollon.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "arrows",
+    "displayName": "Arrows",
+    "country": "United Kingdom",
+    "first": 1978,
+    "last": 2002,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1985 European GP Boutsen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1985_European_GP_Boutsen.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Jerry Lewis-Evans",
+      "description": "Thierry Boutsen during practice for the 1985 European Grand Prix",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-arrows.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-arrows.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "ats-wheels",
+    "displayName": "ATS (Germany)",
+    "country": "Germany",
+    "first": 1978,
+    "last": 1984,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ats-wheels.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ats-wheels.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "bellasi",
+    "displayName": "Bellasi",
+    "country": "Italy",
+    "first": 1970,
+    "last": 1971,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-bellasi.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-bellasi.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "boro",
+    "displayName": "Boro",
+    "country": "Netherlands",
+    "first": 1976,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-boro.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-boro.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "connew",
+    "displayName": "Connew",
+    "country": "United Kingdom",
+    "first": 1972,
+    "last": 1972,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-connew.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-connew.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "eifelland",
+    "displayName": "Eifelland",
+    "country": "Germany",
+    "first": 1972,
+    "last": 1972,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1972 French Grand Prix Stommelen (5226216580).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Stommelen_(5226216580).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "https://www.flickr.com/photos/zantafio56/",
+      "description": "1972 French Grand Prix...",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Team Eifelland Caravans.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Team_Eifelland_Caravans.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Unknown author Unknown author",
+      "description": "Logo von  Team Eifelland Caravans",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-eifelland.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-eifelland.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-eifelland-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "ensign",
+    "displayName": "Ensign",
+    "country": "United Kingdom",
+    "first": 1973,
+    "last": 1982,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Ensign N180 front-right 2010 Pavilion Pit Stop.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ensign_N180_front-right_2010_Pavilion_Pit_Stop.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Morio",
+      "description": "Pavilion Pit Stop 2010:  Ensign  N180",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Ensign team logo from the N180, Silverstone Classic, 2017.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ensign_team_logo_from_the_N180,_Silverstone_Classic,_2017.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Ensign team logo from the N180, Silverstone Classic, 2017",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ensign.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ensign.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-ensign-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "fittipaldi",
+    "displayName": "Fittipaldi",
+    "country": "Brazil",
+    "first": 1975,
+    "last": 1982,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Copersucar FD04 1976.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Copersucar_FD04_1976.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "photo takeb by  Paulo Carmona Sanches Neto . Cropped by  Morio",
+      "description": "Copersucar FD04 1976",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-fittipaldi.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-fittipaldi.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "frank-williams-racing-cars",
+    "displayName": "Frank Williams Racing Cars",
+    "country": "United Kingdom",
+    "first": 1975,
+    "last": 1975,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-frank-williams-racing-cars.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-frank-williams-racing-cars.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "hesketh",
+    "displayName": "Hesketh",
+    "country": "United Kingdom",
+    "first": 1974,
+    "last": 1978,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Hesketh 308D Donington.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hesketh_308D_Donington.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "A Hesketh 308D Formula One car of 1976. Image shows well the large painted Penthouse Pet, apparently initially painted topless, but the Rizla packet was added for decency! In the Donington Grand Prix Collection museum, Leics.,UK",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Hesketh team logo from 1977.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hesketh_team_logo_from_1977.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Hesketh team logo from 1977, Goodwood Festival of Speed 2015",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-hesketh.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-hesketh.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-hesketh-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "hill",
+    "displayName": "Hill",
+    "country": "United Kingdom",
+    "first": 1975,
+    "last": 1975,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-hill.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-hill.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "iso-marlboro",
+    "displayName": "Iso-Marlboro",
+    "country": "United Kingdom",
+    "first": 1973,
+    "last": 1974,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Van Lennep at 1974 Dutch Grand Prix (3).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Van_Lennep_at_1974_Dutch_Grand_Prix_(3).jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Hans Peters  for  Anefo    / neg. stroken, 1945-1989, 2.24.01.05, item number 927-2737",
+      "description": "Training Grand Prix op Zandvoort; Gijs van Lennep in actie.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-iso-marlboro.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-iso-marlboro.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "kauhsen",
+    "displayName": "Kauhsen",
+    "country": "Germany",
+    "first": 1979,
+    "last": 1979,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-kauhsen.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-kauhsen.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "kojima",
+    "displayName": "Kojima",
+    "country": "Japan",
+    "first": 1976,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Kojima KE007 front-right 2013 Yurakucho.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kojima_KE007_front-right_2013_Yurakucho.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Morio",
+      "description": "Kojima KE007",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-kojima.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-kojima.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lec",
+    "displayName": "LEC",
+    "country": "United Kingdom",
+    "first": 1977,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:LEC CRP1 Donington Grand Prix Collection in 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:LEC_CRP1_Donington_Grand_Prix_Collection_in_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "The LEC CRP1  Formula One  car of 1977. In the Donington Grand Prix Collection, Leics., UK.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lec.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lec.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "ligier",
+    "displayName": "Ligier",
+    "country": "France",
+    "first": 1976,
+    "last": 1996,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ligier.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ligier.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "lyncar",
+    "displayName": "Lyncar",
+    "country": "United Kingdom",
+    "first": 1974,
+    "last": 1975,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Lyncar F1 Ford Cosworht (1977). (55078840707).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lyncar_F1_Ford_Cosworht_(1977)._(55078840707).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Txemari. (Navarra).  from Navarra, España",
+      "description": "<a href=\" https://www.jas.es/7156-19-88-noticia \" rel=\"noreferrer nofollow\">www.jas.es/7156-19-88-noticia</a>",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lyncar.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lyncar.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "maki",
+    "displayName": "Maki",
+    "country": "Japan",
+    "first": 1974,
+    "last": 1976,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Maki F101C, Monaco Historique, 2018.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maki_F101C,_Monaco_Historique,_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Maki F101C, Monaco Historique, 2018",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Maki Engineering logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maki_Engineering_logo.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "The logo of the Formula 1 manufacturer Maki Engineering, as seen on the F101 at Goodwood",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-maki.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-maki.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-maki-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "march",
+    "displayName": "March",
+    "country": "United Kingdom",
+    "first": 1970,
+    "last": 1993,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:March 701 Formula 1 1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:March_701_Formula_1_1.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "MPW57",
+      "description": "March 701-Ford Cosworth (1970) at Essen Motor Show 2015",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-march.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-march.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "martini",
+    "displayName": "Martini",
+    "country": "France",
+    "first": 1978,
+    "last": 1978,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-martini.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-martini.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "mcguire",
+    "displayName": "McGuire",
+    "country": "Australia",
+    "first": 1977,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-mcguire.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-mcguire.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "merzario",
+    "displayName": "Merzario",
+    "country": "Italy",
+    "first": 1978,
+    "last": 1979,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Merzario A2 2015 Oldtimer Grand Prix Nürburgring.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Merzario_A2_2015_Oldtimer_Grand_Prix_N%C3%BCrburgring.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "MPW57",
+      "description": "Merzario A2 (1979) at the Nürburgring",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-merzario.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-merzario.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "parnelli",
+    "displayName": "Parnelli",
+    "country": "United States of America",
+    "first": 1974,
+    "last": 1976,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-parnelli.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-parnelli.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "penske",
+    "displayName": "Penske",
+    "country": "United States of America",
+    "first": 1974,
+    "last": 1977,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Penske PC3 2009 Lime Rock.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Penske_PC3_2009_Lime_Rock.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Mike Powell  from United States",
+      "description": "An ex- John Watson   Penske  PC3 being raced in a Historic Grand Prix at Lime Rock Park in May 2009.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Team Penske logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Team_Penske_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "™/®Penske Racing, Inc",
+      "description": "The logo of    Team Penske   – American professional racing team",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-penske.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-penske.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-penske-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "politoys",
+    "displayName": "Politoys",
+    "country": "United Kingdom",
+    "first": 1972,
+    "last": 1972,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-politoys.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-politoys.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "rebaque",
+    "displayName": "Rebaque",
+    "country": "Mexico",
+    "first": 1979,
+    "last": 1979,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-rebaque.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-rebaque.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "renault",
+    "displayName": "Renault",
+    "country": "France",
+    "first": 1977,
+    "last": 2020,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Rétromobile 2016 - Renault F1 RE 40 - 1983 - 003.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2016_-_Renault_F1_RE_40_-_1983_-_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Thesupermat",
+      "description": "Une  Renault F1 RE 40 de 1983 exposée lors du salon Rétromobile 2016.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:RENAULT F1.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:RENAULT_F1.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "formula1.com",
+      "description": "RENAULT F1 logo svg",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-renault.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-renault.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-renault-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "shadow",
+    "displayName": "Shadow",
+    "country": "United Kingdom",
+    "first": 1973,
+    "last": 1980,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-shadow.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-shadow.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "surtees",
+    "displayName": "Surtees",
+    "country": "United Kingdom",
+    "first": 1970,
+    "last": 1978,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Surtees TS9B Goodwood 2008.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Surtees_TS9B_Goodwood_2008.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Brian Snelson  from Hockley, Essex, England",
+      "description": "A  Surtees  TS9B being demonstrated at the 2008  Goodwood Festival of Speed .",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:SurteesLogo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:SurteesLogo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Surtees",
+      "description": "Logo des ehemaligen Formel-1-Teams  Surtees",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-surtees.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-surtees.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-surtees-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "theodore",
+    "displayName": "Theodore",
+    "country": "Hong Kong",
+    "first": 1978,
+    "last": 1983,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-theodore.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-theodore.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "token",
+    "displayName": "Token",
+    "country": "United Kingdom",
+    "first": 1974,
+    "last": 1974,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-token.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-token.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "trojan",
+    "displayName": "Trojan",
+    "country": "United Kingdom",
+    "first": 1974,
+    "last": 1974,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-trojan.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-trojan.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "tyrrell",
+    "displayName": "Tyrrell",
+    "country": "United Kingdom",
+    "first": 1970,
+    "last": 1998,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Tyrrell.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tyrrell.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Original: Unknown Author\nSVG:  DraftSaturn15",
+      "description": "Tyrrell Racing  logo.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-tyrrell.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-tyrrell.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "williams",
+    "displayName": "Williams",
+    "country": "United Kingdom",
+    "first": 1978,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1991 Williams FW14 Formula 1 Car (53434974722).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1991_Williams_FW14_Formula_1_Car_(53434974722).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "David Merrett  from Daventry, England",
+      "description": "Driver: Nigel Mansell\n \nHaynes Motor Museum",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Atlassian Williams F1 Team logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Atlassian_Williams_F1_Team_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Atlassian Williams F1 Team",
+      "description": "Atlassian Williams F1 Team logo.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-williams.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-williams.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-williams-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "wolf",
+    "displayName": "Wolf",
+    "country": "Canada",
+    "first": 1977,
+    "last": 1979,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Wolf WR6 2009 Lime Rock.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wolf_WR6_2009_Lime_Rock.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Mike Powell  from United States",
+      "description": "An ex- Jody Scheckter   Wolf  WR6 being driven in a Historic Grand Prix at Lime Rock Park in May 2009.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-wolf.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-wolf.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "wolf-williams",
+    "displayName": "Wolf-Williams",
+    "country": "United Kingdom",
+    "first": 1976,
+    "last": 1976,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-wolf-williams.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-wolf-williams.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "ags",
+    "displayName": "AGS",
+    "country": "France",
+    "first": 1986,
+    "last": 1991,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Philippe Streiff AGS JH23 2018 Japanese Grand Prix (43814923310).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Philippe_Streiff_AGS_JH23_2018_Japanese_Grand_Prix_(43814923310).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "https://www.flickr.com/photos/78475089@N02/",
+      "description": "Philippe Streiff AGS JH23 2018 Japanese Grand Prix.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ags.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ags.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "benetton",
+    "displayName": "Benetton",
+    "country": "Italy",
+    "first": 1986,
+    "last": 2001,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Michael Schumacher - Benetton B193B during practice for the 1993 British Grand Prix (33686665215).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher_-_Benetton_B193B_during_practice_for_the_1993_British_Grand_Prix_(33686665215).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Martin Lee  from London, UK",
+      "description": "Michael Schumacher - Benetton B193B   during practice for the 1993 British  Grand Prix",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-benetton.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-benetton.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "coloni",
+    "displayName": "Coloni",
+    "country": "Italy",
+    "first": 1987,
+    "last": 1991,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Coloni FC188B 2008 Donington Park.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coloni_FC188B_2008_Donington_Park.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "jo3hug",
+      "description": "The  Coloni  FC188B being demonstrated in 2008.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-coloni.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-coloni.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "dallara",
+    "displayName": "Dallara",
+    "country": "Italy",
+    "first": 1988,
+    "last": 1992,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Dallara logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dallara_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "™/®Dallara Automobili S.p.A.",
+      "description": "The logo of    Dallara   – automobile chassis manufacturer",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-dallara.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-dallara.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "eurobrun",
+    "displayName": "EuroBrun",
+    "country": "Italy",
+    "first": 1988,
+    "last": 1990,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-eurobrun.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-eurobrun.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "first",
+    "displayName": "FIRST",
+    "country": "Italy",
+    "first": 1989,
+    "last": 1989,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-first.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-first.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "minardi",
+    "displayName": "Minardi",
+    "country": "Italy",
+    "first": 1985,
+    "last": 2005,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Baumgartner usgp 2004.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baumgartner_usgp_2004.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Rick Dikeman",
+      "description": "Zsolt Baumgartner in 2004 Formula 1 US GP, Indianapolis",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Minardi F1 Team.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Minardi_F1_Team.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Unknown author Unknown author",
+      "description": "Logo",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-minardi.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-minardi.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-minardi-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "onyx",
+    "displayName": "Onyx",
+    "country": "United Kingdom",
+    "first": 1989,
+    "last": 1990,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Onyx-Monteverdi ORE1B-1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Onyx-Monteverdi_ORE1B-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Matthias v.d. Elbe",
+      "description": "Onyx-Monteverdi ORE 1B Ford Formula 1 Racing Car (1990)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-onyx.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-onyx.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "osella",
+    "displayName": "Osella",
+    "country": "Italy",
+    "first": 1980,
+    "last": 1990,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-osella.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-osella.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "ram",
+    "displayName": "RAM",
+    "country": "United Kingdom",
+    "first": 1983,
+    "last": 1985,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:RAM 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:RAM_01.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Ben Sutherland",
+      "description": "RAM 01 (championnat 1983) ex Eliseo Salazar.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ram.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ram.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "rial",
+    "displayName": "Rial",
+    "country": "Germany",
+    "first": 1988,
+    "last": 1989,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-rial.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-rial.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "spirit",
+    "displayName": "Spirit",
+    "country": "United Kingdom",
+    "first": 1983,
+    "last": 1985,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Spirit 101 at Silverstone Classic 2011 (1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Spirit_101_at_Silverstone_Classic_2011_(1).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "David Merrett  from Daventry, England",
+      "description": "Silverstone Classic 2011",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-spirit.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-spirit.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "toleman",
+    "displayName": "Toleman",
+    "country": "United Kingdom",
+    "first": 1981,
+    "last": 1985,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Toleman TG184 Senna Donington Grand Prix Collection.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Toleman_TG184_Senna_Donington_Grand_Prix_Collection.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "John Chapman ( Pyrope )",
+      "description": "An ex-Ayrton Senna Toleman TG184 Formula One car (1984). In the Donington Grand Prix Collection museum, Leics., UK.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Toleman badge, Race Retro Stoneleigh 2018.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Toleman_badge,_Race_Retro_Stoneleigh_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "In Vitrio",
+      "description": "Toleman badge as o the TG280 Formula 2 car, Race Retro Stoneleigh 2018",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-toleman.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-toleman.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-toleman-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "zakspeed",
+    "displayName": "Zakspeed",
+    "country": "Germany",
+    "first": 1985,
+    "last": 1989,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1987 Zakspeed West F1.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:1987_Zakspeed_West_F1.JPG",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "AlfvanBeem",
+      "description": "Photographed at the Auto & Technic museum Sinsheim.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-zakspeed.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-zakspeed.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "andrea-moda",
+    "displayName": "Andrea Moda",
+    "country": "Italy",
+    "first": 1992,
+    "last": 1992,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-andrea-moda.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-andrea-moda.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "bar",
+    "displayName": "BAR",
+    "country": "United Kingdom",
+    "first": 1999,
+    "last": 2005,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:BAR 002 Honda Collection Hall.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BAR_002_Honda_Collection_Hall.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Morio",
+      "description": "BAR  002 (#23  Ricardo Zonta )",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-bar.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-bar.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "fondmetal",
+    "displayName": "Fondmetal",
+    "country": "Italy",
+    "first": 1991,
+    "last": 1992,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-fondmetal.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-fondmetal.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "footwork",
+    "displayName": "Footwork",
+    "country": "United Kingdom",
+    "first": 1991,
+    "last": 1996,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Footwork FA15 2008 Silverstone Classic.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Footwork_FA15_2008_Silverstone_Classic.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Russell Whitworth",
+      "description": "The  Footwork  FA15 at the 2008 Silverstone Classic race meeting.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-footwork.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-footwork.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "forti",
+    "displayName": "Forti",
+    "country": "Italy",
+    "first": 1995,
+    "last": 1996,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-forti.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-forti.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "jordan",
+    "displayName": "Jordan",
+    "country": "Ireland",
+    "first": 1991,
+    "last": 2005,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Jordan 197 Peugeot museum.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jordan_197_Peugeot_museum.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Arnaud 25  , cropped/retouched by   Morio",
+      "description": "Jordan 197 Peugeot",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-jordan.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-jordan.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "larrousse",
+    "displayName": "Larrousse",
+    "country": "France",
+    "first": 1993,
+    "last": 1995,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-larrousse.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-larrousse.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "leyton-house",
+    "displayName": "Leyton House",
+    "country": "United Kingdom",
+    "first": 1990,
+    "last": 1991,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Ivan Capelli 1991 USA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ivan_Capelli_1991_USA.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Stuart Seeger  from College Station, Texas, USA",
+      "description": "Ivan Capelli  driving for Leyton House- March  at the 1991 United States Grand Prix.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-leyton-house.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-leyton-house.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "life",
+    "displayName": "Life",
+    "country": "Italy",
+    "first": 1990,
+    "last": 1990,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:1990 Life 190.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1990_Life_190.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Brian Snelson",
+      "description": "Goodwood",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Life Engines Logo (from Vector).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Life_Engines_Logo_(from_Vector).png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Raulongo",
+      "description": "Raster from a vector logo of \"Life Racing Engines\" logo.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-life.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-life.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-life-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "modena",
+    "displayName": "Modena",
+    "country": "Italy",
+    "first": 1991,
+    "last": 1991,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Lambo 291 V12 (22527014528).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lambo_291_V12_(22527014528).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Rob Oo  from NL",
+      "description": "Lamborghini Modena 291 F1, 1991",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-modena.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-modena.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "pacific",
+    "displayName": "Pacific",
+    "country": "United Kingdom",
+    "first": 1994,
+    "last": 1995,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Pacific-Racing-1994.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pacific-Racing-1994.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Matthias v.d. Elbe",
+      "description": "Bertrand Gachot, Pacific PR01, 1994.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Logo Pacific Grand Prix.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Pacific_Grand_Prix.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Unknown author Unknown author",
+      "description": "Logo of the former formula 1 team Pacific Grand Prix",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-pacific.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-pacific.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-pacific-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "prost",
+    "displayName": "Prost",
+    "country": "France",
+    "first": 1997,
+    "last": 2001,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Olivier Panis 1998.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Olivier_Panis_1998.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Rick Dikeman",
+      "description": "Olivier Panis, Montreal, 1998",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-prost.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-prost.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "sauber",
+    "displayName": "Sauber",
+    "country": "Switzerland",
+    "first": 1993,
+    "last": 2018,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Karl Wendlinger - Sauber C12 during practice for the 1993 British Grand Prix (33302730550).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Karl_Wendlinger_-_Sauber_C12_during_practice_for_the_1993_British_Grand_Prix_(33302730550).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Martin Lee  from London, UK",
+      "description": "Karl Wendlinger - Sauber C12   during practice for the  1993 British  Grand Prix",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Sauber F1 Team logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sauber_F1_Team_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "formula1.com",
+      "description": "Sauber F1 Team logo svg",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-sauber.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-sauber.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-sauber-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "simtek",
+    "displayName": "Simtek",
+    "country": "United Kingdom",
+    "first": 1994,
+    "last": 1995,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Simtek logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Simtek_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "This  W3C-unspecified   vector image  was created with  Inkscape  by  Lispir , dg and  Masur  as substantive assistance) .",
+      "description": "logo Team MTV Simtek Ford",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-simtek.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-simtek.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "stewart",
+    "displayName": "Stewart",
+    "country": "United Kingdom",
+    "first": 1997,
+    "last": 1999,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Stewart gp barrichello 1997.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stewart_gp_barrichello_1997.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Rick Dikeman",
+      "description": "Rubens Barrichello driving for the Stewart Grand Prix Formula One team, Montreal, 1997",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-stewart.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-stewart.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "venturi",
+    "displayName": "Venturi",
+    "country": "France",
+    "first": 1992,
+    "last": 1992,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Venturi Larrousse Lamborghini LC 92 (1992).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Venturi_Larrousse_Lamborghini_LC_92_(1992).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Liondartois",
+      "description": "Venturi Larrousse Lamborghini LC 92 (1992), Autoworld Brussels",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-venturi.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-venturi.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "bmw-sauber",
+    "displayName": "BMW Sauber",
+    "country": "Germany",
+    "first": 2006,
+    "last": 2009,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Robert Kubica 2008 Canada 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_Kubica_2008_Canada_2.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Mark McArdle  from Canada",
+      "description": "Robert Kubica  driving for  BMW Sauber  at the 2008 Canadian Grand Prix.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:BMW Sauber Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:BMW_Sauber_Logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "This  W3C-unspecified   vector image  was created with  Inkscape  by  Lispir  ( Lispir ) .",
+      "description": "Logo of BMW Sauber, German Formula One team",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-bmw-sauber.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-bmw-sauber.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-bmw-sauber-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "brawn",
+    "displayName": "Brawn",
+    "country": "United Kingdom",
+    "first": 2009,
+    "last": 2009,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Jenson Button (Brawn BGP 001) on Sunday at 2009 Abu Dhabi Grand Prix.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jenson_Button_(Brawn_BGP_001)_on_Sunday_at_2009_Abu_Dhabi_Grand_Prix.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Yuriy Lapitskiy",
+      "description": "Jenson Button   Brawn BGP 001  on Saturday at  2009 Abu Dhabi Grand Prix",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Brawngplogo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Brawngplogo.png",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Браун",
+      "description": "логотип команды Brawn GP",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-brawn.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-brawn.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-brawn-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "force-india",
+    "displayName": "Force India",
+    "country": "India",
+    "first": 2008,
+    "last": 2018,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Force India VJM07 in Jerez (cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Force_India_VJM07_in_Jerez_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Leo Hidalgo",
+      "description": "Force India VJM07 at pre-season test in Jerez",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Force India.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Force_India.svg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Robertay2536",
+      "description": "Logo da equipe Sahara Force India",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-force-india.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-force-india.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-force-india-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "jaguar",
+    "displayName": "Jaguar",
+    "country": "United Kingdom",
+    "first": 2000,
+    "last": 2004,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-jaguar.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-jaguar.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "midland",
+    "displayName": "Midland",
+    "country": "Russia",
+    "first": 2006,
+    "last": 2006,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:MF1.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:MF1.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Flyz1",
+      "description": "MF1 Logo",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-midland.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-midland.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "red-bull",
+    "displayName": "Red Bull",
+    "country": "Austria",
+    "first": 2005,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2022 Miami GP - Red Bull RB18 of Sergio Pérez.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2022_Miami_GP_-_Red_Bull_RB18_of_Sergio_P%C3%A9rez.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dcmaradiaga",
+      "description": "Sergio Perez in the RB18 getting ready for a practice start at the Miami GP",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-red-bull.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-red-bull.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "spyker",
+    "displayName": "Spyker",
+    "country": "Netherlands",
+    "first": 2007,
+    "last": 2007,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Yamamoto 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yamamoto_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mathieu Felten",
+      "description": "Sakon Yamamoto in Monza 2007",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-spyker.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-spyker.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "super-aguri",
+    "displayName": "Super Aguri",
+    "country": "Japan",
+    "first": 2006,
+    "last": 2008,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Takuma Sato 2007 Britain 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Takuma_Sato_2007_Britain_2.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Rob Snell",
+      "description": "Takuma Sato  driving for  Super Aguri F1  at the 2007 British Grand Prix.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Super Aguri logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Super_Aguri_logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Flyz1",
+      "description": "Super Aguri Formula 1 Team Logo",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-super-aguri.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-super-aguri.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-super-aguri-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "toro-rosso",
+    "displayName": "Toro Rosso",
+    "country": "Italy",
+    "first": 2006,
+    "last": 2019,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Toro Rosso STR12 Sainz Barcelona Test.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Toro_Rosso_STR12_Sainz_Barcelona_Test.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Artes Max",
+      "description": "Carlos Sainz testing the Toro Rosso STR12 at Barcelona",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-toro-rosso.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-toro-rosso.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "toyota",
+    "displayName": "Toyota",
+    "country": "Japan",
+    "first": 2002,
+    "last": 2009,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Toyota TF108.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Toyota_TF108.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Iwao",
+      "description": "Jarno Trulli's Toyota TF108 exposed at 2010 Toyota Motorsports Festival",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-toyota.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-toyota.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "caterham",
+    "displayName": "Caterham",
+    "country": "Malaysia",
+    "first": 2012,
+    "last": 2014,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Caterham Logo Greem.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Caterham_Logo_Greem.svg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Raikkonen F1",
+      "description": "Official Caterham F1 Team's Logo (green back)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-caterham.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-caterham.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "haas",
+    "displayName": "Haas",
+    "country": "United States of America",
+    "first": 2016,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2026 Chinese GP - Haas - Oliver Bearman - Qualifying.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Haas_-_Oliver_Bearman_-_Qualifying.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Liauzh",
+      "description": "2026 Chinese GP - Haas - Oliver Bearman - Qualifying",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:TGR Haas F1 Team Logo (2026).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:TGR_Haas_F1_Team_Logo_(2026).svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Haas F1 Team",
+      "description": "Logo of TGR Haas F1 Team (from Jan 2026)",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-haas.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-haas.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-haas-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "hrt",
+    "displayName": "HRT",
+    "country": "Spain",
+    "first": 2010,
+    "last": 2012,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Pedro de la Rosa 2012 Malaysia Qualify.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pedro_de_la_Rosa_2012_Malaysia_Qualify.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Morio",
+      "description": "Formula One   2012 Rd.2 Malaysian GP:  Pedro de la Rosa  ( HRT ) during the qualify session on Saturday.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:HRT F1 TEAM 2012.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:HRT_F1_TEAM_2012.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Unknown author Unknown author",
+      "description": "Logo des  HRT F1 Teams  in der Saison 2012",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-hrt.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-hrt.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-hrt-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lotus-f1",
+    "displayName": "Lotus F1 Team",
+    "country": "United Kingdom",
+    "first": 2012,
+    "last": 2015,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:012 Canadian GP - Romain Grosjean Lotus E20 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:012_Canadian_GP_-_Romain_Grosjean_Lotus_E20_02.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Nic Redhead",
+      "description": "Romain Grosjean in the Lotus - Renault E20 at turn 9 of Circuit Gilles Villeneuve during first practice for the 2012 Canadian Grand Prix",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Lotus F1 Team logo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lotus_F1_Team_logo.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Matthias v.d. Elbe",
+      "description": "Lotus F1 Team: Factory in Enstone, Oxfordshire, UK",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lotus-f1.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lotus-f1.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-lotus-f1-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "lotus-racing",
+    "displayName": "Lotus Racing",
+    "country": "Malaysia",
+    "first": 2010,
+    "last": 2011,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Heikki Kovalainen 2011 Malaysia FP2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Heikki_Kovalainen_2011_Malaysia_FP2.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Morio",
+      "description": "Formula One   2011 Rd.2 Malaysian GP:  Heikki Kovalainen  ( Lotus ) during the second practice session on Friday.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lotus-racing.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lotus-racing.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "manor",
+    "displayName": "Manor",
+    "country": "United Kingdom",
+    "first": 2016,
+    "last": 2016,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "logo",
+    "logo_source": {
+      "title": "File:Logo Manor F1.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Manor_F1.png",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Juanchocarbonero",
+      "description": "Logo del equipo exportado en Illustrator.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-manor.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-manor.webp",
+        "source": "logo"
+      }
+    }
+  },
+  {
+    "id": "marussia",
+    "displayName": "Marussia",
+    "country": "United Kingdom",
+    "first": 2012,
+    "last": 2015,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Marussia MR02 Chilton Barcelona Test 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Marussia_MR02_Chilton_Barcelona_Test_2.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Kevin Rodriguez Ortiz",
+      "description": "Chilton drives on day 1 of the second Barcelona test",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-marussia.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-marussia.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "racing-point",
+    "displayName": "Racing Point",
+    "country": "United Kingdom",
+    "first": 2019,
+    "last": 2020,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2019 Formula One tests Barcelona, Stroll (47209286722).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Stroll_(47209286722).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "https://www.flickr.com/photos/105731165@N07/",
+      "description": "2019 Formula One tests Barcelona, Stroll.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:BWT Racing Point Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:BWT_Racing_Point_Logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Racing Point UK Limited",
+      "description": "BWT Racing Point Logo",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-racing-point.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-racing-point.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-racing-point-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "virgin",
+    "displayName": "Virgin",
+    "country": "United Kingdom",
+    "first": 2010,
+    "last": 2011,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Virgin Glock Jerez 2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Virgin_Glock_Jerez_2010.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "slitz  from Portugal",
+      "description": "Virgin Racing, Timo Glock, pre-season testing in Jerez 2010",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-virgin.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-virgin.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "alphatauri",
+    "displayName": "AlphaTauri",
+    "country": "Italy",
+    "first": 2020,
+    "last": 2023,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2020 Formula One tests Barcelona, AlphaTauri AT01, Pierre Gasly.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2020_Formula_One_tests_Barcelona,_AlphaTauri_AT01,_Pierre_Gasly.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Artes Max  from Spain",
+      "description": "Formula 1 Pre-Season Testing 2020 / Circuit de Barcelona / AlphaTauri AT01 / Pierre Gasly / FRA / Scuderia AlphaTauri Honda",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-alphatauri.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-alphatauri.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "alpine",
+    "displayName": "Alpine",
+    "country": "France",
+    "first": 2021,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2025 Japan GP - Alpine - Jack Doohan - FP3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Alpine_-_Jack_Doohan_-_FP3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Liauzh",
+      "description": "2025 Japan GP - Alpine - Jack Doohan - FP3",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Alpine F1 Team Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alpine_F1_Team_Logo.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Alpine F1 Team",
+      "description": "Alpine F1 Team Logo",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-alpine.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-alpine.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-alpine-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "audi",
+    "displayName": "Audi",
+    "country": "Germany",
+    "first": 2026,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2026 Chinese GP - Audi - Gabriel Bortoleto - Qualifying.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Audi_-_Gabriel_Bortoleto_-_Qualifying.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Liauzh",
+      "description": "2026 Chinese GP - Audi - Gabriel Bortoleto - Qualifying",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Audi-Logo 2016.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Strichpunkt / KMS Team",
+      "description": "Logo for Audi, a German automobile manufacturer.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-audi.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-audi.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-audi-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "cadillac",
+    "displayName": "Cadillac",
+    "country": "United States of America",
+    "first": 2026,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-cadillac.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-cadillac.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "kick-sauber",
+    "displayName": "Kick Sauber",
+    "country": "Switzerland",
+    "first": 2024,
+    "last": 2025,
+    "indyOnly": false,
+    "icon_type": "logo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2025 Japan GP - Sauber - Gabriel Bortoleto - FP2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Sauber_-_Gabriel_Bortoleto_-_FP2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Liauzh",
+      "description": "2025 Japan GP - Sauber - Gabriel Bortoleto - FP2",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "logo_source": {
+      "title": "File:Stake F1 Team logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Stake_F1_Team_logo.png",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Sauber Motorsport AG, Stake F1 Team",
+      "description": "Stake F1 Team logo.",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-kick-sauber.ico",
+        "source": "logo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-kick-sauber.webp",
+        "source": "photo"
+      },
+      "alternate_icon": {
+        "path": "icons/f1-team-kick-sauber-car.ico",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "racing-bulls",
+    "displayName": "Racing Bulls",
+    "country": "Italy",
+    "first": 2025,
+    "last": 2026,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:2025 Japan GP - Racing Bulls - Isack Hadjar - FP2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Racing_Bulls_-_Isack_Hadjar_-_FP2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Liauzh",
+      "description": "2025 Japan GP - Racing Bulls - Isack Hadjar - FP2",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-racing-bulls.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-racing-bulls.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "rb",
+    "displayName": "RB F1 Team",
+    "country": "Italy",
+    "first": 2024,
+    "last": 2024,
+    "indyOnly": false,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Daniel Ricciardo 2024 Chinese GP.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo_2024_Chinese_GP.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Liauzh",
+      "description": "Daniel Ricciardo - 2024 Chinese GP",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-rb.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-rb.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "adams",
+    "displayName": "Adams",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1950,
+    "indyOnly": true,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:B. Levrett in Adams Offenhauser Palmer Special, 1950-05-30 Indianapolis 500.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:B._Levrett_in_Adams_Offenhauser_Palmer_Special,_1950-05-30_Indianapolis_500.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Tower Photograhers, Indianapolis",
+      "description": "Bayliss Levrett in Adams Offenhauser Palmer Special, 1950-05-30 Indianapolis 500",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-adams.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-adams.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "bromme",
+    "displayName": "Bromme",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1954,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-bromme.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-bromme.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "christensen",
+    "displayName": "Christensen",
+    "country": "United States of America",
+    "first": 1959,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-christensen.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-christensen.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "deidt",
+    "displayName": "Deidt",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1952,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-deidt.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-deidt.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "del-roy",
+    "displayName": "Del Roy",
+    "country": "United States of America",
+    "first": 1953,
+    "last": 1953,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-del-roy.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-del-roy.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "dunn",
+    "displayName": "Dunn",
+    "country": "United States of America",
+    "first": 1957,
+    "last": 1959,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-dunn.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-dunn.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "elder",
+    "displayName": "Elder",
+    "country": "United States of America",
+    "first": 1959,
+    "last": 1959,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-elder.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-elder.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "epperly",
+    "displayName": "Epperly",
+    "country": "United States of America",
+    "first": 1955,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-epperly.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-epperly.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "ewing",
+    "displayName": "Ewing",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-ewing.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-ewing.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "hall",
+    "displayName": "Hall",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1951,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-hall.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-hall.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "kuzma",
+    "displayName": "Kuzma",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Indianapolis Motor Speedway Museum May 2026 43 (Troy Ruttman's 1952 Agajanian Special Kuzma).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Indianapolis_Motor_Speedway_Museum_May_2026_43_(Troy_Ruttman%27s_1952_Agajanian_Special_Kuzma).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Michael Barera",
+      "description": "Troy Ruttman 's 1952  Agajanian Special Kuzma  on display at the  Indianapolis Motor Speedway Museum  at the  Indianapolis Motor Speedway  in  Speedway ,  Indiana  ( United States ).",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-kuzma.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-kuzma.webp",
+        "source": "photo"
+      }
+    }
+  },
+  {
+    "id": "langley",
+    "displayName": "Langley",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1950,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-langley.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-langley.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "lesovsky",
+    "displayName": "Lesovsky",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-lesovsky.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-lesovsky.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "marchese",
+    "displayName": "Marchese",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1951,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-marchese.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-marchese.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "moore",
+    "displayName": "Moore",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1959,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-moore.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-moore.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "nichels",
+    "displayName": "Nichels",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1954,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-nichels.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-nichels.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "olson",
+    "displayName": "Olson",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1950,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-olson.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-olson.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "pankratz",
+    "displayName": "Pankratz",
+    "country": "United States of America",
+    "first": 1954,
+    "last": 1955,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-pankratz.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-pankratz.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "pawl",
+    "displayName": "Pawl",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1955,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-pawl.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-pawl.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "phillips",
+    "displayName": "Phillips",
+    "country": "United States of America",
+    "first": 1954,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-phillips.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-phillips.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "rae",
+    "displayName": "Rae",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1950,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-rae.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-rae.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "schroeder",
+    "displayName": "Schroeder",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1955,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-schroeder.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-schroeder.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "sherman",
+    "displayName": "Sherman",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1952,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-sherman.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-sherman.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "snowberger",
+    "displayName": "Snowberger",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1950,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-snowberger.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-snowberger.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "stevens",
+    "displayName": "Stevens",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1956,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-stevens.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-stevens.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "sutton",
+    "displayName": "Sutton",
+    "country": "United States of America",
+    "first": 1959,
+    "last": 1959,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-sutton.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-sutton.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "trevis",
+    "displayName": "Trevis",
+    "country": "United States of America",
+    "first": 1951,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-trevis.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-trevis.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "turner",
+    "displayName": "Turner",
+    "country": "United States of America",
+    "first": 1953,
+    "last": 1953,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-turner.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-turner.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "watson",
+    "displayName": "Watson",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-watson.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-watson.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "wetteroth",
+    "displayName": "Wetteroth",
+    "country": "United States of America",
+    "first": 1950,
+    "last": 1950,
+    "indyOnly": true,
+    "icon_type": "nameplate",
+    "wallpaper_type": "nameplate",
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-wetteroth.ico",
+        "source": "nameplate"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-wetteroth.webp",
+        "source": "nameplate"
+      }
+    }
+  },
+  {
+    "id": "meskowski",
+    "displayName": "Meskowski",
+    "country": "United States of America",
+    "first": 1960,
+    "last": 1960,
+    "indyOnly": true,
+    "icon_type": "photo",
+    "wallpaper_type": "photo",
+    "photo_source": {
+      "title": "File:Henry Ford Museum August 2012 22 (1960 Meskowski).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Ford_Museum_August_2012_22_(1960_Meskowski).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Michael Barera",
+      "description": "A 1960  Meskowski  on display at the  Henry Ford Museum  in  Dearborn ,  Michigan  ( United States ).",
+      "adaptation": "Cropped, scaled and composited with original fan-made layout and typography; same license for adapted image."
+    },
+    "outputs": {
+      "icon": {
+        "path": "icons/f1-team-meskowski.ico",
+        "source": "photo"
+      },
+      "wallpaper": {
+        "path": "wallpapers/f1-team-meskowski.webp",
+        "source": "photo"
+      }
+    }
+  }
+]

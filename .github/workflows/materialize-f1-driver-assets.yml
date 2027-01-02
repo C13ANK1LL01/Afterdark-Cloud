@@ -1,0 +1,62 @@
+name: Materialize historical F1 driver assets
+on:
+  push:
+    branches: [f1-driver-assets-v1]
+    paths: ['staging/f1-driver-history-v1/**']
+permissions:
+  contents: write
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify packed artwork and extract verified files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, zipfile
+          stage=pathlib.Path('staging/f1-driver-history-v1')
+          out=pathlib.Path('assets/f1/driver-history-v1')
+          all_names=set()
+          for kind in ['icons','wallpapers','metadata']:
+              m=json.loads((stage/(kind+'-manifest.json')).read_text())
+              archive=pathlib.Path('/tmp')/(kind+'.zip')
+              digest=hashlib.sha256()
+              with archive.open('wb') as f:
+                  for p in m['parts']:
+                      assert re.fullmatch(kind+r'\.part-[0-9]{2}',p['name'])
+                      b=(stage/p['name']).read_bytes()
+                      assert len(b)==p['size'] and hashlib.sha256(b).hexdigest()==p['sha256']
+                      f.write(b);digest.update(b)
+              assert digest.hexdigest()==m['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  assert z.testzip() is None
+                  names=z.namelist()
+                  assert len(names)==len(set(names)) and not (all_names&set(names))
+                  for n in names:
+                      assert re.fullmatch(r'(icons/f1-helmet-[a-z0-9-]+\.ico|(?:wallpapers|thumbnails)/f1-driver-[a-z0-9-]+\.webp|README\.md|(?:helmet-credits|wallpaper-credits|driver-roster|coverage)\.json|F1DB-LICENSE\.txt)',n),n
+                  all_names.update(names);z.extractall(out)
+              archive.unlink()
+          assert len(all_names)==3799
+          assert len(list((out/'icons').glob('*.ico')))==1951
+          assert len(list((out/'wallpapers').glob('*.webp')))==921
+          assert len(list((out/'thumbnails').glob('*.webp')))==921
+          c=json.loads((out/'coverage.json').read_text())
+          assert c['driverRecords']==921 and c['helmetCount']==1951 and c['wallpaperCount']==921
+          roster=json.loads((out/'driver-roster.json').read_text())
+          assert len({x['id'] for x in roster})==921
+          for item in json.loads((out/'helmet-credits.json').read_text()):
+              b=(out/'icons'/(item['id']+'.ico')).read_bytes()
+              assert len(b)==item['size'] and hashlib.sha256(b).hexdigest()==item['sha256']
+          print('Verified',len(all_names),'licensed artwork and metadata files.')
+          PY
+      - name: Publish verified artwork to this dedicated asset branch
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/f1/driver-history-v1
+          git rm -r staging/f1-driver-history-v1
+          git commit -m 'Materialize historical F1 drivers and helmets v1'
+          git push origin HEAD:f1-driver-assets-v1

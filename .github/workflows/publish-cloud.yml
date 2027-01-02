@@ -1,7 +1,7 @@
 name: Publish Afterdark Cloud binary
 on:
   push:
-    branches: [main, test/icon-picker-4.7.1]
+    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2]
     paths:
       - 'dist/Afterdark-Cloud-*-Setup.exe'
       - 'dist/Afterdark-Cloud-*-Setup.exe.gz'
@@ -37,7 +37,7 @@ jobs:
             throw 'Native icon picker self-test timed out'
           }
           if ($p.ExitCode -ne 0) { throw "Native icon picker self-test exited $($p.ExitCode)" }
-          Write-Host 'All 250 native previews and ICO apply paths decoded; hidden gallery and filtering passed.'
+          Write-Host 'All 250 native previews and ICO apply paths decoded; hidden gallery and filtering passed (4.7.2 additionally verifies 128px and 256px frames).'
   publish:
     needs: validate_windows
     if: github.ref == 'refs/heads/main'

@@ -1,12 +1,10 @@
-# Afterdark Cloud 4.7.5
+# Afterdark Cloud 4.7.7 — Full F1 photo-badge redesign
 
-## Historical F1 drivers and helmets, 1950–2026
+- 228 historical team icons, 1,951 driver helmet icons and four built-in F1-themed icons redesigned to match the rounded, labeled photo-badge style.
+- Nine additional Max Verstappen GP helmet photo icons, for 2,192 coordinated F1-themed badges and 2,438 total app icon choices.
+- 303 historically sourced helmet badges (photos and illustrations), and 1,648 clearly identified fan concept badges. Team badges retain sourced team logos, cars, archive imagery and original nameplates.
+- All 1,421 wallpapers, unrelated icons, saved settings and icon IDs retained. Select the currently applied F1 icon and click Apply to refresh it; old artwork remains installed until you choose to change it.
 
-- 921 additional 4K driver backgrounds (622 licensed archival images, 299 explicitly labeled original driver nameplates); 1,421 total background themes.
-- 1,951 additional helmet icon presets, 2,429 total icons. All 921 drivers have a standard and a special/alternate preset, plus 109 additional documented archive variants. The collection contains 294 licensed archived helmet photos/illustrations and 1,657 original fan concepts. Original concepts are clearly labeled, not presented as real helmets worn by drivers.
-- 862 championship race entrants (including 103 Indianapolis 500-only entrants); 59 separate practice/non-race records. Driver data pinned to F1DB v2026.23.0.
-- Search by driver, year, country, name without accents, and helmet variant. Separate driver backgrounds and helmet icon categories; local previews and on-demand, checksum-verified full icons.
-- Preserves all previously offered 478 icons, 500 themes, selected settings, existing taskbar pin refresh and circuit artwork. All 4K wallpapers load individually, and the installer remains below the original 32 MiB auto-update cap.
-- [Driver artwork credits, license and coverage report](https://github.com/C13ANK1LL01/Afterdark-Cloud/tree/f4c061af0f1a445a64fbc540656e1320dfa39227/assets/f1/driver-history-v1).
+**Max GP Specials:** Belgian 2017; Austrian 2018, 2019, 2021 (Yellow Ring), 2022 (chrome); Dutch 2024 Orange Tribute; Japan 2025 Honda cherry blossom; Austrian 2025 Orange Lion; Dutch 2026 Delft Blue. Licensed GP-weekend photos retain visible visors, cockpit and halo, not reconstructed hidden artwork.
 
-This is an unofficial fan collection. 4K describes wallpaper canvas dimensions, not archival photograph resolution.
+[Full restyled artwork and individual source credits](https://github.com/C13ANK1LL01/Afterdark-Cloud/tree/a688ec2aa05a8535aa4254e78becd6228f71c37b/assets/f1/photo-badges-v2) · [Max GP photo credits](https://github.com/C13ANK1LL01/Afterdark-Cloud/tree/94f21610d96e7c49ceb58ad8a0cda0db452ac0a0/assets/f1/max-gp-specials-v1).

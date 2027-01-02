@@ -1,7 +1,7 @@
 name: Publish Afterdark Cloud binary
 on:
   push:
-    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3, test/f1-history-4.7.4, test/f1-drivers-4.7.5]
+    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3, test/f1-history-4.7.4, test/f1-drivers-4.7.5, test/max-gp-helmets-4.7.6, test/f1-photo-badges-4.7.7]
     paths:
       - 'dist/Afterdark-Cloud-*-Setup.exe'
       - 'dist/Afterdark-Cloud-*-Setup.exe.gz'
@@ -32,6 +32,16 @@ jobs:
           ref: f4c061af0f1a445a64fbc540656e1320dfa39227
           path: driver-assets-checkout
           sparse-checkout: assets/f1/driver-history-v1
+      - uses: actions/checkout@v4
+        with:
+          ref: 94f21610d96e7c49ceb58ad8a0cda0db452ac0a0
+          path: max-assets-checkout
+          sparse-checkout: assets/f1/max-gp-specials-v1
+      - uses: actions/checkout@v4
+        with:
+          ref: a688ec2aa05a8535aa4254e78becd6228f71c37b
+          path: restyle-assets-checkout
+          sparse-checkout: assets/f1/photo-badges-v2
       - name: Verify package and exercise native Windows icon gallery
         shell: pwsh
         run: |
@@ -46,6 +56,12 @@ jobs:
           }
           if ([version]$version -ge [version]'4.7.5') {
             $env:AFTERDARK_TEST_DRIVER_ASSETS = Join-Path (Get-Location) 'driver-assets-checkout/assets/f1/driver-history-v1'
+          }
+          if ([version]$version -ge [version]'4.7.6') {
+            $env:AFTERDARK_TEST_MAX_ASSETS = Join-Path (Get-Location) 'max-assets-checkout/assets/f1/max-gp-specials-v1'
+          }
+          if ([version]$version -ge [version]'4.7.7') {
+            $env:AFTERDARK_TEST_RESTYLE_ASSETS = Join-Path (Get-Location) 'restyle-assets-checkout/assets/f1/photo-badges-v2'
           }
           $p = Start-Process -FilePath $exe -ArgumentList '--icon-picker-selftest' -PassThru
           if (-not $p.WaitForExit(240000)) {

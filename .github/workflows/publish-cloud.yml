@@ -1,7 +1,7 @@
 name: Publish Afterdark Cloud binary
 on:
   push:
-    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3]
+    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3, test/f1-history-4.7.4]
     paths:
       - 'dist/Afterdark-Cloud-*-Setup.exe'
       - 'dist/Afterdark-Cloud-*-Setup.exe.gz'
@@ -22,6 +22,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: fb998071b9f11943893835feed53967fe0019f54
+          path: team-assets-checkout
+          sparse-checkout: assets/f1/team-history-v1
       - name: Verify package and exercise native Windows icon gallery
         shell: pwsh
         run: |
@@ -31,13 +36,35 @@ jobs:
           $version = (Get-Content dist/version.txt -Raw).Trim()
           if ([version]$version -lt [version]'4.7.1') { exit 0 }
           $exe = Join-Path (Get-Location) "dist/Afterdark-Cloud-$version-Setup.exe"
+          if ([version]$version -ge [version]'4.7.4') {
+            $env:AFTERDARK_TEST_TEAM_ASSETS = Join-Path (Get-Location) 'team-assets-checkout/assets/f1/team-history-v1'
+          }
           $p = Start-Process -FilePath $exe -ArgumentList '--icon-picker-selftest' -PassThru
           if (-not $p.WaitForExit(180000)) {
             Stop-Process -Id $p.Id -Force
             throw 'Native icon picker self-test timed out'
           }
           if ($p.ExitCode -ne 0) { throw "Native icon picker self-test exited $($p.ExitCode)" }
-          Write-Host 'All 250 native previews and ICO apply paths decoded; hidden gallery and filtering passed (4.7.2 additionally verifies 128px and 256px frames).'
+          Write-Host 'Native previews, complete ICO apply paths, gallery filtering, and remote sample passed.'
+      - name: Exercise embedded My Library and SoundCloud cosmetic theme browser fixtures
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = (Get-Content dist/version.txt -Raw).Trim()
+          if ([version]$version -lt [version]'4.7.4') { exit 0 }
+          $exe = Join-Path (Get-Location) "dist/Afterdark-Cloud-$version-Setup.exe"
+          $env:AFTERDARK_TEST_TEAM_ASSETS = Join-Path (Get-Location) 'team-assets-checkout/assets/f1/team-history-v1'
+          $env:AFTERDARK_TEST_EXTRACTED = Join-Path $env:RUNNER_TEMP 'afterdark-f1-browser'
+          python tools/extract-cloud-test-fixture.py $exe $env:AFTERDARK_TEST_EXTRACTED
+          if ($LASTEXITCODE -ne 0) { throw 'PE fixture extraction failed' }
+          npm install --no-save playwright
+          if ($LASTEXITCODE -ne 0) { throw 'Browser test dependency failed' }
+          node tools/test-team-browser.js
+          if ($LASTEXITCODE -ne 0) { throw 'Theme browser test failed' }
+          python -m pip install Pillow
+          if ($LASTEXITCODE -ne 0) { throw 'Screenshot test dependency failed' }
+          python tools/verify-cloud-team-render.py $env:AFTERDARK_TEST_EXTRACTED $env:AFTERDARK_TEST_TEAM_ASSETS
+          if ($LASTEXITCODE -ne 0) { throw 'Screenshot did not show full viewport team image' }
   publish:
     needs: validate_windows
     if: github.ref == 'refs/heads/main'

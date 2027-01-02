@@ -1,0 +1,323 @@
+[
+ {
+  "id": "f1-helmet-max-verstappen-gp-belgian-2017",
+  "name": "Max Verstappen · 2017 Belgian GP · Orange Lion",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "eba4a669ff41265298b93be46ea108dc4e20222f9ff2f8839ec72c65cfb34bdc",
+  "size": 30247,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-belgian-2017.png",
+  "previewSize": 48,
+  "races": "2017 Belgian Grand Prix",
+  "source": {
+   "title": "File:Max Verstappen 2017 Belgian Grand Prix.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_2017_Belgian_Grand_Prix.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "artist": "Erik Jacobs from Middelburg, Nederland",
+   "description": "Max Verstappen in de RedBull RB13...",
+   "date": "2017-08-26 14:08"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/3001",
+   "https://news.verstappen.com/en/article/3002"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   2710,
+   1602,
+   3160,
+   2052
+  ],
+  "source_size": [
+   6016,
+   4016
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-austrian-2018",
+  "name": "Max Verstappen · 2018 Austrian GP · Yellow Jumbo",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "9aeb36c8f645f07331d7b35cbc5f5ff3bbbd579de0e21386e21e4b51a59d1a88",
+  "size": 25820,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-austrian-2018.png",
+  "previewSize": 48,
+  "races": "2018 Austrian Grand Prix",
+  "source": {
+   "title": "File:FIA F1 Austria 2018 Nr. 33 Verstappen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2018_Nr._33_Verstappen.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Lukas Raich",
+   "description": "#33 Verstappen beim Rennwochenende in Österreich 2018",
+   "date": "2018-06-29 15:10:41"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/3326"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   1865,
+   850,
+   2185,
+   1170
+  ],
+  "source_size": [
+   3964,
+   2230
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-austrian-2019",
+  "name": "Max Verstappen · 2019 Austrian GP · Yellow Jumbo",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "a041bd8c77b2e2f54b8b06294cd7957f3b7ed0a2374456059efaae235ce87e7d",
+  "size": 29548,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-austrian-2019.png",
+  "previewSize": 48,
+  "races": "2019 Austrian Grand Prix",
+  "source": {
+   "title": "File:FIA F1 Austria 2019 Nr. 33 Verstappen 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2019_Nr._33_Verstappen_1.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Lukas Raich",
+   "description": "Verstappen beim Rennwochenende in Österreich 2019",
+   "date": "2019-06-28 15:41:13"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/3720/",
+   "https://www.formula1.com/en/latest/article/10-of-max-verstappens-best-helmet-designs-a-decade-on-from-his-first-win.3VgFPWDoS8Dl5ROt7FAcRo.3VgFPWDoS8Dl5ROt7FAcRo"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   1707,
+   862,
+   1989,
+   1144
+  ],
+  "source_size": [
+   3624,
+   2039
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-austrian-2021",
+  "name": "Max Verstappen · 2021 Austria · Yellow Ring Special",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "7f05fba333b02f93b48f56ed33d5a9a21415395fecdef2ec7cc43f0cbaceb099",
+  "size": 28602,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-austrian-2021.png",
+  "previewSize": 48,
+  "races": "2021 Austrian and Styrian Grand Prix weekends",
+  "source": {
+   "title": "File:FIA F1 Austria 2021 Nr. 33 Verstappen (side).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2021_Nr._33_Verstappen_(side).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Lukas Raich",
+   "description": "FIA F1 Austria 2021 Nr. 33 Verstappen (side)",
+   "date": "2021-07-02 15:56:12"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/4412"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   1988,
+   944,
+   2370,
+   1326
+  ],
+  "source_size": [
+   4351,
+   2447
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-austrian-2022",
+  "name": "Max Verstappen · 2022 Austrian GP · Chrome Blue/Yellow",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "81768111965fad85ee6575d0826094e82bc8850130ef07777dcaa732966e03f1",
+  "size": 28788,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-austrian-2022.png",
+  "previewSize": 48,
+  "races": "2022 Austrian Grand Prix",
+  "source": {
+   "title": "File:FIA F1 Austria 2022 Nr. 1 Verstappen (side 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2022_Nr._1_Verstappen_(side_2).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Lukas Raich",
+   "description": "FIA F1 Austria 2022 Nr. 1 Verstappen (side 2)",
+   "date": "2022-07-09 13:50:47"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/4808/",
+   "https://news.verstappen.com/en/article/4812"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   2116,
+   907,
+   2480,
+   1271
+  ],
+  "source_size": [
+   4304,
+   2421
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-orange-tribute-2024",
+  "name": "Max Verstappen · 2024 Dutch GP · Orange Tribute",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "8451d3c8bc59f9b1bb627091931fd24602d1f4cd639a3c8289dce80f026a049f",
+  "size": 38148,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-orange-tribute-2024.png",
+  "previewSize": 48,
+  "races": "2024 Spanish, Austrian, Belgian, Dutch and Italian Grands Prix",
+  "source": {
+   "title": "File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3784 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3784_by_Stepro.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Steffen Prößdorf",
+   "description": "Motorsport, Formel 1, Großer Preis der Niederlande 2024: Max Verstappen (NED, Oracle Red Bull Racing)",
+   "date": "2024-08-25"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/5496",
+   "https://www.formula1.com/en/latest/article/10-of-max-verstappens-best-helmet-designs-a-decade-on-from-his-first-win.3VgFPWDoS8Dl5ROt7FAcRo.3VgFPWDoS8Dl5ROt7FAcRo"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   1663,
+   707,
+   1975,
+   1019
+  ],
+  "source_size": [
+   3527,
+   1984
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-japanese-2025",
+  "name": "Max Verstappen · 2025 Japanese GP · Honda Cherry Blossom",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "e54dcbd0d30ce501580288213cc54f341bdd4cfbfba0d72ea0dd68d9399676cc",
+  "size": 24465,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-japanese-2025.png",
+  "previewSize": 48,
+  "races": "2025 Japanese Grand Prix",
+  "source": {
+   "title": "File:2025 Japan GP - Red Bull - Max Verstappen - FP3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Red_Bull_-_Max_Verstappen_-_FP3.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Liauzh",
+   "description": "2025 Japan GP - Red Bull - Max Verstappen - FP3",
+   "date": "2025-04-05 11:30:08"
+  },
+  "evidence": [
+   "https://www.formula1.com/en/latest/article/10-of-max-verstappens-best-helmet-designs-a-decade-on-from-his-first-win.3VgFPWDoS8Dl5ROt7FAcRo.3VgFPWDoS8Dl5ROt7FAcRo"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   2125,
+   908,
+   2485,
+   1268
+  ],
+  "source_size": [
+   4408,
+   2480
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-orange-lion-2025",
+  "name": "Max Verstappen · 2025 Austrian GP · Orange Lion",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "68003ab5b3eb75f3d5fef5b35cbd1dff73a967efbb9abf44baa6654a777a9fd9",
+  "size": 33381,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-orange-lion-2025.png",
+  "previewSize": 48,
+  "races": "2025 Austrian, Belgian and Dutch Grands Prix",
+  "source": {
+   "title": "File:FIA F1 Austria 2025 Nr. 1 Verstappen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2025_Nr._1_Verstappen.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Lukas Raich",
+   "description": "FIA F1 Austria 2025 Nr. 1 Verstappen",
+   "date": "2025-06-27"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/5857/",
+   "https://www.formula1.com/en/latest/article/10-of-max-verstappens-best-helmet-designs-a-decade-on-from-his-first-win.3VgFPWDoS8Dl5ROt7FAcRo.3VgFPWDoS8Dl5ROt7FAcRo"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   2325,
+   919,
+   2739,
+   1333
+  ],
+  "source_size": [
+   4824,
+   2714
+  ]
+ },
+ {
+  "id": "f1-helmet-max-verstappen-gp-dutch-2026",
+  "name": "Max Verstappen · 2026 Dutch GP · Delft Blue",
+  "category": "F1 Helmets · Max GP Specials",
+  "remote": true,
+  "set": "max-special",
+  "sha256": "291321d07d4d23c1ad1acf980f6f45357f1c2bd8c7bb8845dc4ca19c813cbc90",
+  "size": 37638,
+  "file": "max-special-previews/f1-helmet-max-verstappen-gp-dutch-2026.png",
+  "previewSize": 48,
+  "races": "2026 Dutch Grand Prix",
+  "source": {
+   "title": "File:2026-08-21 Motorsport, Formel 1, Großer Preis der Niederlande 2026 STP 2307.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2307.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Steffen Prößdorf",
+   "description": "Motorsport, Formel 1, Großer Preis der Niederlande 2026: Max Verstappen (NED, Oracle Red Bull Racing)",
+   "date": "2026-08-21"
+  },
+  "evidence": [
+   "https://news.verstappen.com/en/article/9230",
+   "https://news.verstappen.com/en/article/6244/"
+  ],
+  "art": "Photograph of Max wearing the documented race-specific helmet at the named Grand Prix weekend, cropped to helmet and cockpit; original halo/obscured areas retained; scaled and modestly brightness/sharpen adjusted.",
+  "crop_box": [
+   1612,
+   601,
+   1894,
+   883
+  ],
+  "source_size": [
+   3528,
+   1984
+  ]
+ }
+]

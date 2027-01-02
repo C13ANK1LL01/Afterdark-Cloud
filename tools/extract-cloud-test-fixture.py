@@ -6,7 +6,8 @@ end=b.index(b'</html>',start)+len(b'</html>')
 html=b[start:end].decode('utf-8')
 (out/'app.html').write_text(html,encoding='utf-8')
 themes=json.loads(re.search(r'const themePresets=(\[.*?\]);',html).group(1))
-assert len(themes)==500 and len({t['id'] for t in themes})==500
+assert len(themes) in (500,1421) and len({t['id'] for t in themes})==len(themes)
+if len(themes)==1421:assert sum(t.get('driverPhoto')==1 for t in themes)==921
 (out/'themes.json').write_text(json.dumps(themes),encoding='utf-8')
 needle='const topOrigin='.encode('utf-16le')
 assert b.count(needle)==1

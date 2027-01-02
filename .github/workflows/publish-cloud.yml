@@ -1,7 +1,7 @@
 name: Publish Afterdark Cloud binary
 on:
   push:
-    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3, test/f1-history-4.7.4]
+    branches: [main, test/icon-picker-4.7.1, test/realistic-icons-4.7.2, test/24h-taskbar-4.7.3, test/f1-history-4.7.4, test/f1-drivers-4.7.5]
     paths:
       - 'dist/Afterdark-Cloud-*-Setup.exe'
       - 'dist/Afterdark-Cloud-*-Setup.exe.gz'
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   validate_windows:
     runs-on: windows-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -27,6 +27,11 @@ jobs:
           ref: fb998071b9f11943893835feed53967fe0019f54
           path: team-assets-checkout
           sparse-checkout: assets/f1/team-history-v1
+      - uses: actions/checkout@v4
+        with:
+          ref: f4c061af0f1a445a64fbc540656e1320dfa39227
+          path: driver-assets-checkout
+          sparse-checkout: assets/f1/driver-history-v1
       - name: Verify package and exercise native Windows icon gallery
         shell: pwsh
         run: |
@@ -39,8 +44,11 @@ jobs:
           if ([version]$version -ge [version]'4.7.4') {
             $env:AFTERDARK_TEST_TEAM_ASSETS = Join-Path (Get-Location) 'team-assets-checkout/assets/f1/team-history-v1'
           }
+          if ([version]$version -ge [version]'4.7.5') {
+            $env:AFTERDARK_TEST_DRIVER_ASSETS = Join-Path (Get-Location) 'driver-assets-checkout/assets/f1/driver-history-v1'
+          }
           $p = Start-Process -FilePath $exe -ArgumentList '--icon-picker-selftest' -PassThru
-          if (-not $p.WaitForExit(180000)) {
+          if (-not $p.WaitForExit(240000)) {
             Stop-Process -Id $p.Id -Force
             throw 'Native icon picker self-test timed out'
           }
@@ -54,6 +62,9 @@ jobs:
           if ([version]$version -lt [version]'4.7.4') { exit 0 }
           $exe = Join-Path (Get-Location) "dist/Afterdark-Cloud-$version-Setup.exe"
           $env:AFTERDARK_TEST_TEAM_ASSETS = Join-Path (Get-Location) 'team-assets-checkout/assets/f1/team-history-v1'
+          if ([version]$version -ge [version]'4.7.5') {
+            $env:AFTERDARK_TEST_DRIVER_ASSETS = Join-Path (Get-Location) 'driver-assets-checkout/assets/f1/driver-history-v1'
+          }
           $env:AFTERDARK_TEST_EXTRACTED = Join-Path $env:RUNNER_TEMP 'afterdark-f1-browser'
           python tools/extract-cloud-test-fixture.py $exe $env:AFTERDARK_TEST_EXTRACTED
           if ($LASTEXITCODE -ne 0) { throw 'PE fixture extraction failed' }
@@ -63,7 +74,11 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Theme browser test failed' }
           python -m pip install Pillow
           if ($LASTEXITCODE -ne 0) { throw 'Screenshot test dependency failed' }
-          python tools/verify-cloud-team-render.py $env:AFTERDARK_TEST_EXTRACTED $env:AFTERDARK_TEST_TEAM_ASSETS
+          if ([version]$version -ge [version]'4.7.5') {
+            python tools/verify-cloud-team-render.py $env:AFTERDARK_TEST_EXTRACTED $env:AFTERDARK_TEST_TEAM_ASSETS $env:AFTERDARK_TEST_DRIVER_ASSETS
+          } else {
+            python tools/verify-cloud-team-render.py $env:AFTERDARK_TEST_EXTRACTED $env:AFTERDARK_TEST_TEAM_ASSETS
+          }
           if ($LASTEXITCODE -ne 0) { throw 'Screenshot did not show full viewport team image' }
   publish:
     needs: validate_windows

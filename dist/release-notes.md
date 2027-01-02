@@ -1,12 +1,7 @@
-## Afterdark Cloud 4.6.9
+## Afterdark Cloud 4.7.0 — F1 aerial background fill
 
-- Recreated Lusail's 4K background from the mapped route. The new image is an original AI photographic-style reconstruction (3840 × 2160 output from a 1672 × 941 original), not real satellite photography. The SVG track fallback remains intact.
-- Themes is now inset in its own native area, not over SoundCloud controls, with DPI-aware layout.
-- Themes → Change app icon / Reset app icon supports a local ICO, persists through updates and refreshes the window, tray and existing desktop/Start menu shortcuts. Already-pinned taskbar icons can require unpinning and repinning.
-- Themes → Text colour: Default, Match current theme, Ice blue, Violet, Mint green, Rose and Gold. The preference persists and avoids protected controls and sign-in screens.
+- Aerial circuit themes now use a full-window background layer and proportional cover scaling instead of fitting a fixed 16:9 box.
+- Circuit preview uses the same cover scaling. At unusual aspect ratios, the edges of the aerial image may be cropped.
+- Existing SVG fallback, theme catalog, SoundCloud controls, updater, browser profile and other 4.6.9 behavior are retained.
 
-Retains all 313 published themes, the 180 circuit maps, current aerial themes, circuit preview, and existing automatic updater. Unavailable unpublished circuit edits from a separate draft are not included.
-
-Validated with Windows PE cross-compilation, simulated native geometry at multiple DPI settings, app and theme logic, ICO validation, HTTP handler, catalog and update manifest tests. Live Windows/WebView2 rendering is not independently verified.
-
-The installer in this release is the exact approved review build. It is stored compressed in the repository and decompressed with SHA-256 verification by the release workflow; users still receive the normal Windows installer.
+This candidate is a narrowly scoped binary patch of the SHA-256-verified 4.6.9 release because the original current source archive was unavailable. Both embedded rendering scripts, installer version markers, updater version string and PE checksum were checked. Automated script syntax and simulated rendering-logic checks passed; live Windows/WebView2 behavior has not yet been verified. The previous 4.6.9 release remains available for rollback.

@@ -1,9 +1,12 @@
-# Afterdark Cloud 4.6.8 — realistic F1 aerial circuits
+## Afterdark Cloud 4.6.9
 
-- Refined all 160 F1 themes (25 current and 135 historic) with 3840×2160 aerial artwork, natural colour grading, sharper imagery where available, clearer asphalt, coloured kerbs and normal-colour pit lanes and boxes.
-- All layouts use actual venue photography or satellite context. 134 overlays are geographically aligned; 26 historic layouts are shown as separate insets where alignment cannot be verified. Historic colour restoration and reconstructed kerbs, markings and pit boxes are illustrative where original details are unavailable. Image source resolution varies.
-- No added circuit names or marker dots in the artwork. Images load only for the selected theme or open preview, with an offline SVG fallback. Other themes are unchanged.
-- Full per-image source and attribution details: [F1 aerial credits](https://github.com/C13ANK1LL01/Afterdark-Cloud/tree/main/assets/f1/northup-v4).
-- Static installer and theme checks, preview fixtures and memory regression checks passed. Windows runtime was not independently tested.
+- Recreated Lusail's 4K background from the mapped route. The new image is an original AI photographic-style reconstruction (3840 × 2160 output from a 1672 × 941 original), not real satellite photography. The SVG track fallback remains intact.
+- Themes is now inset in its own native area, not over SoundCloud controls, with DPI-aware layout.
+- Themes → Change app icon / Reset app icon supports a local ICO, persists through updates and refreshes the window, tray and existing desktop/Start menu shortcuts. Already-pinned taskbar icons can require unpinning and repinning.
+- Themes → Text colour: Default, Match current theme, Ice blue, Violet, Mint green, Rose and Gold. The preference persists and avoids protected controls and sign-in screens.
 
-The existing automatic update process and installer remain in use.
+Retains all 313 published themes, the 180 circuit maps, current aerial themes, circuit preview, and existing automatic updater. Unavailable unpublished circuit edits from a separate draft are not included.
+
+Validated with Windows PE cross-compilation, simulated native geometry at multiple DPI settings, app and theme logic, ICO validation, HTTP handler, catalog and update manifest tests. Live Windows/WebView2 rendering is not independently verified.
+
+The installer in this release is the exact approved review build. It is stored compressed in the repository and decompressed with SHA-256 verification by the release workflow; users still receive the normal Windows installer.

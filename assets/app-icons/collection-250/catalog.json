@@ -1,0 +1,2430 @@
+[
+  {
+    "id": "redline-f1",
+    "name": "F1 Redline",
+    "category": "Racing",
+    "file": "icons/redline-f1.ico",
+    "preview": "icons/redline-f1.ico",
+    "sha256": "c0efeec469ea7562248936af926d37864fb2236c30213f2112b02842016adc75",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "chequered",
+    "name": "Chequered Flag",
+    "category": "Racing",
+    "file": "icons/chequered.ico",
+    "preview": "icons/chequered.ico",
+    "sha256": "42b8621bb076d85c23a22403aacfb6d3088f657405db01626e14674331e31a75",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "apex",
+    "name": "Apex Circuit",
+    "category": "Racing",
+    "file": "icons/apex.ico",
+    "preview": "icons/apex.ico",
+    "sha256": "76969d683d30b0febefcfa237844e37273d5d6e4ff346d156e39cc9ae498d15e",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "classic-racing-helmet",
+    "name": "Racing Helmet",
+    "category": "Racing",
+    "file": "icons/classic-racing-helmet.ico",
+    "preview": "icons/classic-racing-helmet.ico",
+    "sha256": "c1b2ffb5f9612fb9d602121e363b842e136165ffc3c3ecfcab3a4ab30a36d0b0",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "formula-trophy",
+    "name": "Grand Prix Trophy",
+    "category": "Racing",
+    "file": "icons/formula-trophy.ico",
+    "preview": "icons/formula-trophy.ico",
+    "sha256": "4b37efd81a8a0c839f6d35d0063a1765d8ad88cd95a645a62a68d8b77810cc8d",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "speedometer",
+    "name": "Speedometer",
+    "category": "Racing",
+    "file": "icons/speedometer.ico",
+    "preview": "icons/speedometer.ico",
+    "sha256": "92a9feb6b7ed1bcfb352d7177632c769ae94b085758bf0180960e4a46a293834",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "slick-tyre",
+    "name": "Slick Tyre",
+    "category": "Racing",
+    "file": "icons/slick-tyre.ico",
+    "preview": "icons/slick-tyre.ico",
+    "sha256": "e49ee8be9e5d13aa5b848510cb46c4f922c4b6ba0acc006a772f12e0f81e1446",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "turbocharger",
+    "name": "Turbocharger",
+    "category": "Racing",
+    "file": "icons/turbocharger.ico",
+    "preview": "icons/turbocharger.ico",
+    "sha256": "1a3e2922550b8df3a8eeb42940b2c993f249260bb78ce3473e93a0f55cef4456",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "pit-stop",
+    "name": "Pit Stop",
+    "category": "Racing",
+    "file": "icons/pit-stop.ico",
+    "preview": "icons/pit-stop.ico",
+    "sha256": "8fa32b2cb2bfe85627a2db4b3ae85dbbcde1d163994e9a80f49ab793bdf319a5",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "podium",
+    "name": "Podium Finish",
+    "category": "Racing",
+    "file": "icons/podium.ico",
+    "preview": "icons/podium.ico",
+    "sha256": "7d0b2dba9e7381cb0f8a6320319e941287c53e9a4e69caf6f76d665baa3b61ff",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "race-wheel",
+    "name": "Racing Wheel",
+    "category": "Racing",
+    "file": "icons/race-wheel.ico",
+    "preview": "icons/race-wheel.ico",
+    "sha256": "71e2099492da6668227935414e5bd6e1158bc7aac7651a7a645f68d58be79f6b",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "race-night",
+    "name": "Night Race",
+    "category": "Racing",
+    "file": "icons/race-night.ico",
+    "preview": "icons/race-night.ico",
+    "sha256": "b5812b207e523a81c015a5a09107db3de02f3f7d487f9a22c5616caf0fb018ea",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "lucide-car-front",
+    "name": "Race Car Front",
+    "category": "Racing",
+    "file": "icons/lucide-car-front.ico",
+    "preview": "icons/lucide-car-front.ico",
+    "sha256": "0bd33edca0326314a68190ac0eb9265c56a0f298bd5a801456a2db2b7e94e44b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "car-front"
+  },
+  {
+    "id": "lucide-fuel",
+    "name": "Fuel Station",
+    "category": "Racing",
+    "file": "icons/lucide-fuel.ico",
+    "preview": "icons/lucide-fuel.ico",
+    "sha256": "5bf64a3cf9ff67a11ae124bae81e052465d5119b1a6a7bd4e7dec3599916b1c9",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "fuel"
+  },
+  {
+    "id": "lucide-gauge",
+    "name": "Analog Gauge",
+    "category": "Racing",
+    "file": "icons/lucide-gauge.ico",
+    "preview": "icons/lucide-gauge.ico",
+    "sha256": "c6386b567ab7324c8673870e5ad0a4d8263a7202fd57d74b9ce4dffccf88e896",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "gauge"
+  },
+  {
+    "id": "lucide-route",
+    "name": "Race Route",
+    "category": "Racing",
+    "file": "icons/lucide-route.ico",
+    "preview": "icons/lucide-route.ico",
+    "sha256": "87c5907fb37ca20cc2ff9132bd98e3f8b85c73cb08d661aaffa6e4f6110c356c",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "route"
+  },
+  {
+    "id": "lucide-timer",
+    "name": "Race Timer",
+    "category": "Racing",
+    "file": "icons/lucide-timer.ico",
+    "preview": "icons/lucide-timer.ico",
+    "sha256": "c0081eb514a3d5181ec346960aafb97ee60a6f9e8cd59658ee10efec7081a341",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "timer"
+  },
+  {
+    "id": "lucide-traffic-cone",
+    "name": "Traffic Cone",
+    "category": "Racing",
+    "file": "icons/lucide-traffic-cone.ico",
+    "preview": "icons/lucide-traffic-cone.ico",
+    "sha256": "2ad2e941f8070fd40a18c20e832db688abe1a6b9fbd0c8d433f3a3c3c1ecb0dc",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "traffic-cone"
+  },
+  {
+    "id": "lucide-wrench",
+    "name": "Wrench",
+    "category": "Racing",
+    "file": "icons/lucide-wrench.ico",
+    "preview": "icons/lucide-wrench.ico",
+    "sha256": "50c6a18fe87f2a904461613244b67200404f1b0f6607a29be94aa8461e6fa961",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "wrench"
+  },
+  {
+    "id": "lucide-flag",
+    "name": "Race Flag",
+    "category": "Racing",
+    "file": "icons/lucide-flag.ico",
+    "preview": "icons/lucide-flag.ico",
+    "sha256": "68d5ac5e9642719bfb211b19b5c48fc591b9b5dae710cb3b7954f1a12d7642c1",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "flag"
+  },
+  {
+    "id": "lucide-map-pinned",
+    "name": "Grand Prix Map",
+    "category": "Racing",
+    "file": "icons/lucide-map-pinned.ico",
+    "preview": "icons/lucide-map-pinned.ico",
+    "sha256": "c4bb1abd4aab3ee9b76bf59a5c0b2fa2d7988e438125a5e0056ca54d988e8aae",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "map-pinned"
+  },
+  {
+    "id": "lucide-timer-reset",
+    "name": "Lap Time Reset",
+    "category": "Racing",
+    "file": "icons/lucide-timer-reset.ico",
+    "preview": "icons/lucide-timer-reset.ico",
+    "sha256": "20a1d97cdfb984913002a3eb8868cb264feb161afedeb29aad8fe3cc3d0834a7",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "timer-reset"
+  },
+  {
+    "id": "gamepad",
+    "name": "Gamepad",
+    "category": "Gaming",
+    "file": "icons/gamepad.ico",
+    "preview": "icons/gamepad.ico",
+    "sha256": "b1923e536e428148672c9644031dd352319a26ed95575d0cecfb96b9712d8ce5",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "arcade",
+    "name": "Retro Arcade",
+    "category": "Gaming",
+    "file": "icons/arcade.ico",
+    "preview": "icons/arcade.ico",
+    "sha256": "e2e497ff05ff630296fa5ab04544fa556461a35870bf518f48fd1375db14d1f2",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "pixel",
+    "name": "Pixel Bot",
+    "category": "Gaming",
+    "file": "icons/pixel.ico",
+    "preview": "icons/pixel.ico",
+    "sha256": "d2f94b86bebcad8370cd724bdb09761bce4e1a3d07a80a7bed0bbfa9554619f1",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "handheld-console",
+    "name": "Handheld",
+    "category": "Gaming",
+    "file": "icons/handheld-console.ico",
+    "preview": "icons/handheld-console.ico",
+    "sha256": "6c4a8a730d1bafa930fbdea6b14ea7b65399afacfdefb972d88162ae82644dab",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "arcade-cabinet",
+    "name": "Arcade Cabinet",
+    "category": "Gaming",
+    "file": "icons/arcade-cabinet.ico",
+    "preview": "icons/arcade-cabinet.ico",
+    "sha256": "9805cde9edc4f779d206257a8c684b441817c4311cc0c603f77404173eee0180",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "retro-cartridge",
+    "name": "Retro Cartridge",
+    "category": "Gaming",
+    "file": "icons/retro-cartridge.ico",
+    "preview": "icons/retro-cartridge.ico",
+    "sha256": "c2004afa5d2eddc89eb228601b41433acf47efb2ed5980bf3f20e8dc67907b4c",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "d20",
+    "name": "D20 Dice",
+    "category": "Gaming",
+    "file": "icons/d20.ico",
+    "preview": "icons/d20.ico",
+    "sha256": "19b810a11988d67fb1c3a2be22a6f0b5045db6494dfb2733dad9dc925763ae33",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "chess-knight",
+    "name": "Chess Knight",
+    "category": "Gaming",
+    "file": "icons/chess-knight.ico",
+    "preview": "icons/chess-knight.ico",
+    "sha256": "a262c3f8eb7a35cc8863edad86e3e8b6c3fcdd5e51cf4e3f756538edfa15dd27",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "vr",
+    "name": "Virtual Reality",
+    "category": "Gaming",
+    "file": "icons/vr.ico",
+    "preview": "icons/vr.ico",
+    "sha256": "49deac23778a11a9135ca80ff1387314862d87e386fc93640ec6013c12bce2fb",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "puzzle-piece",
+    "name": "Puzzle Piece",
+    "category": "Gaming",
+    "file": "icons/puzzle-piece.ico",
+    "preview": "icons/puzzle-piece.ico",
+    "sha256": "748ebc13801e43023b49a783bfe7616410c23e1f013f0186f42045d1606a310e",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "pixel-heart",
+    "name": "Pixel Heart",
+    "category": "Gaming",
+    "file": "icons/pixel-heart.ico",
+    "preview": "icons/pixel-heart.ico",
+    "sha256": "51716d24ec2c4ef284f0e2d9be2091001b72f59298c82ae32881744d149a0c7d",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "gaming-keyboard",
+    "name": "RGB Keyboard",
+    "category": "Gaming",
+    "file": "icons/gaming-keyboard.ico",
+    "preview": "icons/gaming-keyboard.ico",
+    "sha256": "674d922f7eafe12fc64e105aef1083410aa4aff0bf47c714424c36866b0616a6",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "lucide-gamepad-2",
+    "name": "Neon Game Controller",
+    "category": "Gaming",
+    "file": "icons/lucide-gamepad-2.ico",
+    "preview": "icons/lucide-gamepad-2.ico",
+    "sha256": "15740cd167e9af62f0eff6779fb4b9c4740e75210b22167911a016d8c729c0db",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "gamepad-2"
+  },
+  {
+    "id": "lucide-joystick",
+    "name": "Joystick Line",
+    "category": "Gaming",
+    "file": "icons/lucide-joystick.ico",
+    "preview": "icons/lucide-joystick.ico",
+    "sha256": "98081eb19e096866d176dfdb6ba6bcba3057f1290caf41d5ea550ed33e7fd11b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "joystick"
+  },
+  {
+    "id": "lucide-dice-4",
+    "name": "Four Dice",
+    "category": "Gaming",
+    "file": "icons/lucide-dice-4.ico",
+    "preview": "icons/lucide-dice-4.ico",
+    "sha256": "1e916c615b474d89a78d66dd4090bd6aa1b570ca9e07e258eaa6f39833969c45",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "dice-4"
+  },
+  {
+    "id": "lucide-dice-6",
+    "name": "Six Dice",
+    "category": "Gaming",
+    "file": "icons/lucide-dice-6.ico",
+    "preview": "icons/lucide-dice-6.ico",
+    "sha256": "4b71b547a07f85908b98a500d8328d0a02d9b7decb48b4a82b75f0c21c46e5d0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "dice-6"
+  },
+  {
+    "id": "lucide-puzzle",
+    "name": "Puzzle",
+    "category": "Gaming",
+    "file": "icons/lucide-puzzle.ico",
+    "preview": "icons/lucide-puzzle.ico",
+    "sha256": "2b0ab05158371aa8dd08c92845ad78bbb01237fbc0518f898b2fbb5536470eb5",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "puzzle"
+  },
+  {
+    "id": "lucide-blocks",
+    "name": "Blocks",
+    "category": "Gaming",
+    "file": "icons/lucide-blocks.ico",
+    "preview": "icons/lucide-blocks.ico",
+    "sha256": "25771c3ef754a3fadbc70a5703c8f8fb36e56419ce97b9700292be4c8b5675e8",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "blocks"
+  },
+  {
+    "id": "lucide-trophy",
+    "name": "Gaming Trophy",
+    "category": "Gaming",
+    "file": "icons/lucide-trophy.ico",
+    "preview": "icons/lucide-trophy.ico",
+    "sha256": "fecc752545a3cf7f1dcfa6a63be3f70ddcf5a797627cf3d3d26894cc2e75c226",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "trophy"
+  },
+  {
+    "id": "lucide-ghost",
+    "name": "Ghost",
+    "category": "Gaming",
+    "file": "icons/lucide-ghost.ico",
+    "preview": "icons/lucide-ghost.ico",
+    "sha256": "de9d1476e33b83589176df33e62775c00b39b14d962b5565d026aa9107a4c31d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "ghost"
+  },
+  {
+    "id": "lucide-target",
+    "name": "Target",
+    "category": "Gaming",
+    "file": "icons/lucide-target.ico",
+    "preview": "icons/lucide-target.ico",
+    "sha256": "b8a42d7d37e818e6dc054a84e4154bbb0b338c94d0fef43953c0de1806443646",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "target"
+  },
+  {
+    "id": "lucide-crosshair",
+    "name": "Crosshair",
+    "category": "Gaming",
+    "file": "icons/lucide-crosshair.ico",
+    "preview": "icons/lucide-crosshair.ico",
+    "sha256": "8292e176e25727225b1b3a5d5ff2a205ff57c142a478588ff274f34fbd9ef23c",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "crosshair"
+  },
+  {
+    "id": "lucide-keyboard",
+    "name": "Mechanical Keyboard",
+    "category": "Gaming",
+    "file": "icons/lucide-keyboard.ico",
+    "preview": "icons/lucide-keyboard.ico",
+    "sha256": "4bd099e2f76889db3b988bb12a364f85af41fc8c5ade2efaf454e94188a60352",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "keyboard"
+  },
+  {
+    "id": "lucide-monitor-play",
+    "name": "Gaming Monitor",
+    "category": "Gaming",
+    "file": "icons/lucide-monitor-play.ico",
+    "preview": "icons/lucide-monitor-play.ico",
+    "sha256": "75b0809edd8096753dabdb9cdf47eded85d130eb83bc00180ecf91b4b3080618",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "monitor-play"
+  },
+  {
+    "id": "lucide-mouse",
+    "name": "Mouse",
+    "category": "Gaming",
+    "file": "icons/lucide-mouse.ico",
+    "preview": "icons/lucide-mouse.ico",
+    "sha256": "44d54fe902fcdeeae2d94ecacc3eb1a78a27c583f28e5c0d4ca4756258404a93",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "mouse"
+  },
+  {
+    "id": "lucide-headset",
+    "name": "Headset",
+    "category": "Gaming",
+    "file": "icons/lucide-headset.ico",
+    "preview": "icons/lucide-headset.ico",
+    "sha256": "021d15bd3855d4e5960ca013b6ba1f6837abc0e6778e3543b8f2ef0a8e100459",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "headset"
+  },
+  {
+    "id": "lucide-gem",
+    "name": "Power Gem",
+    "category": "Gaming",
+    "file": "icons/lucide-gem.ico",
+    "preview": "icons/lucide-gem.ico",
+    "sha256": "eb6082a011005592c4dcd1454f6394a0187042a60ab8c460d992ac3e39305299",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "gem"
+  },
+  {
+    "id": "lucide-medal",
+    "name": "Gaming Medal",
+    "category": "Gaming",
+    "file": "icons/lucide-medal.ico",
+    "preview": "icons/lucide-medal.ico",
+    "sha256": "873e2c3024e28b5ca058428479837996c0e8e2759e00d2673600461bf21072c4",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "medal"
+  },
+  {
+    "id": "classic",
+    "name": "Classic Afterdark",
+    "category": "Music",
+    "file": "icons/classic.ico",
+    "preview": "icons/classic.ico",
+    "sha256": "5cbf9daefcec2f74f09681919775e44655efab07f98dd3f3011943af0e9422a7",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "headphones",
+    "name": "Headphones",
+    "category": "Music",
+    "file": "icons/headphones.ico",
+    "preview": "icons/headphones.ico",
+    "sha256": "81f0d4776c4976a1036b118f014f4995ba165497005ad4eae7e1e3927ed1c10c",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "vinyl",
+    "name": "Gold Vinyl",
+    "category": "Music",
+    "file": "icons/vinyl.ico",
+    "preview": "icons/vinyl.ico",
+    "sha256": "723e3d45e5dfbdb99966813d4f5184328db5f818375f8d9976bfe5ca49d29994",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "cassette",
+    "name": "Cassette Tape",
+    "category": "Music",
+    "file": "icons/cassette.ico",
+    "preview": "icons/cassette.ico",
+    "sha256": "ca19e493486f960bdea9468b43a57ca85039c9fce13317ed3952c44081d568df",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "microphone",
+    "name": "Microphone",
+    "category": "Music",
+    "file": "icons/microphone.ico",
+    "preview": "icons/microphone.ico",
+    "sha256": "dab0c85d8aa9de9e314e60d2ee9d0abb3715df46a91d9e061af6b0aa981a5166",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "speaker",
+    "name": "Speaker",
+    "category": "Music",
+    "file": "icons/speaker.ico",
+    "preview": "icons/speaker.ico",
+    "sha256": "aa625e4248d66e99493e5033d4dee356e9558dee93729e2901b6ee24cd7c6c1e",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "equalizer",
+    "name": "Spectrum",
+    "category": "Music",
+    "file": "icons/equalizer.ico",
+    "preview": "icons/equalizer.ico",
+    "sha256": "cf7309570e597a8a134db755315878d1ef220c4b083734fd195fafc5d1020118",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "dj-deck",
+    "name": "DJ Deck",
+    "category": "Music",
+    "file": "icons/dj-deck.ico",
+    "preview": "icons/dj-deck.ico",
+    "sha256": "93b79cad7286c20c8f7d942011598a15443a88f837bb723a34fa3a5ff55406dd",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "keys",
+    "name": "Piano Keys",
+    "category": "Music",
+    "file": "icons/keys.ico",
+    "preview": "icons/keys.ico",
+    "sha256": "77e873cb0b0b607b1021eda577ca5932cfc53c6486fa6e6185d647e3fe057601",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "radio",
+    "name": "Retro Radio",
+    "category": "Music",
+    "file": "icons/radio.ico",
+    "preview": "icons/radio.ico",
+    "sha256": "0f248788aca45f28a807d5fe76ebfdbff7a3703d29c07856f12f17e9ed278587",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "guitar",
+    "name": "Electric Guitar",
+    "category": "Music",
+    "file": "icons/guitar.ico",
+    "preview": "icons/guitar.ico",
+    "sha256": "809069352920459a77e52f8798674a41ad82ff6445302ec9b34f3e67c34a9627",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "music-note",
+    "name": "Music Note",
+    "category": "Music",
+    "file": "icons/music-note.ico",
+    "preview": "icons/music-note.ico",
+    "sha256": "87508bd282a14a0d3268637b1b32c3747a82064915a243d4d3c23be001055da8",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "lucide-audio-lines",
+    "name": "Audio Lines",
+    "category": "Music",
+    "file": "icons/lucide-audio-lines.ico",
+    "preview": "icons/lucide-audio-lines.ico",
+    "sha256": "9aa3d6d20cb5a48157f760e781e728f6081cad9c2fe6a292e0e98695465dde68",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "audio-lines"
+  },
+  {
+    "id": "lucide-audio-waveform",
+    "name": "Audio Pulse",
+    "category": "Music",
+    "file": "icons/lucide-audio-waveform.ico",
+    "preview": "icons/lucide-audio-waveform.ico",
+    "sha256": "2b8b083689e3bcf73c307d883cb038531581f2e8733917dd95d8f362921c1992",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "audio-waveform"
+  },
+  {
+    "id": "lucide-drum",
+    "name": "Drum",
+    "category": "Music",
+    "file": "icons/lucide-drum.ico",
+    "preview": "icons/lucide-drum.ico",
+    "sha256": "a35af27a0a5ea5c7de90b2831ca5905feecd83fb4a53fd2d03f8f829b17bea73",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "drum"
+  },
+  {
+    "id": "lucide-disc-3",
+    "name": "Compact Disc",
+    "category": "Music",
+    "file": "icons/lucide-disc-3.ico",
+    "preview": "icons/lucide-disc-3.ico",
+    "sha256": "1c8839206ba9569a7bdf5f2a2efb0ea2c5717caacf0da4f8a060312b8e8e2d61",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "disc-3"
+  },
+  {
+    "id": "lucide-radio-tower",
+    "name": "Radio Tower",
+    "category": "Music",
+    "file": "icons/lucide-radio-tower.ico",
+    "preview": "icons/lucide-radio-tower.ico",
+    "sha256": "099e8ca1ff3f3cbe120273eda5f3e474c60ec7cd706be1429f9fd9c22e2dc44b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "radio-tower"
+  },
+  {
+    "id": "lucide-podcast",
+    "name": "Podcast",
+    "category": "Music",
+    "file": "icons/lucide-podcast.ico",
+    "preview": "icons/lucide-podcast.ico",
+    "sha256": "4fbd6fd77fd2e7003e7ce29ae888e3bedd84727e9e337806235f3ed3e42e0cd7",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "podcast"
+  },
+  {
+    "id": "lucide-circle-play",
+    "name": "Play Button",
+    "category": "Music",
+    "file": "icons/lucide-circle-play.ico",
+    "preview": "icons/lucide-circle-play.ico",
+    "sha256": "29848c309a6d0062b6e7ea25e1a53628a57c7fb64e77ca98d1b63e41c07a4ee2",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "circle-play"
+  },
+  {
+    "id": "lucide-volume-2",
+    "name": "Sound Volume",
+    "category": "Music",
+    "file": "icons/lucide-volume-2.ico",
+    "preview": "icons/lucide-volume-2.ico",
+    "sha256": "72a7ed97afd5792c3d6d9f89f51f8688725ae93c8b78bb0300ce7cc5726faa19",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "volume-2"
+  },
+  {
+    "id": "lucide-music-4",
+    "name": "Melody",
+    "category": "Music",
+    "file": "icons/lucide-music-4.ico",
+    "preview": "icons/lucide-music-4.ico",
+    "sha256": "223a73db88393bb9b6cec7f21fea2782bc861cf1d8b72c7073d259b152b08175",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "music-4"
+  },
+  {
+    "id": "lucide-boom-box",
+    "name": "Boombox",
+    "category": "Music",
+    "file": "icons/lucide-boom-box.ico",
+    "preview": "icons/lucide-boom-box.ico",
+    "sha256": "4afd10e4be73bb9ce8a013c6afc7ca5ddbff272ecc9de02e27a07434d47fb4ec",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "boom-box"
+  },
+  {
+    "id": "lucide-mic-vocal",
+    "name": "Vocal Mic",
+    "category": "Music",
+    "file": "icons/lucide-mic-vocal.ico",
+    "preview": "icons/lucide-mic-vocal.ico",
+    "sha256": "18c6ade72ec8c9750ef20bf030a4a72625fac95ff2ae1497c0db4dab41b98fd0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "mic-vocal"
+  },
+  {
+    "id": "lucide-file-music",
+    "name": "Audio File",
+    "category": "Music",
+    "file": "icons/lucide-file-music.ico",
+    "preview": "icons/lucide-file-music.ico",
+    "sha256": "0ad892327b5021a2df17abc1491d4f6d766ac6c680cea5ed131b7beff4b374ce",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "file-music"
+  },
+  {
+    "id": "orbit",
+    "name": "Orbit",
+    "category": "Space",
+    "file": "icons/orbit.ico",
+    "preview": "icons/orbit.ico",
+    "sha256": "b74e081138d2c90407f7cb4caa4e9061701d596cd385189dce8cb0bc5c5385c9",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "category": "Space",
+    "file": "icons/rocket.ico",
+    "preview": "icons/rocket.ico",
+    "sha256": "6652ff283170059152cea63daf1600f8832ed11c689e623911d1b9cac4450847",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "crescent",
+    "name": "Crescent Moon",
+    "category": "Space",
+    "file": "icons/crescent.ico",
+    "preview": "icons/crescent.ico",
+    "sha256": "5afafa1fa9de8164afb42d602ba98117064358f1966ba44efd8d9ef803e2d291",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "astronaut",
+    "name": "Astronaut",
+    "category": "Space",
+    "file": "icons/astronaut.ico",
+    "preview": "icons/astronaut.ico",
+    "sha256": "8348fc6b559ad931135a73f95e8a9d28e164c0f02c117e92442e79e73c524f0f",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "satellite",
+    "name": "Satellite",
+    "category": "Space",
+    "file": "icons/satellite.ico",
+    "preview": "icons/satellite.ico",
+    "sha256": "de70dcb044c8a5063b20d2a1afa38f9ffcd812d0f7127763db0395e6fe3ab01b",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "comet",
+    "name": "Comet",
+    "category": "Space",
+    "file": "icons/comet.ico",
+    "preview": "icons/comet.ico",
+    "sha256": "354b4fa51d9a538f2fbdbe01f4d65e1a1b22dd7eee0c29df098925247b3f1e31",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "telescope",
+    "name": "Telescope",
+    "category": "Space",
+    "file": "icons/telescope.ico",
+    "preview": "icons/telescope.ico",
+    "sha256": "3161af9cb648586b929f4fa8283d250e733411415a5f9ea758521b8d1ef30fed",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "nova",
+    "name": "Nova Star",
+    "category": "Space",
+    "file": "icons/nova.ico",
+    "preview": "icons/nova.ico",
+    "sha256": "267cbf64c9e0cd896dd557b670080d4ce278ac9b3143ec9a412a458b25b9bbae",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "black-hole",
+    "name": "Black Hole",
+    "category": "Space",
+    "file": "icons/black-hole.ico",
+    "preview": "icons/black-hole.ico",
+    "sha256": "45f1d0dacd8dfa7380ab3e4f816f746736daf438d2a070f05cf324bb147b6820",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "meteor",
+    "name": "Meteor Shower",
+    "category": "Space",
+    "file": "icons/meteor.ico",
+    "preview": "icons/meteor.ico",
+    "sha256": "69a53a0800490051c5b87f9b6c111ab91f234d85d6ac669fec81ec8063dc5a61",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "nebula",
+    "name": "Nebula",
+    "category": "Space",
+    "file": "icons/nebula.ico",
+    "preview": "icons/nebula.ico",
+    "sha256": "6fd1a9bc5397d085f6e4dbbfa99dc05005d297f2712b487ccc958b764f3d74e0",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "ufo",
+    "name": "Flying Saucer",
+    "category": "Space",
+    "file": "icons/ufo.ico",
+    "preview": "icons/ufo.ico",
+    "sha256": "b4abf39c49cd5baa89072c5c433086d8a48afce7bca2b53fe014896273d8a44e",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "lucide-eclipse",
+    "name": "Eclipse",
+    "category": "Space",
+    "file": "icons/lucide-eclipse.ico",
+    "preview": "icons/lucide-eclipse.ico",
+    "sha256": "39fd76c2dbdbca0d46471e2fe78e4dd516e7df1227530f10a6576ffd97257827",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "eclipse"
+  },
+  {
+    "id": "lucide-moon-star",
+    "name": "Moon Star",
+    "category": "Space",
+    "file": "icons/lucide-moon-star.ico",
+    "preview": "icons/lucide-moon-star.ico",
+    "sha256": "8b35006867bbb8891c098eba2db216b18f2dd8df581820ae038e277bec6c2809",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "moon-star"
+  },
+  {
+    "id": "lucide-sun",
+    "name": "Sun",
+    "category": "Space",
+    "file": "icons/lucide-sun.ico",
+    "preview": "icons/lucide-sun.ico",
+    "sha256": "7329e8b81ff7cac111ddb485c3f7278d1aa0e72147ed5530cdab455598b25dc6",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sun"
+  },
+  {
+    "id": "lucide-sparkles",
+    "name": "Sparkles",
+    "category": "Space",
+    "file": "icons/lucide-sparkles.ico",
+    "preview": "icons/lucide-sparkles.ico",
+    "sha256": "e90f2b938c2104b287e7a059f4c5711e4d38feb5280db028238e37ad4946e990",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sparkles"
+  },
+  {
+    "id": "lucide-satellite-dish",
+    "name": "Satellite Dish",
+    "category": "Space",
+    "file": "icons/lucide-satellite-dish.ico",
+    "preview": "icons/lucide-satellite-dish.ico",
+    "sha256": "9790e367927d755959dc2e7df4b77bba4ab71da6ea65e7bc5b59f1dd5ac9be81",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "satellite-dish"
+  },
+  {
+    "id": "lucide-atom",
+    "name": "Atom",
+    "category": "Space",
+    "file": "icons/lucide-atom.ico",
+    "preview": "icons/lucide-atom.ico",
+    "sha256": "7db7581ef6fe963a38c4a6c21dec583d9f806d9703332a00952b880a9a5fa21f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "atom"
+  },
+  {
+    "id": "lucide-star",
+    "name": "North Star",
+    "category": "Space",
+    "file": "icons/lucide-star.ico",
+    "preview": "icons/lucide-star.ico",
+    "sha256": "1a11422a739ec222534cba2d7fc3a70878c68e2e3340a8a0096d913bfb02f35f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "star"
+  },
+  {
+    "id": "lucide-radar",
+    "name": "Radar",
+    "category": "Space",
+    "file": "icons/lucide-radar.ico",
+    "preview": "icons/lucide-radar.ico",
+    "sha256": "bc7214bc8a09212bf72be04b044121f025d27d88935e1d7c970ec4a1d14ac279",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "radar"
+  },
+  {
+    "id": "lucide-earth",
+    "name": "Earth",
+    "category": "Space",
+    "file": "icons/lucide-earth.ico",
+    "preview": "icons/lucide-earth.ico",
+    "sha256": "c06a06f82f8a4a828cd356765fae0c428923dd8d0e8c308a55c5021a33d75a3d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "earth"
+  },
+  {
+    "id": "lucide-sunrise",
+    "name": "Solar Dawn",
+    "category": "Space",
+    "file": "icons/lucide-sunrise.ico",
+    "preview": "icons/lucide-sunrise.ico",
+    "sha256": "a560bc5a2aab2bfae0025c3cd0afab56cc536d042496ce23b4bddca9781805d3",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sunrise"
+  },
+  {
+    "id": "synthwave",
+    "name": "Synthwave",
+    "category": "Tech & Aesthetics",
+    "file": "icons/synthwave.ico",
+    "preview": "icons/synthwave.ico",
+    "sha256": "82649c666c0648fc501a932c229b3dae3d32affcb3feada7b3c3d511eb7ab213",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "cyberbolt",
+    "name": "Cyberbolt",
+    "category": "Tech & Aesthetics",
+    "file": "icons/cyberbolt.ico",
+    "preview": "icons/cyberbolt.ico",
+    "sha256": "7321af06e43bb2b995b501012ed866ea5eeabdcd03a167d5b6949a05107e6d9a",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "chip",
+    "name": "Microchip",
+    "category": "Tech & Aesthetics",
+    "file": "icons/chip.ico",
+    "preview": "icons/chip.ico",
+    "sha256": "a6697696428ce062a938d4c275c0e05404774e1d126e8673773e102d145f07fb",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal",
+    "category": "Tech & Aesthetics",
+    "file": "icons/terminal.ico",
+    "preview": "icons/terminal.ico",
+    "sha256": "5966105cd1c571dd0c866ad2d2204938851a9fc664fab59491a4fd3e4187ed11",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "security-shield",
+    "name": "Shield",
+    "category": "Tech & Aesthetics",
+    "file": "icons/security-shield.ico",
+    "preview": "icons/security-shield.ico",
+    "sha256": "96bf3fa63f750a497ea56f91009fca78e174d847c4fad9178156f88243134af6",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "neon-cube",
+    "name": "Neon Cube",
+    "category": "Tech & Aesthetics",
+    "file": "icons/neon-cube.ico",
+    "preview": "icons/neon-cube.ico",
+    "sha256": "4251cfeb6fbe5925180d26fcfd30b0b41058c932ce44645bb88fed74ae1ab7d3",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "prism",
+    "name": "Prism",
+    "category": "Tech & Aesthetics",
+    "file": "icons/prism.ico",
+    "preview": "icons/prism.ico",
+    "sha256": "da51a3b2ee6926f4f5c9ecdc89bc3ab230defec6331c5df6ff494f48b2f5aa19",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "category": "Tech & Aesthetics",
+    "file": "icons/diamond.ico",
+    "preview": "icons/diamond.ico",
+    "sha256": "a4afc6d31550764d79e579d8b3d4702a84ce57b768e66e46b636a4661196152b",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "robot",
+    "name": "Robot",
+    "category": "Tech & Aesthetics",
+    "file": "icons/robot.ico",
+    "preview": "icons/robot.ico",
+    "sha256": "a852a25acfba720f89b53a196ce2095e7a5106e98389be0000ec2278c0689fe8",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "hologram",
+    "name": "Hologram",
+    "category": "Tech & Aesthetics",
+    "file": "icons/hologram.ico",
+    "preview": "icons/hologram.ico",
+    "sha256": "81ec7f94286741d4d32c6caa2f36ea7a925a69dfbe23abeb98d03c0b18ad4e8f",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "wave-grid",
+    "name": "Digital Wave",
+    "category": "Tech & Aesthetics",
+    "file": "icons/wave-grid.ico",
+    "preview": "icons/wave-grid.ico",
+    "sha256": "906db4f8c94e39b528ac45abe9f49e5312cb261c302c438d4f86e9b916229099",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "neon-skull",
+    "name": "Neon Skull",
+    "category": "Tech & Aesthetics",
+    "file": "icons/neon-skull.ico",
+    "preview": "icons/neon-skull.ico",
+    "sha256": "fd11835f982aacff3cbd72a6d2e901e1ccca13ca7c61afd00cdccc0876dfd39c",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "lucide-code-xml",
+    "name": "Code Brackets",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-code-xml.ico",
+    "preview": "icons/lucide-code-xml.ico",
+    "sha256": "181ed253d2d7cc1559d9b378e421218d0bbd3d4f246405713dd14b698f718cc2",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "code-xml"
+  },
+  {
+    "id": "lucide-binary",
+    "name": "Binary",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-binary.ico",
+    "preview": "icons/lucide-binary.ico",
+    "sha256": "7ac90d3481a26fb7bb85e1a11f28f1ec7937a02c629e0675591404e68006f1c4",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "binary"
+  },
+  {
+    "id": "lucide-circuit-board",
+    "name": "Circuit Board",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-circuit-board.ico",
+    "preview": "icons/lucide-circuit-board.ico",
+    "sha256": "2c8347c625155e2f00b65924572faa49c99590300389090c14978a7aed8f935a",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "circuit-board"
+  },
+  {
+    "id": "lucide-cpu",
+    "name": "Processor",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-cpu.ico",
+    "preview": "icons/lucide-cpu.ico",
+    "sha256": "785585414575bfb7eb008e69d6565876e463a8706d40fab5057df6f8af889388",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cpu"
+  },
+  {
+    "id": "lucide-database",
+    "name": "Database",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-database.ico",
+    "preview": "icons/lucide-database.ico",
+    "sha256": "483ce875b6ee32a1049a3aa7c1f62df0741d2a3a81ee0909fa48d90d279d7608",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "database"
+  },
+  {
+    "id": "lucide-server",
+    "name": "Server",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-server.ico",
+    "preview": "icons/lucide-server.ico",
+    "sha256": "cc6fa2f8f31ad970de2ea6a27c1f4a210d9a07cb3e98b4a3da53046f65be9f48",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "server"
+  },
+  {
+    "id": "lucide-network",
+    "name": "Network",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-network.ico",
+    "preview": "icons/lucide-network.ico",
+    "sha256": "683c20e54016c803a61d47003481c0059881cf22a88d1e76f39bcc1a2cd7aa0a",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "network"
+  },
+  {
+    "id": "lucide-wifi",
+    "name": "Wifi",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-wifi.ico",
+    "preview": "icons/lucide-wifi.ico",
+    "sha256": "eacd7e114918a20c65ee54b22de073a322ef2b6713b6fc76e24d7378c6c1e123",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "wifi"
+  },
+  {
+    "id": "lucide-scan-face",
+    "name": "Scan Face",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-scan-face.ico",
+    "preview": "icons/lucide-scan-face.ico",
+    "sha256": "33ab44f3fbf027fb0071bcdd27714d1fd29ee9d862079f1679fe9d970fb6ba47",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "scan-face"
+  },
+  {
+    "id": "lucide-fingerprint",
+    "name": "Fingerprint",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-fingerprint.ico",
+    "preview": "icons/lucide-fingerprint.ico",
+    "sha256": "0b6eb44b8c28a1803f65a1181c07465d2c38533f56e6f6ff9233def9f3ea62b0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "fingerprint"
+  },
+  {
+    "id": "lucide-bot",
+    "name": "Assistant Bot",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-bot.ico",
+    "preview": "icons/lucide-bot.ico",
+    "sha256": "d670e6eddf21716b86d5c2d743c422eb1ee227f14f10131c73320594db438796",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "bot"
+  },
+  {
+    "id": "lucide-camera",
+    "name": "Camera",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-camera.ico",
+    "preview": "icons/lucide-camera.ico",
+    "sha256": "f9269d7e8a705582227965f1d9d8de8a93d7882d35c5f16ee24b68f1c849f211",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "camera"
+  },
+  {
+    "id": "lucide-aperture",
+    "name": "Aperture",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-aperture.ico",
+    "preview": "icons/lucide-aperture.ico",
+    "sha256": "3911d10e3646c8b9881ef48b0f566ae9a1ea5d34fbb617e25b3932826dee6dcf",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "aperture"
+  },
+  {
+    "id": "lucide-smartphone",
+    "name": "Smartphone",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-smartphone.ico",
+    "preview": "icons/lucide-smartphone.ico",
+    "sha256": "910bd7f51aa02e37ac98f2304d708e75aa14d15e6ae4ead8d640e36aacd769f7",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "smartphone"
+  },
+  {
+    "id": "lucide-laptop",
+    "name": "Laptop",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-laptop.ico",
+    "preview": "icons/lucide-laptop.ico",
+    "sha256": "d7a235ab9f411fd05dae6984d3e0c63088857c65fc8a670c7ed041e2efc34283",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "laptop"
+  },
+  {
+    "id": "lucide-monitor",
+    "name": "Monitor",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-monitor.ico",
+    "preview": "icons/lucide-monitor.ico",
+    "sha256": "e0a6479ec432e48d5e7218f0227b8258a9f2136791bf289d26104b693eefab05",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "monitor"
+  },
+  {
+    "id": "lucide-cloud-cog",
+    "name": "Cloud Cog",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-cloud-cog.ico",
+    "preview": "icons/lucide-cloud-cog.ico",
+    "sha256": "fc38c590a2ec2a5f24cf267f04c0c3f4326a57eb32893a76b6fe7b9bcf12aed7",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cloud-cog"
+  },
+  {
+    "id": "lucide-hard-drive",
+    "name": "Hard Drive",
+    "category": "Tech & Aesthetics",
+    "file": "icons/lucide-hard-drive.ico",
+    "preview": "icons/lucide-hard-drive.ico",
+    "sha256": "4dca4c912c4bdb16e8dcfcc32ce0a236c5f912d019d011fabefdf3c5363f1d5d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "hard-drive"
+  },
+  {
+    "id": "mountain",
+    "name": "Mountain",
+    "category": "Nature & Lifestyle",
+    "file": "icons/mountain.ico",
+    "preview": "icons/mountain.ico",
+    "sha256": "c818af91119b07c4ff6799c83296c2ea7e05b3f0e5033fb3e7f1b1ffa362723d",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "ocean",
+    "name": "Ocean Wave",
+    "category": "Nature & Lifestyle",
+    "file": "icons/ocean.ico",
+    "preview": "icons/ocean.ico",
+    "sha256": "7dc7a3a4711fd5ecd5c4516f21ef81524038ef92e44ca6cadce3436395a85df6",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "forest",
+    "name": "Forest",
+    "category": "Nature & Lifestyle",
+    "file": "icons/forest.ico",
+    "preview": "icons/forest.ico",
+    "sha256": "ddb50d4ef6f61a616f573ceaa1dec51df4bd0c9e73c9abf8c0cf27bf3e151d9a",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "flame",
+    "name": "Ember",
+    "category": "Nature & Lifestyle",
+    "file": "icons/flame.ico",
+    "preview": "icons/flame.ico",
+    "sha256": "f912f67bb7c60ac4b92a6084f0a162c1f28eb747789a232bc1ac701ec7ec36d9",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "category": "Nature & Lifestyle",
+    "file": "icons/snowflake.ico",
+    "preview": "icons/snowflake.ico",
+    "sha256": "cae496a658e9413c6a45ba8ffd64ffe6dfbe4a2b49ced3d7415017c8d41a04d9",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "flower",
+    "name": "Bloom",
+    "category": "Nature & Lifestyle",
+    "file": "icons/flower.ico",
+    "preview": "icons/flower.ico",
+    "sha256": "add0a22957ff2863df3ff4eb69f727cc83b93e3be473c049063387155a623ab2",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "coffee",
+    "name": "Coffee",
+    "category": "Nature & Lifestyle",
+    "file": "icons/coffee.ico",
+    "preview": "icons/coffee.ico",
+    "sha256": "f14f7b5de89b8949842c8bcfe8251220d7ec6605675bb328fcac7973debf33ec",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "cat",
+    "name": "Midnight Cat",
+    "category": "Nature & Lifestyle",
+    "file": "icons/cat.ico",
+    "preview": "icons/cat.ico",
+    "sha256": "958be16867ab6771ef1efb0cac41580ebcf56b1a270f0c7a5ae2887a68002634",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "basketball",
+    "name": "Basketball",
+    "category": "Nature & Lifestyle",
+    "file": "icons/basketball.ico",
+    "preview": "icons/basketball.ico",
+    "sha256": "459058661013c7a096b8cebda6fc795dc47538ca23a86b53d7977261808c1b9d",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "football",
+    "name": "Football",
+    "category": "Nature & Lifestyle",
+    "file": "icons/football.ico",
+    "preview": "icons/football.ico",
+    "sha256": "82f0cf6b1fe0d8e4b1f32df0f14dd2bc152716efc857049bda82b1c460696f2c",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "city",
+    "name": "City Lights",
+    "category": "Nature & Lifestyle",
+    "file": "icons/city.ico",
+    "preview": "icons/city.ico",
+    "sha256": "f9d8faa9c3e9547d353bdc4796d29370d1ed45011cc7a97ec276ac6982d4e9ad",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "rainbow",
+    "name": "Rainbow",
+    "category": "Nature & Lifestyle",
+    "file": "icons/rainbow.ico",
+    "preview": "icons/rainbow.ico",
+    "sha256": "f05d82565b24738b4ddf6edb3b921efbf9929f075322039086be9e8fc6b09da3",
+    "source": "Original Afterdark collection"
+  },
+  {
+    "id": "lucide-mountain-snow",
+    "name": "Mountain Snow",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-mountain-snow.ico",
+    "preview": "icons/lucide-mountain-snow.ico",
+    "sha256": "70550516ca8289c6daba62e2d9b1a56d5a637cbd81f0e290b728162c16dcdb00",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "mountain-snow"
+  },
+  {
+    "id": "lucide-trees",
+    "name": "Trees",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-trees.ico",
+    "preview": "icons/lucide-trees.ico",
+    "sha256": "39ac9ecb909084883632caee9902deef76cd6c1f9f720c20b2c5c491db8f6585",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "trees"
+  },
+  {
+    "id": "lucide-tree-palm",
+    "name": "Tree Palm",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-tree-palm.ico",
+    "preview": "icons/lucide-tree-palm.ico",
+    "sha256": "50799a2daccd955c1c8aa705617c02db307a1c318cabc6a160905f1b7b301430",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "tree-palm"
+  },
+  {
+    "id": "lucide-leaf",
+    "name": "Leaf",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-leaf.ico",
+    "preview": "icons/lucide-leaf.ico",
+    "sha256": "b92be426581459f2c329f5166983c37ba534426d70344b7ea72ceb94d06bfac0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "leaf"
+  },
+  {
+    "id": "lucide-flower-2",
+    "name": "Wildflower",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-flower-2.ico",
+    "preview": "icons/lucide-flower-2.ico",
+    "sha256": "8549b6d6f440d123495837a24b46bb24c1770ad36b2b6aebb65e35dafd4bc376",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "flower-2"
+  },
+  {
+    "id": "lucide-cloud-rain",
+    "name": "Cloud Rain",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-cloud-rain.ico",
+    "preview": "icons/lucide-cloud-rain.ico",
+    "sha256": "e50ab2729b23a4c16ba7f13fc2fe3b0c5910f163ecdb9590ecf3a87711f4e876",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cloud-rain"
+  },
+  {
+    "id": "lucide-cloud-snow",
+    "name": "Cloud Snow",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-cloud-snow.ico",
+    "preview": "icons/lucide-cloud-snow.ico",
+    "sha256": "a74e80f6c39a3a6d9dbb5bd7a01be77abc8c9b0ad95aec2b860246f3910f6a07",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cloud-snow"
+  },
+  {
+    "id": "lucide-cloud-lightning",
+    "name": "Cloud Lightning",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-cloud-lightning.ico",
+    "preview": "icons/lucide-cloud-lightning.ico",
+    "sha256": "3addc4ce3889c7e4e35ca9a0b8a3b1b93d9a7595e6eb6057d0a86b6bc1f3d6d3",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cloud-lightning"
+  },
+  {
+    "id": "lucide-wind",
+    "name": "Wind",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-wind.ico",
+    "preview": "icons/lucide-wind.ico",
+    "sha256": "bc174ac4605598dd0772c453dbba86bd028f53037318e4a367fe0abe6f841d9c",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "wind"
+  },
+  {
+    "id": "lucide-waves",
+    "name": "Coastal Waves",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-waves.ico",
+    "preview": "icons/lucide-waves.ico",
+    "sha256": "eec42c234395f76c112aa5374e4d04a7e219282b5b9da43146df464543b3569b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "waves"
+  },
+  {
+    "id": "lucide-rainbow",
+    "name": "Rainbow Line",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-rainbow.ico",
+    "preview": "icons/lucide-rainbow.ico",
+    "sha256": "0302f0df63e63eda922bdb62b29971359518c30d223e34fd8b2ac1e00d1bf170",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "rainbow"
+  },
+  {
+    "id": "lucide-umbrella",
+    "name": "Umbrella",
+    "category": "Nature & Lifestyle",
+    "file": "icons/lucide-umbrella.ico",
+    "preview": "icons/lucide-umbrella.ico",
+    "sha256": "bc4f839b248582017f3631a03f86b8a1ed2863414d9542fa1ea2a46ec78d047a",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "umbrella"
+  },
+  {
+    "id": "lucide-goal",
+    "name": "Goal",
+    "category": "Sports",
+    "file": "icons/lucide-goal.ico",
+    "preview": "icons/lucide-goal.ico",
+    "sha256": "495bc0f2aa9cf5954b80b4661a7665ba1c70d25c5178e78c3d64b925e05b8c5d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "goal"
+  },
+  {
+    "id": "lucide-dumbbell",
+    "name": "Dumbbell",
+    "category": "Sports",
+    "file": "icons/lucide-dumbbell.ico",
+    "preview": "icons/lucide-dumbbell.ico",
+    "sha256": "132e1388f09b8602e5f17b189c33c17ebbead76f6a2846eef95b35c2bca77bab",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "dumbbell"
+  },
+  {
+    "id": "lucide-bike",
+    "name": "Cycling",
+    "category": "Sports",
+    "file": "icons/lucide-bike.ico",
+    "preview": "icons/lucide-bike.ico",
+    "sha256": "40b5684f7cab6eeeed3cabd1be146f2806e6519d97fa5a6c009f6ff47d0e7bad",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "bike"
+  },
+  {
+    "id": "lucide-footprints",
+    "name": "Footprints",
+    "category": "Sports",
+    "file": "icons/lucide-footprints.ico",
+    "preview": "icons/lucide-footprints.ico",
+    "sha256": "2f8584ebc22d9cbf3db705e6a98df93a06ff15314104171bbdf6553353c0acea",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "footprints"
+  },
+  {
+    "id": "lucide-award",
+    "name": "Award",
+    "category": "Sports",
+    "file": "icons/lucide-award.ico",
+    "preview": "icons/lucide-award.ico",
+    "sha256": "b81577ee5b1868def6c654378bc54e176cc0e90597d3c4ece6250e046cdbf0af",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "award"
+  },
+  {
+    "id": "lucide-activity",
+    "name": "Fitness Pulse",
+    "category": "Sports",
+    "file": "icons/lucide-activity.ico",
+    "preview": "icons/lucide-activity.ico",
+    "sha256": "d36ec4111f5207b5a3939620f40f353a8c2f4c3a94ad8fa5bca5a0031dac85c2",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "activity"
+  },
+  {
+    "id": "lucide-heart-pulse",
+    "name": "Heart Rate",
+    "category": "Sports",
+    "file": "icons/lucide-heart-pulse.ico",
+    "preview": "icons/lucide-heart-pulse.ico",
+    "sha256": "1b60b5a476b4e0bfb5f5289e2be3aa77f77127803b5164ebd92f16455e23c366",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "heart-pulse"
+  },
+  {
+    "id": "lucide-biceps-flexed",
+    "name": "Biceps Flexed",
+    "category": "Sports",
+    "file": "icons/lucide-biceps-flexed.ico",
+    "preview": "icons/lucide-biceps-flexed.ico",
+    "sha256": "33e0f72314f5109c1a523d1e826e5841e891d6bfbd5ce5483a455287a79127f2",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "biceps-flexed"
+  },
+  {
+    "id": "lucide-volleyball",
+    "name": "Volleyball",
+    "category": "Sports",
+    "file": "icons/lucide-volleyball.ico",
+    "preview": "icons/lucide-volleyball.ico",
+    "sha256": "8ebb99b77618ba080a86a4c7b79b76a468b74bbb7b8cd2dce71825d5728c5fea",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "volleyball"
+  },
+  {
+    "id": "lucide-person-standing",
+    "name": "Person Standing",
+    "category": "Sports",
+    "file": "icons/lucide-person-standing.ico",
+    "preview": "icons/lucide-person-standing.ico",
+    "sha256": "bb7ae5955fb6d40c00cc88b0849df24c75e94e4e27f3c5a9ac2594e3fc04a496",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "person-standing"
+  },
+  {
+    "id": "lucide-weight",
+    "name": "Weight Training",
+    "category": "Sports",
+    "file": "icons/lucide-weight.ico",
+    "preview": "icons/lucide-weight.ico",
+    "sha256": "184bfde3afd6da58403956466c5c59c5fbfbb8e77ad2f6afd7b1937ecf86d5bb",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "weight"
+  },
+  {
+    "id": "lucide-watch",
+    "name": "Sports Watch",
+    "category": "Sports",
+    "file": "icons/lucide-watch.ico",
+    "preview": "icons/lucide-watch.ico",
+    "sha256": "28567f3e5e300a5412ee00c8ab81beaa855aad2cdc1d06c74a27b7cd9e4b41ba",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "watch"
+  },
+  {
+    "id": "lucide-flag-triangle-right",
+    "name": "Flag Triangle Right",
+    "category": "Sports",
+    "file": "icons/lucide-flag-triangle-right.ico",
+    "preview": "icons/lucide-flag-triangle-right.ico",
+    "sha256": "666089008dca0979799a3b5662a873d622827713dde1c4b44d0e47954985f200",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "flag-triangle-right"
+  },
+  {
+    "id": "lucide-circle-gauge",
+    "name": "Performance Gauge",
+    "category": "Sports",
+    "file": "icons/lucide-circle-gauge.ico",
+    "preview": "icons/lucide-circle-gauge.ico",
+    "sha256": "2e36a3296376d0fc5eba1d84ca97522e562e17be44f867f46181ba00f280b96f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "circle-gauge"
+  },
+  {
+    "id": "lucide-binoculars",
+    "name": "Binoculars",
+    "category": "Sports",
+    "file": "icons/lucide-binoculars.ico",
+    "preview": "icons/lucide-binoculars.ico",
+    "sha256": "7fd24998f60ca5fde77a29136f8c804082eb1a4566776e5d87998e67256a9da5",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "binoculars"
+  },
+  {
+    "id": "lucide-milestone",
+    "name": "Finish Marker",
+    "category": "Sports",
+    "file": "icons/lucide-milestone.ico",
+    "preview": "icons/lucide-milestone.ico",
+    "sha256": "1246705859ea75b828b26ea53183335280ee967dbc87ac48848e7a6ecbd7908e",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "milestone"
+  },
+  {
+    "id": "lucide-bus-front",
+    "name": "Bus Front",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-bus-front.ico",
+    "preview": "icons/lucide-bus-front.ico",
+    "sha256": "68526b0ae6009ea25dce9cb80cc69dda2b910128d93eef8ceba18f8f080830e8",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "bus-front"
+  },
+  {
+    "id": "lucide-train-front",
+    "name": "Train",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-train-front.ico",
+    "preview": "icons/lucide-train-front.ico",
+    "sha256": "d55b09149ea8c03cbac134f909d7d165b4b35cc2d5505115ffa39c8184dc50d0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "train-front"
+  },
+  {
+    "id": "lucide-tram-front",
+    "name": "Tram Front",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-tram-front.ico",
+    "preview": "icons/lucide-tram-front.ico",
+    "sha256": "aa6c7b41c597f35de027ffa0dc09698a74fbb6ba6f20be0773615639e933abfa",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "tram-front"
+  },
+  {
+    "id": "lucide-plane",
+    "name": "Plane",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-plane.ico",
+    "preview": "icons/lucide-plane.ico",
+    "sha256": "f4541db6e420af9263d82e47349dc4ee19ffbf1ba88d75e827d7d777a1936da4",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "plane"
+  },
+  {
+    "id": "lucide-sailboat",
+    "name": "Sailboat",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-sailboat.ico",
+    "preview": "icons/lucide-sailboat.ico",
+    "sha256": "12c37ad0e4c373ad443c9202934dff7c309dfab66e13733717527db16e382c80",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sailboat"
+  },
+  {
+    "id": "lucide-ship",
+    "name": "Ship",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-ship.ico",
+    "preview": "icons/lucide-ship.ico",
+    "sha256": "27bd00f381707b0addeaef1d9b6b216e28da8e8f52e630694301d72842245e09",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "ship"
+  },
+  {
+    "id": "lucide-truck",
+    "name": "Truck",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-truck.ico",
+    "preview": "icons/lucide-truck.ico",
+    "sha256": "e94ca8d39a22a3f6bf5d7545b0627f8e8f9e738183934575f6e929af8d908d67",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "truck"
+  },
+  {
+    "id": "lucide-caravan",
+    "name": "Caravan",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-caravan.ico",
+    "preview": "icons/lucide-caravan.ico",
+    "sha256": "29a9d084234b3cab90319c2ee47817acf7dd03e41ce21ab6c1c910619f03965a",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "caravan"
+  },
+  {
+    "id": "lucide-car-taxi-front",
+    "name": "Taxi",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-car-taxi-front.ico",
+    "preview": "icons/lucide-car-taxi-front.ico",
+    "sha256": "e169b80a262ffffda0704bb848d10911d1d790f3d918ace2d3074a50316799eb",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "car-taxi-front"
+  },
+  {
+    "id": "lucide-cable-car",
+    "name": "Cable Car",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-cable-car.ico",
+    "preview": "icons/lucide-cable-car.ico",
+    "sha256": "0c3b07db2c4c163516875ff93c4d2cdc94dc6a2d86ccb609beb5c121fbdad0e0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cable-car"
+  },
+  {
+    "id": "lucide-train-track",
+    "name": "Railway",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-train-track.ico",
+    "preview": "icons/lucide-train-track.ico",
+    "sha256": "06572917f45858472da3ec60b2b072b4d628d42d6feb7ab60bf39ee658664088",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "train-track"
+  },
+  {
+    "id": "lucide-plane-takeoff",
+    "name": "Takeoff",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-plane-takeoff.ico",
+    "preview": "icons/lucide-plane-takeoff.ico",
+    "sha256": "448e0903ba85bc9492283e94e859d220eb98cff9a113803f73f28f9c4b8f9fe8",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "plane-takeoff"
+  },
+  {
+    "id": "lucide-plane-landing",
+    "name": "Landing",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-plane-landing.ico",
+    "preview": "icons/lucide-plane-landing.ico",
+    "sha256": "3a6615ab234fe336a2f1f23ef3dd8053e82dfbc15ff75921f7d3533f2a362425",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "plane-landing"
+  },
+  {
+    "id": "lucide-ship-wheel",
+    "name": "Ship Wheel",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-ship-wheel.ico",
+    "preview": "icons/lucide-ship-wheel.ico",
+    "sha256": "98faacf35a816492b0061c01cbf0e40823a49f7123d5a40753eb0e1e19fb7562",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "ship-wheel"
+  },
+  {
+    "id": "lucide-navigation",
+    "name": "Navigation",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-navigation.ico",
+    "preview": "icons/lucide-navigation.ico",
+    "sha256": "01d4d35c9ecc67ef37622d0543c0209e644b881f3022cccdde2545b75e89068b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "navigation"
+  },
+  {
+    "id": "lucide-compass",
+    "name": "Compass",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-compass.ico",
+    "preview": "icons/lucide-compass.ico",
+    "sha256": "5993dd84699b279c47454c16fe5cba97b3fb0f874fff1f282144e91010232715",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "compass"
+  },
+  {
+    "id": "lucide-map",
+    "name": "Travel Map",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-map.ico",
+    "preview": "icons/lucide-map.ico",
+    "sha256": "ea29bb6618c96e1d5620588a7925ad5d0af95ba3fbd71e981dac4e612c9d63fb",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "map"
+  },
+  {
+    "id": "lucide-luggage",
+    "name": "Luggage",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-luggage.ico",
+    "preview": "icons/lucide-luggage.ico",
+    "sha256": "eedd7e7f68eb7df6110a8bd8cbe092b8c437eb01c327099cfc528efd6062c69b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "luggage"
+  },
+  {
+    "id": "lucide-signpost",
+    "name": "Signpost",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-signpost.ico",
+    "preview": "icons/lucide-signpost.ico",
+    "sha256": "335e971127b4412352c1919e39b775985da6c362d401ab7386f55013556ddc6d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "signpost"
+  },
+  {
+    "id": "lucide-hotel",
+    "name": "Hotel",
+    "category": "Vehicles & Travel",
+    "file": "icons/lucide-hotel.ico",
+    "preview": "icons/lucide-hotel.ico",
+    "sha256": "1ce82d32c95f3c3f76be2bda52a11c662a0a0279a2d7c0d052545ad4c999ab2b",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "hotel"
+  },
+  {
+    "id": "lucide-pizza",
+    "name": "Pizza",
+    "category": "Food & Drink",
+    "file": "icons/lucide-pizza.ico",
+    "preview": "icons/lucide-pizza.ico",
+    "sha256": "7061629de839ca7b4af6b806ee6c89f269f7d9edb96fd76e9fe38bf1554e7342",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "pizza"
+  },
+  {
+    "id": "lucide-beef",
+    "name": "Steak",
+    "category": "Food & Drink",
+    "file": "icons/lucide-beef.ico",
+    "preview": "icons/lucide-beef.ico",
+    "sha256": "94f28be4841b4c9319f79d2373edf92f50fe26a6185f3d0b2c8004f48ab8d802",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "beef"
+  },
+  {
+    "id": "lucide-sandwich",
+    "name": "Sandwich",
+    "category": "Food & Drink",
+    "file": "icons/lucide-sandwich.ico",
+    "preview": "icons/lucide-sandwich.ico",
+    "sha256": "35b715b30e9f730f8063c62396b08129bb50533c65b04d21d8fffeb3ca18ad05",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sandwich"
+  },
+  {
+    "id": "lucide-cake-slice",
+    "name": "Cake Slice",
+    "category": "Food & Drink",
+    "file": "icons/lucide-cake-slice.ico",
+    "preview": "icons/lucide-cake-slice.ico",
+    "sha256": "23f9ff6e2b625b82b2b26726d18e43add64f5fb7c688cb54448a98c3c76d20aa",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cake-slice"
+  },
+  {
+    "id": "lucide-ice-cream-cone",
+    "name": "Ice Cream Cone",
+    "category": "Food & Drink",
+    "file": "icons/lucide-ice-cream-cone.ico",
+    "preview": "icons/lucide-ice-cream-cone.ico",
+    "sha256": "65f96693103ff5b7fdf52eed2347b14d58f518cef52b729fe354b7f0f000377c",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "ice-cream-cone"
+  },
+  {
+    "id": "lucide-coffee",
+    "name": "Coffee Cup",
+    "category": "Food & Drink",
+    "file": "icons/lucide-coffee.ico",
+    "preview": "icons/lucide-coffee.ico",
+    "sha256": "7ff363139694a2cc87a1130aca4269a17cafa4d84290bd616b50ea49bf611a36",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "coffee"
+  },
+  {
+    "id": "lucide-cup-soda",
+    "name": "Soda",
+    "category": "Food & Drink",
+    "file": "icons/lucide-cup-soda.ico",
+    "preview": "icons/lucide-cup-soda.ico",
+    "sha256": "a53dd4450229879b5e611c5f7bee97e62610848aba9ebd64324e9ab746d761c0",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cup-soda"
+  },
+  {
+    "id": "lucide-cookie",
+    "name": "Cookie",
+    "category": "Food & Drink",
+    "file": "icons/lucide-cookie.ico",
+    "preview": "icons/lucide-cookie.ico",
+    "sha256": "7b99d1e092233f50a2acd38a75c01467cbd0d4e9c04b1dfcaf5b3db099311274",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cookie"
+  },
+  {
+    "id": "lucide-popcorn",
+    "name": "Popcorn",
+    "category": "Food & Drink",
+    "file": "icons/lucide-popcorn.ico",
+    "preview": "icons/lucide-popcorn.ico",
+    "sha256": "4cd3d97fa4dbec7bdb8c783056a9ed831995b4a14f31946e22cfe439a052d7f8",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "popcorn"
+  },
+  {
+    "id": "lucide-donut",
+    "name": "Donut",
+    "category": "Food & Drink",
+    "file": "icons/lucide-donut.ico",
+    "preview": "icons/lucide-donut.ico",
+    "sha256": "c6f4f4aadcfddcd5789f1e7cbfb1a8475857361812a3138f73a1914bad0507a4",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "donut"
+  },
+  {
+    "id": "lucide-cherry",
+    "name": "Cherry",
+    "category": "Food & Drink",
+    "file": "icons/lucide-cherry.ico",
+    "preview": "icons/lucide-cherry.ico",
+    "sha256": "011abd4d7dbfb3077b9ecb32b79e845d966b888f9c479938705f68ec5b3f9a03",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cherry"
+  },
+  {
+    "id": "lucide-apple",
+    "name": "Apple",
+    "category": "Food & Drink",
+    "file": "icons/lucide-apple.ico",
+    "preview": "icons/lucide-apple.ico",
+    "sha256": "aa4988a69bc160e8b6f5078cbaa096fe605c5f3429e840cc4de2451827f6d59f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "apple"
+  },
+  {
+    "id": "lucide-banana",
+    "name": "Banana",
+    "category": "Food & Drink",
+    "file": "icons/lucide-banana.ico",
+    "preview": "icons/lucide-banana.ico",
+    "sha256": "00a572bd6b98e677b0cc981b6623fcb71d6910faa9b55cd4887f222c55ae04d6",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "banana"
+  },
+  {
+    "id": "lucide-carrot",
+    "name": "Carrot",
+    "category": "Food & Drink",
+    "file": "icons/lucide-carrot.ico",
+    "preview": "icons/lucide-carrot.ico",
+    "sha256": "dc29b032da2a7223189622a2178d8868a61e76ac01ab1e833902914ca8eaf1d4",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "carrot"
+  },
+  {
+    "id": "lucide-citrus",
+    "name": "Citrus",
+    "category": "Food & Drink",
+    "file": "icons/lucide-citrus.ico",
+    "preview": "icons/lucide-citrus.ico",
+    "sha256": "21fdcde447b5e2336b438a1a83a96c8f5bbcfbf6fd69e78d995fe1c9a8d1c44f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "citrus"
+  },
+  {
+    "id": "lucide-cooking-pot",
+    "name": "Cooking Pot",
+    "category": "Food & Drink",
+    "file": "icons/lucide-cooking-pot.ico",
+    "preview": "icons/lucide-cooking-pot.ico",
+    "sha256": "7076d10bdea96a2d13e6e7654d36c6a29c487324bbd9723a66fc97eaa949fe55",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cooking-pot"
+  },
+  {
+    "id": "lucide-dog",
+    "name": "Dog",
+    "category": "Animals",
+    "file": "icons/lucide-dog.ico",
+    "preview": "icons/lucide-dog.ico",
+    "sha256": "b9940e616a5b6b1cce77538e1c06df3e9a8a20727d9f8684b2476fac2fd308ce",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "dog"
+  },
+  {
+    "id": "lucide-cat",
+    "name": "Cat",
+    "category": "Animals",
+    "file": "icons/lucide-cat.ico",
+    "preview": "icons/lucide-cat.ico",
+    "sha256": "65a8762850257d3d7a5c89cd062f6aceeed5d0480a42a6d67d377e51dec8c8b6",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "cat"
+  },
+  {
+    "id": "lucide-bird",
+    "name": "Bird",
+    "category": "Animals",
+    "file": "icons/lucide-bird.ico",
+    "preview": "icons/lucide-bird.ico",
+    "sha256": "c7594440c1c07d87fd60631231051a66ca7ffbc5ea51bdf7b55e744da7f1f072",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "bird"
+  },
+  {
+    "id": "lucide-rabbit",
+    "name": "Rabbit",
+    "category": "Animals",
+    "file": "icons/lucide-rabbit.ico",
+    "preview": "icons/lucide-rabbit.ico",
+    "sha256": "18e591e6d81aced2b26d65f85fd3e4ec060216a1c0a24dc493c0d3536059d7a4",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "rabbit"
+  },
+  {
+    "id": "lucide-turtle",
+    "name": "Turtle",
+    "category": "Animals",
+    "file": "icons/lucide-turtle.ico",
+    "preview": "icons/lucide-turtle.ico",
+    "sha256": "c62f4b85baa18c44aa83b861eb0f6c065588f2ec80fb888b7c2eed376ebfa1de",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "turtle"
+  },
+  {
+    "id": "lucide-snail",
+    "name": "Snail",
+    "category": "Animals",
+    "file": "icons/lucide-snail.ico",
+    "preview": "icons/lucide-snail.ico",
+    "sha256": "d5134f14366991310945a331f6c21a2a67c51e5c4b5b64be22625a9db7a23e2d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "snail"
+  },
+  {
+    "id": "lucide-fish",
+    "name": "Fish",
+    "category": "Animals",
+    "file": "icons/lucide-fish.ico",
+    "preview": "icons/lucide-fish.ico",
+    "sha256": "a15b947008f32560edbcc8a9b589ae7308beb3931060bfaa414a5d99fc45ef5f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "fish"
+  },
+  {
+    "id": "lucide-squirrel",
+    "name": "Squirrel",
+    "category": "Animals",
+    "file": "icons/lucide-squirrel.ico",
+    "preview": "icons/lucide-squirrel.ico",
+    "sha256": "0a7889990779c8dd4feb18337e8a8a2efe9fb56e05c49404874bdb591ccae842",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "squirrel"
+  },
+  {
+    "id": "lucide-rat",
+    "name": "Rat",
+    "category": "Animals",
+    "file": "icons/lucide-rat.ico",
+    "preview": "icons/lucide-rat.ico",
+    "sha256": "d730efa54e1e49387a4561afa95dc029fbbac2956e1b53cfe9a115bb52826949",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "rat"
+  },
+  {
+    "id": "lucide-shell",
+    "name": "Shell",
+    "category": "Animals",
+    "file": "icons/lucide-shell.ico",
+    "preview": "icons/lucide-shell.ico",
+    "sha256": "24009a900939794160ac7ceafc4c38a3783b7f6299d80f0efb489c4930db10a1",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "shell"
+  },
+  {
+    "id": "lucide-feather",
+    "name": "Feather",
+    "category": "Animals",
+    "file": "icons/lucide-feather.ico",
+    "preview": "icons/lucide-feather.ico",
+    "sha256": "383c293d5d89cdfbb98bb9824ee6fc8b620b738dc1ee62a01e622209fb2e4242",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "feather"
+  },
+  {
+    "id": "lucide-worm",
+    "name": "Worm",
+    "category": "Animals",
+    "file": "icons/lucide-worm.ico",
+    "preview": "icons/lucide-worm.ico",
+    "sha256": "de4dfcfab113b53cc7498219c75e7f7ee7ea9e1c242779e6524c71af755be5a3",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "worm"
+  },
+  {
+    "id": "lucide-bug",
+    "name": "Bug",
+    "category": "Animals",
+    "file": "icons/lucide-bug.ico",
+    "preview": "icons/lucide-bug.ico",
+    "sha256": "9d3d524312827d9a350a60a40088f75668e4dfbad00629704039fda64cb04536",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "bug"
+  },
+  {
+    "id": "lucide-paw-print",
+    "name": "Paw Print",
+    "category": "Animals",
+    "file": "icons/lucide-paw-print.ico",
+    "preview": "icons/lucide-paw-print.ico",
+    "sha256": "deb707062bfa746d01ffda71499fdebe01185ba91d6e0f19d032ff7bd79e476d",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "paw-print"
+  },
+  {
+    "id": "lucide-fish-symbol",
+    "name": "Fish Silhouette",
+    "category": "Animals",
+    "file": "icons/lucide-fish-symbol.ico",
+    "preview": "icons/lucide-fish-symbol.ico",
+    "sha256": "f2b7056fb99093a5e271bf334b1e831f995cb2ec9c65026d304885a6368add46",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "fish-symbol"
+  },
+  {
+    "id": "lucide-bone",
+    "name": "Dog Bone",
+    "category": "Animals",
+    "file": "icons/lucide-bone.ico",
+    "preview": "icons/lucide-bone.ico",
+    "sha256": "ba2d0f51fe2e4457fbdc5d192134c3a19103648b8191fb211140125709493eec",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "bone"
+  },
+  {
+    "id": "lucide-castle",
+    "name": "Castle",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-castle.ico",
+    "preview": "icons/lucide-castle.ico",
+    "sha256": "08af70335d80d5fd07f5244cbd8b4032bec6497aac387262bdbd24e595068ccb",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "castle"
+  },
+  {
+    "id": "lucide-crown",
+    "name": "Crown",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-crown.ico",
+    "preview": "icons/lucide-crown.ico",
+    "sha256": "ba505e480b0ff759f4c193b11ff39779bf00f14f0496a1ed95ff54d20fa1729c",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "crown"
+  },
+  {
+    "id": "lucide-wand-sparkles",
+    "name": "Wand Sparkles",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-wand-sparkles.ico",
+    "preview": "icons/lucide-wand-sparkles.ico",
+    "sha256": "c403ef3f8fdd70f4de2423d7c8b78560021fe9440e5cf861015df03272f21e89",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "wand-sparkles"
+  },
+  {
+    "id": "lucide-scroll",
+    "name": "Scroll",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-scroll.ico",
+    "preview": "icons/lucide-scroll.ico",
+    "sha256": "5890b76664cea6a76714cb318a4e7163687523fe1ccf355bfb26888ff8ed6a68",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "scroll"
+  },
+  {
+    "id": "lucide-book-open",
+    "name": "Book Open",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-book-open.ico",
+    "preview": "icons/lucide-book-open.ico",
+    "sha256": "3347301d1194c0a1fd938ae19326c89280022c82eba36abfbab669a08e76d436",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "book-open"
+  },
+  {
+    "id": "lucide-key",
+    "name": "Key",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-key.ico",
+    "preview": "icons/lucide-key.ico",
+    "sha256": "341d3b32a52ac9a5fef7b03789df8e7484e082505f0e417d4fab74762b424bdf",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "key"
+  },
+  {
+    "id": "lucide-diamond",
+    "name": "Fantasy Gem",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-diamond.ico",
+    "preview": "icons/lucide-diamond.ico",
+    "sha256": "55df3ff1d914353194d90ef8ed845016b234ffdfaa14d671b4278899dd8ddecc",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "diamond"
+  },
+  {
+    "id": "lucide-map-pin",
+    "name": "Quest Marker",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-map-pin.ico",
+    "preview": "icons/lucide-map-pin.ico",
+    "sha256": "c5b14a95a82ffa24463c2632b0c9cdd57ff43f0be63bbe14f48bcb53cf791c56",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "map-pin"
+  },
+  {
+    "id": "lucide-mountain",
+    "name": "Adventure Peak",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-mountain.ico",
+    "preview": "icons/lucide-mountain.ico",
+    "sha256": "1f98f04ed99a3bdf3c33798f28b951157b73d9a53abf1ffc3e4bba84bc6b9a13",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "mountain"
+  },
+  {
+    "id": "lucide-flame",
+    "name": "Campfire",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-flame.ico",
+    "preview": "icons/lucide-flame.ico",
+    "sha256": "82a4d67461867c2ccbecd52804d857b85a057d8680efeee8d473bef1a7a6345f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "flame"
+  },
+  {
+    "id": "lucide-sparkle",
+    "name": "Magic Spark",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-sparkle.ico",
+    "preview": "icons/lucide-sparkle.ico",
+    "sha256": "a38c8a49a8ca0ef530192f0fd81e6e7f588e7e01dac38a56fd3fefa2c5e8af57",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sparkle"
+  },
+  {
+    "id": "lucide-telescope",
+    "name": "Explorer Scope",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-telescope.ico",
+    "preview": "icons/lucide-telescope.ico",
+    "sha256": "d8ab96f02bbfb025351c2a8ac327faf845808039e4a6faff2301e93e7a5ddd8a",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "telescope"
+  },
+  {
+    "id": "lucide-tent",
+    "name": "Tent",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-tent.ico",
+    "preview": "icons/lucide-tent.ico",
+    "sha256": "7b5b78a6958a2a2845493a04ab2079adfd73e9839f2ec9dc0e4ffaae7dfcc76f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "tent"
+  },
+  {
+    "id": "lucide-lamp",
+    "name": "Adventurer Lamp",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-lamp.ico",
+    "preview": "icons/lucide-lamp.ico",
+    "sha256": "6a7a7f6392aca3462ffc61595015e3abd7106f13b6804b957bf2e6951e3f4b53",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "lamp"
+  },
+  {
+    "id": "lucide-tent-tree",
+    "name": "Forest Camp",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-tent-tree.ico",
+    "preview": "icons/lucide-tent-tree.ico",
+    "sha256": "3369a066b9362085a435d84213dfd22ebdfe76a8feeec494a57aa08ca3cfbdf9",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "tent-tree"
+  },
+  {
+    "id": "lucide-wand",
+    "name": "Magic Wand",
+    "category": "Fantasy & Adventure",
+    "file": "icons/lucide-wand.ico",
+    "preview": "icons/lucide-wand.ico",
+    "sha256": "92af078f3b25ab0a7e07def83a9ee8ed2a2cba2c7fe060f84eef007ba49e2563",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "wand"
+  },
+  {
+    "id": "lucide-gift",
+    "name": "Gift",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-gift.ico",
+    "preview": "icons/lucide-gift.ico",
+    "sha256": "980566a2e08f4c8f9472d6eb5aea7391d2551b826df92819b697810524acb190",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "gift"
+  },
+  {
+    "id": "lucide-party-popper",
+    "name": "Party Popper",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-party-popper.ico",
+    "preview": "icons/lucide-party-popper.ico",
+    "sha256": "ebfb9186b404977528f6a15b9b99cc1ec31fee082233f93910e93b39fd1024c2",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "party-popper"
+  },
+  {
+    "id": "lucide-candy",
+    "name": "Candy",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-candy.ico",
+    "preview": "icons/lucide-candy.ico",
+    "sha256": "18c279ec38eeb82305a1a0315270adf3356a0b07dc687a6ae2c63a5a2c54f79f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "candy"
+  },
+  {
+    "id": "lucide-snowflake",
+    "name": "Winter Snowflake",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-snowflake.ico",
+    "preview": "icons/lucide-snowflake.ico",
+    "sha256": "e86452ce7651efee4342382527e270d6d4a5d06aa4dbfdc688b9def3bdb29fe3",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "snowflake"
+  },
+  {
+    "id": "lucide-candy-cane",
+    "name": "Candy Cane",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-candy-cane.ico",
+    "preview": "icons/lucide-candy-cane.ico",
+    "sha256": "3384106822b4aace63a89dbefdb0e04beb177baff0e84d674a8894b8e600cf05",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "candy-cane"
+  },
+  {
+    "id": "lucide-heart",
+    "name": "Heart",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-heart.ico",
+    "preview": "icons/lucide-heart.ico",
+    "sha256": "dac5916b0b26461d47f57320af8fbeb96f633b5f1ebcacd2e2e7ade848547c49",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "heart"
+  },
+  {
+    "id": "lucide-sun-moon",
+    "name": "Day and Night",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-sun-moon.ico",
+    "preview": "icons/lucide-sun-moon.ico",
+    "sha256": "66710c98ec7869e097357852c49c33946c00ca52b404bc7c8a275e6bea908f01",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "sun-moon"
+  },
+  {
+    "id": "lucide-smile",
+    "name": "Smile",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-smile.ico",
+    "preview": "icons/lucide-smile.ico",
+    "sha256": "448e1c9cb27c62fe11dd32f5b3e38f64bd4f45e65fe5acc03e60a5eb3e009f91",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "smile"
+  },
+  {
+    "id": "lucide-alarm-clock",
+    "name": "Alarm Clock",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-alarm-clock.ico",
+    "preview": "icons/lucide-alarm-clock.ico",
+    "sha256": "f6acf448a885218af3cf0eccf198a4d3e41d47a7c921f6babde9160eaad1a249",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "alarm-clock"
+  },
+  {
+    "id": "lucide-hourglass",
+    "name": "Hourglass",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-hourglass.ico",
+    "preview": "icons/lucide-hourglass.ico",
+    "sha256": "d89ded147e938d1b164abc61e91ebff620a4c907f961693e0ab24e937c9fd8fc",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "hourglass"
+  },
+  {
+    "id": "lucide-glasses",
+    "name": "Glasses",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-glasses.ico",
+    "preview": "icons/lucide-glasses.ico",
+    "sha256": "732ee7651340bde120c5e38fe1af8c4d8574fa898cd9690a368f9e65ea26d376",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "glasses"
+  },
+  {
+    "id": "lucide-backpack",
+    "name": "Backpack",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-backpack.ico",
+    "preview": "icons/lucide-backpack.ico",
+    "sha256": "e9060ea0f3f7e26581fff8a156ae34bd69fda43ca0294683ba367e1f35e08c76",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "backpack"
+  },
+  {
+    "id": "lucide-palette",
+    "name": "Palette",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-palette.ico",
+    "preview": "icons/lucide-palette.ico",
+    "sha256": "62bbc622eca326611c605600c671c43bdd4b0cb549c6a51247f28406ab9bda27",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "palette"
+  },
+  {
+    "id": "lucide-image",
+    "name": "Photo",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-image.ico",
+    "preview": "icons/lucide-image.ico",
+    "sha256": "72442203b89c2cc46cc3435b4693cba3840028eb64a7e3af809fd7482859034e",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "image"
+  },
+  {
+    "id": "lucide-clapperboard",
+    "name": "Clapperboard",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-clapperboard.ico",
+    "preview": "icons/lucide-clapperboard.ico",
+    "sha256": "5e4c0f6ac3e2d44902cccdbc3e0ccfc8103b0a296be963b31277d2679e9cce2f",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "clapperboard"
+  },
+  {
+    "id": "lucide-shirt",
+    "name": "Streetwear",
+    "category": "Everyday & Seasonal",
+    "file": "icons/lucide-shirt.ico",
+    "preview": "icons/lucide-shirt.ico",
+    "sha256": "5031b0f8c6f1ed6dca4dfe3ac72805245fbf93aab9db8ce668b4c2fcfbd4aafd",
+    "source": "Lucide 0.468.0, styled for Afterdark Cloud",
+    "original_icon": "shirt"
+  }
+]

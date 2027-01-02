@@ -1,17 +1,12 @@
-# Afterdark Cloud — App Icon Collection 02
+# Afterdark Cloud — App Icon Collection 03
 
-**72 distinct icons** across six categories, 12 per category: Racing, Gaming, Music, Space, Tech & Aesthetics, and Nature & Lifestyle.
+**250 Windows ICOs in 12 categories.** The original 72 are preserved byte-for-byte; 178 new designs have been added. Each icon has 16, 24, 32, 48, 64, 128 and 256 px sizes.
 
-![Preview of all 72 icon designs](Afterdark-Icon-Collection-72.png)
+[Browse all 250 icon previews and download the four packs](collection-250/README.md)
 
-[Download the complete 72-icon Windows pack](Afterdark-Cloud-Icon-Pack-72.zip?raw=true)
+- [Collection 02 — 72-icon pack](Afterdark-Cloud-Icon-Pack-72.zip?raw=true)
+- [Collection 01 — 12-icon pack](Afterdark-Cloud-Icon-Pack.zip?raw=true)
 
-The pack contains 72 multi-resolution ICOs, PNG previews, available SVG source, and a catalog manifest with per-icon checksums. The initial 12 icons are retained. Every ICO contains 16, 24, 32, 48, 64, 128 and 256-pixel sizes.
+This is an asset-only branch. It does not update the app or its automatic update manifest. Open **Themes → Change app icon...** to import an ICO, or **Reset app icon** to restore the default. The planned built-in Discord-style icon grid still requires the current native app source.
 
-## Using the icons with 4.7.0
-Extract the pack, select **Themes → Change app icon...**, and choose an ICO from the `icons` folder. Choose **Reset app icon** to return to the default. The app already updates its window, tray and shortcuts; Windows taskbar pins can retain a cached icon.
-
-## Planned integrated picker
-The preview shows the proposed Discord-style gallery, not a screenshot of a completed app feature. Integration requires the current native source; the release repository contains compiled installers only. The intended UI keeps the custom ICO option, displays grouped icon presets as preview cards, marks the current selection, and calls the existing validated native icon-loading and shortcut-refresh path for a selected bundled ICO. No release, version or auto-update manifest was changed by this asset-only branch.
-
-[Original collection of 12](Afterdark-Cloud-Icon-Pack.zip?raw=true)
+New pictograms are adapted from [Lucide 0.468.0](https://lucide.dev/) (ISC; Feather-derived portions MIT). License notices are included in each pack.

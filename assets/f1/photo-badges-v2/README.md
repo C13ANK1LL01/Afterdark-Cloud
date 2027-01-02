@@ -1,0 +1,4 @@
+# Afterdark Cloud F1 photo badges v2
+228 historical team badges and 1,951 driver helmet badges, with consistent rounded photo-badge framing. Four related built-in F1 icons are also credited here (bundled with the app, not fetched).
+Credits document original source and license, prior and new hashes, artwork category and adaptations. The 303 historically sourced helmet badges include archival photos and illustrations; 1,648 era-inspired/custom helmets are original fan concepts, not documented race-worn helmets. Team badges depict licensed marks, cars, archive imagery or original nameplates. Names and debut years identify teams and do not date every image. The original license remains applicable to source adaptations. F1DB metadata credits are included.
+Nine separately sourced Max Verstappen GP specials accompany this collection in the app; see assets/f1/max-gp-specials-v1 for their credits. 
